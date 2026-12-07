@@ -1,0 +1,2001 @@
+id,num_steps,instructions,answer
+0,1,Start with 2. Add 95.,97
+1,1,Start with 9. Multiply by 5.,45
+2,1,Start with 5. Subtract 1.,4
+3,1,Start with 4. Add 28.,32
+4,1,Start with 18. Subtract 1.,17
+5,1,Start with 19. Subtract 14.,5
+6,1,Start with 16. Subtract 10.,6
+7,1,Start with 2. Multiply by 12.,24
+8,1,Start with 12. Divide by 4.,3
+9,1,Start with 8. Subtract 7.,1
+10,1,Start with 5. Multiply by 4.,20
+11,1,Start with 13. Multiply by 6.,78
+12,1,Start with 3. Multiply by 31.,93
+13,1,Start with 14. Add 11.,25
+14,1,Start with 13. Multiply by 6.,78
+15,1,Start with 4. Subtract 1.,3
+16,1,Start with 11. Subtract 2.,9
+17,1,Start with 5. Subtract 4.,1
+18,1,Start with 16. Multiply by 4.,64
+19,1,Start with 13. Subtract 6.,7
+20,1,Start with 10. Subtract 2.,8
+21,1,Start with 19. Subtract 8.,11
+22,1,Start with 16. Subtract 7.,9
+23,1,Start with 19. Multiply by 3.,57
+24,1,Start with 3. Multiply by 16.,48
+25,1,Start with 12. Add 52.,64
+26,1,Start with 4. Multiply by 8.,32
+27,1,Start with 8. Multiply by 12.,96
+28,1,Start with 14. Divide by 7.,2
+29,1,Start with 10. Subtract 3.,7
+30,1,Start with 19. Subtract 18.,1
+31,1,Start with 20. Multiply by 3.,60
+32,1,Start with 6. Subtract 5.,1
+33,1,Start with 4. Divide by 2.,2
+34,1,Start with 6. Add 81.,87
+35,1,Start with 15. Subtract 10.,5
+36,1,Start with 14. Add 49.,63
+37,1,Start with 18. Divide by 6.,3
+38,1,Start with 5. Add 88.,93
+39,1,Start with 12. Multiply by 2.,24
+40,1,Start with 15. Multiply by 3.,45
+41,1,Start with 18. Multiply by 3.,54
+42,1,Start with 11. Add 82.,93
+43,1,Start with 6. Subtract 3.,3
+44,1,Start with 19. Subtract 17.,2
+45,1,Start with 12. Add 63.,75
+46,1,Start with 5. Add 47.,52
+47,1,Start with 9. Multiply by 2.,18
+48,1,Start with 20. Subtract 3.,17
+49,1,Start with 17. Add 9.,26
+50,1,Start with 6. Subtract 4.,2
+51,1,Start with 10. Subtract 9.,1
+52,1,Start with 8. Divide by 2.,4
+53,1,Start with 14. Multiply by 7.,98
+54,1,Start with 16. Multiply by 6.,96
+55,1,Start with 9. Subtract 2.,7
+56,1,Start with 2. Multiply by 39.,78
+57,1,Start with 20. Subtract 8.,12
+58,1,Start with 4. Add 91.,95
+59,1,Start with 9. Add 9.,18
+60,1,Start with 12. Add 10.,22
+61,1,Start with 10. Subtract 8.,2
+62,1,Start with 19. Subtract 5.,14
+63,1,Start with 9. Divide by 3.,3
+64,1,Start with 8. Divide by 2.,4
+65,1,Start with 15. Add 46.,61
+66,1,Start with 15. Divide by 5.,3
+67,1,Start with 5. Add 8.,13
+68,1,Start with 12. Divide by 2.,6
+69,1,Start with 8. Subtract 2.,6
+70,1,Start with 6. Divide by 3.,2
+71,1,Start with 10. Subtract 8.,2
+72,1,Start with 4. Subtract 2.,2
+73,1,Start with 3. Add 84.,87
+74,1,Start with 4. Add 31.,35
+75,1,Start with 15. Subtract 8.,7
+76,1,Start with 8. Divide by 4.,2
+77,1,Start with 7. Add 49.,56
+78,1,Start with 14. Add 34.,48
+79,1,Start with 6. Divide by 2.,3
+80,1,Start with 8. Multiply by 2.,16
+81,1,Start with 12. Add 8.,20
+82,1,Start with 20. Add 62.,82
+83,1,Start with 3. Subtract 1.,2
+84,1,Start with 4. Subtract 3.,1
+85,1,Start with 9. Add 52.,61
+86,1,Start with 20. Add 32.,52
+87,1,Start with 4. Add 54.,58
+88,1,Start with 10. Multiply by 5.,50
+89,1,Start with 9. Multiply by 6.,54
+90,1,Start with 6. Divide by 3.,2
+91,1,Start with 12. Divide by 2.,6
+92,1,Start with 16. Add 80.,96
+93,1,Start with 4. Add 69.,73
+94,1,Start with 18. Subtract 9.,9
+95,1,Start with 13. Subtract 2.,11
+96,1,Start with 13. Subtract 5.,8
+97,1,Start with 16. Subtract 14.,2
+98,1,Start with 18. Multiply by 2.,36
+99,1,Start with 5. Multiply by 6.,30
+100,1,Start with 5. Multiply by 5.,25
+101,1,Start with 10. Subtract 5.,5
+102,1,Start with 12. Subtract 4.,8
+103,1,Start with 18. Multiply by 5.,90
+104,1,Start with 3. Multiply by 7.,21
+105,1,Start with 10. Divide by 2.,5
+106,1,Start with 12. Add 17.,29
+107,1,Start with 7. Multiply by 13.,91
+108,1,Start with 5. Add 10.,15
+109,1,Start with 19. Subtract 2.,17
+110,1,Start with 20. Multiply by 4.,80
+111,1,Start with 15. Subtract 3.,12
+112,1,Start with 11. Add 47.,58
+113,1,Start with 13. Add 27.,40
+114,1,Start with 5. Subtract 3.,2
+115,1,Start with 6. Divide by 2.,3
+116,1,Start with 7. Subtract 4.,3
+117,1,Start with 7. Add 43.,50
+118,1,Start with 9. Divide by 3.,3
+119,1,Start with 5. Subtract 4.,1
+120,1,Start with 17. Add 29.,46
+121,1,Start with 16. Subtract 6.,10
+122,1,Start with 9. Multiply by 5.,45
+123,1,Start with 8. Add 52.,60
+124,1,Start with 10. Multiply by 3.,30
+125,1,Start with 13. Multiply by 7.,91
+126,1,Start with 2. Multiply by 9.,18
+127,1,Start with 7. Multiply by 11.,77
+128,1,Start with 3. Multiply by 8.,24
+129,1,Start with 15. Multiply by 6.,90
+130,1,Start with 14. Add 74.,88
+131,1,Start with 10. Subtract 1.,9
+132,1,Start with 13. Subtract 7.,6
+133,1,Start with 12. Add 80.,92
+134,1,Start with 5. Multiply by 11.,55
+135,1,Start with 15. Multiply by 4.,60
+136,1,Start with 8. Subtract 4.,4
+137,1,Start with 14. Multiply by 6.,84
+138,1,Start with 11. Add 37.,48
+139,1,Start with 15. Subtract 13.,2
+140,1,Start with 16. Multiply by 5.,80
+141,1,Start with 8. Divide by 4.,2
+142,1,Start with 4. Subtract 2.,2
+143,1,Start with 4. Multiply by 9.,36
+144,1,Start with 9. Multiply by 5.,45
+145,1,Start with 2. Subtract 1.,1
+146,1,Start with 17. Subtract 3.,14
+147,1,Start with 15. Divide by 3.,5
+148,1,Start with 9. Divide by 3.,3
+149,1,Start with 5. Add 55.,60
+150,1,Start with 7. Subtract 6.,1
+151,1,Start with 5. Subtract 4.,1
+152,1,Start with 16. Subtract 11.,5
+153,1,Start with 16. Multiply by 6.,96
+154,1,Start with 16. Divide by 4.,4
+155,1,Start with 10. Subtract 9.,1
+156,1,Start with 9. Divide by 3.,3
+157,1,Start with 4. Divide by 2.,2
+158,1,Start with 10. Subtract 6.,4
+159,1,Start with 19. Multiply by 2.,38
+160,1,Start with 6. Subtract 2.,4
+161,1,Start with 6. Divide by 2.,3
+162,1,Start with 15. Add 53.,68
+163,1,Start with 19. Multiply by 5.,95
+164,1,Start with 15. Subtract 7.,8
+165,1,Start with 20. Add 49.,69
+166,1,Start with 11. Multiply by 8.,88
+167,1,Start with 17. Subtract 8.,9
+168,1,Start with 15. Multiply by 5.,75
+169,1,Start with 14. Add 44.,58
+170,1,Start with 6. Divide by 2.,3
+171,1,Start with 20. Divide by 2.,10
+172,1,Start with 15. Add 18.,33
+173,1,Start with 10. Add 49.,59
+174,1,Start with 8. Multiply by 9.,72
+175,1,Start with 12. Multiply by 8.,96
+176,1,Start with 10. Divide by 5.,2
+177,1,Start with 4. Multiply by 17.,68
+178,1,Start with 19. Add 7.,26
+179,1,Start with 9. Multiply by 3.,27
+180,1,Start with 2. Add 32.,34
+181,1,Start with 2. Subtract 1.,1
+182,1,Start with 6. Subtract 4.,2
+183,1,Start with 20. Add 28.,48
+184,1,Start with 10. Divide by 5.,2
+185,1,Start with 5. Subtract 2.,3
+186,1,Start with 5. Multiply by 2.,10
+187,1,Start with 20. Multiply by 4.,80
+188,1,Start with 14. Divide by 2.,7
+189,1,Start with 20. Add 32.,52
+190,1,Start with 11. Add 88.,99
+191,1,Start with 20. Add 6.,26
+192,1,Start with 19. Multiply by 5.,95
+193,1,Start with 4. Multiply by 18.,72
+194,1,Start with 2. Multiply by 28.,56
+195,1,Start with 6. Divide by 3.,2
+196,1,Start with 18. Subtract 9.,9
+197,1,Start with 16. Divide by 4.,4
+198,1,Start with 12. Multiply by 8.,96
+199,1,Start with 4. Subtract 2.,2
+200,2,Start with 16. Divide by 8. Subtract 1.,1
+201,2,Start with 17. Multiply by 4. Add 6.,74
+202,2,Start with 4. Add 31. Subtract 27.,8
+203,2,Start with 20. Subtract 12. Multiply by 9.,72
+204,2,Start with 19. Multiply by 4. Divide by 19.,4
+205,2,Start with 5. Multiply by 8. Subtract 21.,19
+206,2,Start with 8. Add 28. Subtract 31.,5
+207,2,Start with 5. Multiply by 8. Multiply by 2.,80
+208,2,Start with 7. Subtract 3. Multiply by 2.,8
+209,2,Start with 3. Subtract 1. Multiply by 37.,74
+210,2,Start with 17. Multiply by 2. Subtract 1.,33
+211,2,Start with 17. Multiply by 5. Divide by 17.,5
+212,2,Start with 10. Subtract 8. Add 15.,17
+213,2,Start with 17. Add 10. Divide by 3.,9
+214,2,Start with 20. Subtract 10. Subtract 2.,8
+215,2,Start with 19. Subtract 14. Add 78.,83
+216,2,Start with 20. Divide by 10. Multiply by 21.,42
+217,2,Start with 8. Add 81. Add 4.,93
+218,2,Start with 7. Multiply by 5. Add 23.,58
+219,2,Start with 2. Add 53. Subtract 29.,26
+220,2,Start with 11. Subtract 8. Multiply by 6.,18
+221,2,Start with 20. Subtract 7. Multiply by 5.,65
+222,2,Start with 6. Add 35. Subtract 10.,31
+223,2,Start with 7. Add 40. Add 39.,86
+224,2,Start with 5. Multiply by 16. Divide by 10.,8
+225,2,Start with 18. Divide by 9. Multiply by 30.,60
+226,2,Start with 15. Add 42. Add 39.,96
+227,2,Start with 4. Multiply by 9. Add 62.,98
+228,2,Start with 20. Add 6. Multiply by 2.,52
+229,2,Start with 12. Multiply by 4. Divide by 3.,16
+230,2,Start with 15. Subtract 12. Multiply by 33.,99
+231,2,Start with 19. Multiply by 2. Divide by 19.,2
+232,2,Start with 17. Subtract 15. Multiply by 5.,10
+233,2,Start with 19. Subtract 5. Multiply by 4.,56
+234,2,Start with 7. Add 40. Subtract 36.,11
+235,2,Start with 4. Add 29. Divide by 3.,11
+236,2,Start with 6. Divide by 3. Add 92.,94
+237,2,Start with 16. Divide by 8. Subtract 1.,1
+238,2,Start with 18. Divide by 3. Subtract 1.,5
+239,2,Start with 12. Multiply by 8. Divide by 32.,3
+240,2,Start with 11. Multiply by 6. Add 32.,98
+241,2,Start with 8. Divide by 2. Multiply by 20.,80
+242,2,Start with 15. Divide by 3. Subtract 3.,2
+243,2,Start with 6. Divide by 3. Add 13.,15
+244,2,Start with 18. Divide by 9. Add 2.,4
+245,2,Start with 12. Divide by 6. Multiply by 43.,86
+246,2,Start with 19. Multiply by 2. Divide by 2.,19
+247,2,Start with 9. Subtract 2. Multiply by 8.,56
+248,2,Start with 16. Add 22. Add 45.,83
+249,2,Start with 3. Multiply by 22. Add 4.,70
+250,2,Start with 18. Subtract 14. Subtract 3.,1
+251,2,Start with 7. Subtract 1. Subtract 5.,1
+252,2,Start with 16. Subtract 11. Subtract 3.,2
+253,2,Start with 16. Subtract 6. Add 76.,86
+254,2,Start with 10. Multiply by 9. Divide by 9.,10
+255,2,Start with 20. Subtract 12. Divide by 4.,2
+256,2,Start with 14. Multiply by 4. Add 1.,57
+257,2,Start with 8. Multiply by 11. Subtract 33.,55
+258,2,Start with 3. Subtract 2. Add 57.,58
+259,2,Start with 6. Add 12. Multiply by 4.,72
+260,2,Start with 7. Multiply by 5. Divide by 5.,7
+261,2,Start with 7. Multiply by 6. Multiply by 2.,84
+262,2,Start with 9. Add 87. Subtract 93.,3
+263,2,Start with 4. Divide by 2. Multiply by 2.,4
+264,2,Start with 16. Multiply by 4. Add 17.,81
+265,2,Start with 16. Subtract 15. Add 90.,91
+266,2,Start with 5. Multiply by 6. Divide by 2.,15
+267,2,Start with 17. Add 15. Multiply by 2.,64
+268,2,Start with 14. Subtract 8. Subtract 3.,3
+269,2,Start with 15. Divide by 3. Subtract 4.,1
+270,2,Start with 16. Multiply by 5. Subtract 31.,49
+271,2,Start with 13. Multiply by 6. Add 21.,99
+272,2,Start with 14. Multiply by 4. Add 13.,69
+273,2,Start with 3. Subtract 2. Add 32.,33
+274,2,Start with 9. Subtract 6. Subtract 1.,2
+275,2,Start with 6. Add 17. Multiply by 4.,92
+276,2,Start with 5. Multiply by 2. Subtract 3.,7
+277,2,Start with 7. Multiply by 6. Add 4.,46
+278,2,Start with 18. Subtract 4. Divide by 2.,7
+279,2,Start with 17. Add 52. Add 14.,83
+280,2,Start with 16. Add 10. Divide by 2.,13
+281,2,Start with 4. Multiply by 6. Subtract 9.,15
+282,2,Start with 18. Multiply by 4. Divide by 18.,4
+283,2,Start with 12. Subtract 8. Divide by 2.,2
+284,2,Start with 12. Divide by 6. Add 41.,43
+285,2,Start with 4. Divide by 2. Add 12.,14
+286,2,Start with 20. Subtract 18. Add 72.,74
+287,2,Start with 15. Multiply by 4. Add 28.,88
+288,2,Start with 6. Add 85. Subtract 62.,29
+289,2,Start with 13. Subtract 9. Add 48.,52
+290,2,Start with 20. Add 29. Multiply by 2.,98
+291,2,Start with 2. Add 24. Multiply by 3.,78
+292,2,Start with 13. Multiply by 2. Multiply by 2.,52
+293,2,Start with 18. Add 28. Add 25.,71
+294,2,Start with 12. Divide by 3. Divide by 2.,2
+295,2,Start with 6. Add 21. Add 7.,34
+296,2,Start with 13. Subtract 7. Add 15.,21
+297,2,Start with 18. Multiply by 4. Divide by 2.,36
+298,2,Start with 8. Subtract 7. Multiply by 19.,19
+299,2,Start with 12. Multiply by 2. Multiply by 2.,48
+300,2,Start with 14. Multiply by 7. Add 1.,99
+301,2,Start with 16. Divide by 2. Add 41.,49
+302,2,Start with 2. Add 42. Divide by 4.,11
+303,2,Start with 4. Divide by 2. Multiply by 8.,16
+304,2,Start with 11. Add 44. Divide by 5.,11
+305,2,Start with 4. Multiply by 18. Subtract 15.,57
+306,2,Start with 13. Subtract 12. Multiply by 84.,84
+307,2,Start with 5. Subtract 2. Subtract 2.,1
+308,2,Start with 6. Subtract 1. Subtract 2.,3
+309,2,Start with 20. Multiply by 2. Multiply by 2.,80
+310,2,Start with 13. Add 37. Add 5.,55
+311,2,Start with 16. Add 75. Divide by 7.,13
+312,2,Start with 12. Divide by 6. Subtract 1.,1
+313,2,Start with 5. Add 44. Divide by 7.,7
+314,2,Start with 9. Subtract 8. Add 57.,58
+315,2,Start with 13. Subtract 5. Multiply by 8.,64
+316,2,Start with 12. Multiply by 2. Add 72.,96
+317,2,Start with 10. Divide by 2. Multiply by 12.,60
+318,2,Start with 13. Add 40. Subtract 42.,11
+319,2,Start with 4. Divide by 2. Subtract 1.,1
+320,2,Start with 18. Multiply by 2. Subtract 28.,8
+321,2,Start with 13. Multiply by 4. Add 12.,64
+322,2,Start with 17. Subtract 7. Multiply by 5.,50
+323,2,Start with 4. Subtract 2. Subtract 1.,1
+324,2,Start with 16. Subtract 1. Subtract 7.,8
+325,2,Start with 16. Multiply by 6. Subtract 37.,59
+326,2,Start with 17. Subtract 7. Multiply by 7.,70
+327,2,Start with 10. Subtract 1. Subtract 8.,1
+328,2,Start with 18. Multiply by 2. Add 19.,55
+329,2,Start with 10. Add 58. Subtract 66.,2
+330,2,Start with 14. Divide by 7. Add 31.,33
+331,2,Start with 12. Subtract 2. Add 84.,94
+332,2,Start with 6. Multiply by 2. Subtract 5.,7
+333,2,Start with 4. Divide by 2. Add 33.,35
+334,2,Start with 19. Subtract 17. Subtract 1.,1
+335,2,Start with 9. Add 39. Multiply by 2.,96
+336,2,Start with 15. Add 82. Subtract 80.,17
+337,2,Start with 18. Divide by 3. Add 92.,98
+338,2,Start with 15. Subtract 1. Multiply by 6.,84
+339,2,Start with 20. Multiply by 3. Subtract 12.,48
+340,2,Start with 10. Divide by 2. Multiply by 13.,65
+341,2,Start with 6. Add 6. Multiply by 4.,48
+342,2,Start with 16. Multiply by 5. Subtract 24.,56
+343,2,Start with 16. Subtract 1. Add 38.,53
+344,2,Start with 8. Subtract 1. Add 41.,48
+345,2,Start with 19. Multiply by 5. Divide by 19.,5
+346,2,Start with 11. Add 46. Subtract 56.,1
+347,2,Start with 10. Add 16. Multiply by 3.,78
+348,2,Start with 16. Divide by 4. Divide by 2.,2
+349,2,Start with 15. Multiply by 2. Add 56.,86
+350,2,Start with 12. Subtract 2. Multiply by 3.,30
+351,2,Start with 16. Divide by 4. Subtract 2.,2
+352,2,Start with 14. Add 47. Add 33.,94
+353,2,Start with 6. Subtract 5. Add 87.,88
+354,2,Start with 6. Divide by 2. Add 31.,34
+355,2,Start with 16. Add 48. Subtract 24.,40
+356,2,Start with 20. Divide by 4. Add 68.,73
+357,2,Start with 12. Multiply by 7. Divide by 7.,12
+358,2,Start with 2. Subtract 1. Add 64.,65
+359,2,Start with 10. Divide by 5. Add 91.,93
+360,2,Start with 16. Subtract 3. Add 57.,70
+361,2,Start with 13. Add 9. Multiply by 4.,88
+362,2,Start with 18. Subtract 8. Multiply by 3.,30
+363,2,Start with 19. Multiply by 3. Divide by 3.,19
+364,2,Start with 20. Divide by 2. Divide by 2.,5
+365,2,Start with 16. Multiply by 5. Add 17.,97
+366,2,Start with 19. Multiply by 3. Subtract 50.,7
+367,2,Start with 18. Subtract 2. Divide by 2.,8
+368,2,Start with 7. Subtract 2. Multiply by 12.,60
+369,2,Start with 18. Subtract 10. Multiply by 3.,24
+370,2,Start with 19. Multiply by 4. Subtract 17.,59
+371,2,Start with 18. Multiply by 3. Add 38.,92
+372,2,Start with 12. Subtract 10. Subtract 1.,1
+373,2,Start with 3. Add 83. Add 13.,99
+374,2,Start with 20. Multiply by 3. Subtract 40.,20
+375,2,Start with 19. Add 38. Divide by 19.,3
+376,2,Start with 14. Divide by 7. Subtract 1.,1
+377,2,Start with 7. Add 57. Add 27.,91
+378,2,Start with 12. Subtract 6. Multiply by 8.,48
+379,2,Start with 18. Subtract 4. Multiply by 4.,56
+380,2,Start with 6. Divide by 2. Subtract 1.,2
+381,2,Start with 15. Multiply by 3. Divide by 5.,9
+382,2,Start with 8. Multiply by 4. Multiply by 3.,96
+383,2,Start with 4. Divide by 2. Add 65.,67
+384,2,Start with 8. Divide by 4. Subtract 1.,1
+385,2,Start with 15. Add 18. Add 34.,67
+386,2,Start with 13. Multiply by 2. Divide by 13.,2
+387,2,Start with 13. Add 71. Subtract 37.,47
+388,2,Start with 18. Add 58. Divide by 19.,4
+389,2,Start with 5. Add 51. Subtract 24.,32
+390,2,Start with 6. Multiply by 5. Multiply by 3.,90
+391,2,Start with 3. Add 18. Add 43.,64
+392,2,Start with 2. Multiply by 25. Divide by 10.,5
+393,2,Start with 20. Add 40. Divide by 2.,30
+394,2,Start with 20. Divide by 4. Multiply by 3.,15
+395,2,Start with 18. Divide by 9. Subtract 1.,1
+396,2,Start with 20. Subtract 4. Add 25.,41
+397,2,Start with 12. Add 54. Divide by 3.,22
+398,2,Start with 15. Divide by 5. Subtract 1.,2
+399,2,Start with 19. Subtract 11. Subtract 6.,2
+400,3,Start with 10. Divide by 5. Multiply by 14. Multiply by 2.,56
+401,3,Start with 8. Multiply by 10. Divide by 10. Subtract 5.,3
+402,3,Start with 20. Multiply by 2. Subtract 16. Add 7.,31
+403,3,Start with 6. Multiply by 2. Divide by 3. Add 53.,57
+404,3,Start with 15. Subtract 14. Add 23. Subtract 2.,22
+405,3,Start with 12. Multiply by 8. Subtract 38. Add 37.,95
+406,3,Start with 7. Add 18. Divide by 5. Add 42.,47
+407,3,Start with 9. Add 8. Multiply by 2. Multiply by 2.,68
+408,3,Start with 18. Multiply by 4. Subtract 16. Divide by 28.,2
+409,3,Start with 9. Multiply by 4. Multiply by 2. Subtract 20.,52
+410,3,Start with 19. Add 65. Add 4. Add 10.,98
+411,3,Start with 18. Subtract 15. Subtract 1. Multiply by 45.,90
+412,3,Start with 18. Add 54. Divide by 18. Subtract 3.,1
+413,3,Start with 20. Multiply by 2. Add 3. Subtract 28.,15
+414,3,Start with 4. Multiply by 17. Add 2. Add 10.,80
+415,3,Start with 19. Multiply by 5. Add 2. Subtract 94.,3
+416,3,Start with 11. Subtract 8. Add 87. Add 9.,99
+417,3,Start with 8. Multiply by 3. Subtract 2. Multiply by 4.,88
+418,3,Start with 8. Divide by 2. Add 13. Subtract 2.,15
+419,3,Start with 18. Subtract 10. Add 30. Subtract 37.,1
+420,3,Start with 11. Multiply by 4. Multiply by 2. Subtract 53.,35
+421,3,Start with 15. Divide by 3. Multiply by 11. Divide by 11.,5
+422,3,Start with 9. Subtract 5. Divide by 2. Subtract 1.,1
+423,3,Start with 8. Divide by 4. Subtract 1. Multiply by 59.,59
+424,3,Start with 3. Multiply by 19. Add 25. Subtract 78.,4
+425,3,Start with 20. Add 72. Add 2. Subtract 62.,32
+426,3,Start with 2. Subtract 1. Multiply by 26. Multiply by 2.,52
+427,3,Start with 14. Divide by 2. Subtract 5. Subtract 1.,1
+428,3,Start with 19. Multiply by 4. Divide by 19. Divide by 2.,2
+429,3,Start with 8. Divide by 4. Multiply by 16. Subtract 13.,19
+430,3,Start with 2. Add 53. Add 9. Add 15.,79
+431,3,Start with 8. Add 65. Subtract 59. Add 48.,62
+432,3,Start with 18. Divide by 6. Add 69. Add 10.,82
+433,3,Start with 5. Add 13. Divide by 3. Subtract 2.,4
+434,3,Start with 10. Subtract 7. Multiply by 7. Multiply by 3.,63
+435,3,Start with 14. Add 49. Add 25. Add 9.,97
+436,3,Start with 20. Add 61. Subtract 35. Subtract 3.,43
+437,3,Start with 7. Add 41. Multiply by 2. Add 1.,97
+438,3,Start with 11. Subtract 3. Divide by 2. Add 73.,77
+439,3,Start with 6. Divide by 2. Multiply by 24. Divide by 2.,36
+440,3,Start with 4. Add 44. Divide by 16. Subtract 2.,1
+441,3,Start with 17. Add 30. Multiply by 2. Divide by 47.,2
+442,3,Start with 7. Add 56. Subtract 29. Add 53.,87
+443,3,Start with 13. Add 71. Add 2. Add 10.,96
+444,3,Start with 11. Multiply by 8. Divide by 11. Add 11.,19
+445,3,Start with 6. Multiply by 3. Multiply by 3. Divide by 9.,6
+446,3,Start with 17. Multiply by 2. Divide by 17. Multiply by 18.,36
+447,3,Start with 16. Subtract 2. Divide by 2. Subtract 3.,4
+448,3,Start with 14. Add 43. Divide by 19. Multiply by 23.,69
+449,3,Start with 12. Divide by 3. Subtract 2. Multiply by 22.,44
+450,3,Start with 10. Subtract 7. Multiply by 25. Divide by 3.,25
+451,3,Start with 16. Subtract 12. Subtract 1. Add 57.,60
+452,3,Start with 17. Multiply by 3. Add 41. Divide by 23.,4
+453,3,Start with 15. Subtract 13. Multiply by 26. Subtract 5.,47
+454,3,Start with 13. Add 22. Add 6. Subtract 37.,4
+455,3,Start with 14. Subtract 8. Divide by 2. Multiply by 24.,72
+456,3,Start with 11. Add 54. Divide by 5. Add 15.,28
+457,3,Start with 12. Subtract 8. Multiply by 8. Multiply by 3.,96
+458,3,Start with 16. Multiply by 5. Divide by 16. Add 9.,14
+459,3,Start with 2. Multiply by 23. Add 42. Add 2.,90
+460,3,Start with 19. Subtract 6. Subtract 6. Subtract 5.,2
+461,3,Start with 12. Add 26. Subtract 30. Multiply by 3.,24
+462,3,Start with 14. Multiply by 6. Divide by 14. Multiply by 11.,66
+463,3,Start with 6. Subtract 3. Multiply by 9. Add 31.,58
+464,3,Start with 13. Multiply by 7. Add 3. Subtract 66.,28
+465,3,Start with 11. Subtract 3. Subtract 2. Divide by 3.,2
+466,3,Start with 9. Subtract 5. Add 5. Add 36.,45
+467,3,Start with 16. Subtract 10. Multiply by 13. Subtract 64.,14
+468,3,Start with 16. Subtract 5. Multiply by 7. Add 3.,80
+469,3,Start with 8. Divide by 4. Add 91. Subtract 79.,14
+470,3,Start with 8. Divide by 2. Subtract 1. Subtract 2.,1
+471,3,Start with 11. Multiply by 6. Subtract 35. Multiply by 2.,62
+472,3,Start with 20. Divide by 5. Divide by 2. Subtract 1.,1
+473,3,Start with 14. Divide by 7. Add 89. Add 6.,97
+474,3,Start with 20. Divide by 2. Divide by 2. Multiply by 16.,80
+475,3,Start with 8. Multiply by 8. Add 14. Divide by 13.,6
+476,3,Start with 5. Add 21. Divide by 13. Add 59.,61
+477,3,Start with 6. Add 84. Divide by 9. Subtract 3.,7
+478,3,Start with 11. Subtract 4. Add 55. Divide by 2.,31
+479,3,Start with 17. Add 10. Add 17. Subtract 38.,6
+480,3,Start with 17. Add 10. Divide by 3. Subtract 7.,2
+481,3,Start with 12. Add 48. Add 20. Add 5.,85
+482,3,Start with 6. Divide by 3. Multiply by 41. Subtract 57.,25
+483,3,Start with 6. Subtract 1. Add 76. Add 13.,94
+484,3,Start with 6. Multiply by 5. Divide by 5. Multiply by 12.,72
+485,3,Start with 2. Add 85. Subtract 39. Multiply by 2.,96
+486,3,Start with 2. Add 34. Add 14. Add 3.,53
+487,3,Start with 18. Add 54. Divide by 12. Multiply by 13.,78
+488,3,Start with 10. Divide by 2. Add 40. Subtract 6.,39
+489,3,Start with 14. Subtract 10. Subtract 3. Multiply by 99.,99
+490,3,Start with 9. Add 8. Multiply by 3. Divide by 3.,17
+491,3,Start with 2. Multiply by 47. Subtract 18. Add 23.,99
+492,3,Start with 6. Multiply by 13. Subtract 35. Multiply by 2.,86
+493,3,Start with 20. Multiply by 2. Add 24. Divide by 4.,16
+494,3,Start with 9. Multiply by 10. Add 1. Add 1.,92
+495,3,Start with 17. Add 47. Subtract 25. Add 59.,98
+496,3,Start with 19. Subtract 14. Subtract 2. Add 42.,45
+497,3,Start with 10. Subtract 2. Divide by 4. Multiply by 9.,18
+498,3,Start with 18. Add 6. Subtract 13. Subtract 2.,9
+499,3,Start with 13. Multiply by 6. Subtract 64. Divide by 2.,7
+500,3,Start with 15. Subtract 1. Subtract 4. Add 70.,80
+501,3,Start with 18. Multiply by 3. Add 27. Subtract 63.,18
+502,3,Start with 4. Add 6. Subtract 4. Multiply by 16.,96
+503,3,Start with 4. Divide by 2. Multiply by 34. Divide by 4.,17
+504,3,Start with 15. Divide by 3. Add 31. Add 19.,55
+505,3,Start with 12. Multiply by 4. Multiply by 2. Divide by 8.,12
+506,3,Start with 6. Subtract 5. Add 14. Subtract 3.,12
+507,3,Start with 16. Add 41. Subtract 27. Divide by 2.,15
+508,3,Start with 11. Multiply by 9. Subtract 34. Divide by 5.,13
+509,3,Start with 3. Add 28. Subtract 27. Multiply by 12.,48
+510,3,Start with 13. Subtract 7. Add 66. Subtract 7.,65
+511,3,Start with 16. Divide by 2. Subtract 7. Add 18.,19
+512,3,Start with 9. Add 17. Add 26. Add 26.,78
+513,3,Start with 4. Multiply by 2. Add 9. Multiply by 3.,51
+514,3,Start with 12. Divide by 2. Subtract 1. Add 60.,65
+515,3,Start with 14. Add 64. Subtract 4. Divide by 37.,2
+516,3,Start with 8. Divide by 2. Subtract 2. Multiply by 19.,38
+517,3,Start with 9. Divide by 3. Subtract 2. Add 53.,54
+518,3,Start with 10. Divide by 5. Add 18. Add 54.,74
+519,3,Start with 7. Multiply by 2. Divide by 7. Multiply by 40.,80
+520,3,Start with 5. Multiply by 9. Subtract 43. Subtract 1.,1
+521,3,Start with 20. Multiply by 3. Add 23. Subtract 23.,60
+522,3,Start with 13. Subtract 10. Subtract 1. Multiply by 47.,94
+523,3,Start with 17. Multiply by 4. Subtract 23. Subtract 32.,13
+524,3,Start with 9. Add 78. Add 4. Add 1.,92
+525,3,Start with 8. Divide by 2. Add 44. Multiply by 2.,96
+526,3,Start with 6. Multiply by 11. Add 10. Add 4.,80
+527,3,Start with 14. Multiply by 4. Subtract 47. Subtract 5.,4
+528,3,Start with 20. Subtract 13. Subtract 5. Add 5.,7
+529,3,Start with 20. Subtract 4. Multiply by 5. Subtract 19.,61
+530,3,Start with 13. Multiply by 4. Add 11. Subtract 41.,22
+531,3,Start with 2. Add 34. Multiply by 2. Divide by 6.,12
+532,3,Start with 16. Add 54. Add 6. Divide by 38.,2
+533,3,Start with 20. Divide by 4. Add 21. Divide by 13.,2
+534,3,Start with 15. Multiply by 6. Subtract 70. Subtract 9.,11
+535,3,Start with 5. Multiply by 3. Multiply by 5. Subtract 74.,1
+536,3,Start with 11. Add 85. Divide by 48. Add 62.,64
+537,3,Start with 8. Subtract 2. Add 82. Add 5.,93
+538,3,Start with 11. Add 51. Divide by 31. Add 63.,65
+539,3,Start with 7. Multiply by 7. Add 25. Divide by 37.,2
+540,3,Start with 10. Divide by 2. Multiply by 6. Subtract 25.,5
+541,3,Start with 18. Add 74. Divide by 4. Add 16.,39
+542,3,Start with 8. Divide by 2. Subtract 1. Subtract 1.,2
+543,3,Start with 8. Divide by 2. Add 77. Divide by 9.,9
+544,3,Start with 14. Multiply by 6. Add 7. Add 6.,97
+545,3,Start with 20. Multiply by 4. Divide by 20. Add 15.,19
+546,3,Start with 20. Divide by 2. Subtract 2. Subtract 5.,3
+547,3,Start with 14. Multiply by 2. Divide by 14. Subtract 1.,1
+548,3,Start with 11. Add 57. Subtract 42. Subtract 9.,17
+549,3,Start with 16. Divide by 2. Add 53. Subtract 48.,13
+550,3,Start with 18. Divide by 3. Multiply by 3. Add 40.,58
+551,3,Start with 9. Subtract 1. Subtract 4. Add 7.,11
+552,3,Start with 13. Multiply by 5. Subtract 51. Multiply by 7.,98
+553,3,Start with 13. Add 63. Add 20. Subtract 58.,38
+554,3,Start with 13. Subtract 3. Divide by 5. Multiply by 49.,98
+555,3,Start with 14. Add 7. Multiply by 2. Add 55.,97
+556,3,Start with 6. Add 83. Add 3. Divide by 2.,46
+557,3,Start with 8. Multiply by 9. Divide by 8. Multiply by 10.,90
+558,3,Start with 18. Divide by 6. Add 72. Add 21.,96
+559,3,Start with 17. Multiply by 2. Multiply by 2. Add 9.,77
+560,3,Start with 14. Subtract 11. Subtract 2. Add 88.,89
+561,3,Start with 11. Subtract 5. Add 54. Divide by 12.,5
+562,3,Start with 12. Divide by 3. Add 88. Subtract 69.,23
+563,3,Start with 17. Subtract 5. Multiply by 7. Add 5.,89
+564,3,Start with 9. Subtract 6. Multiply by 16. Add 48.,96
+565,3,Start with 13. Multiply by 4. Divide by 13. Multiply by 16.,64
+566,3,Start with 20. Add 75. Divide by 5. Add 61.,80
+567,3,Start with 8. Add 44. Subtract 27. Subtract 19.,6
+568,3,Start with 7. Add 41. Divide by 2. Multiply by 2.,48
+569,3,Start with 12. Subtract 9. Multiply by 14. Add 2.,44
+570,3,Start with 13. Add 40. Subtract 9. Subtract 7.,37
+571,3,Start with 4. Divide by 2. Multiply by 21. Subtract 19.,23
+572,3,Start with 6. Divide by 3. Multiply by 33. Divide by 6.,11
+573,3,Start with 5. Multiply by 2. Add 7. Add 15.,32
+574,3,Start with 8. Multiply by 12. Divide by 2. Subtract 20.,28
+575,3,Start with 6. Divide by 3. Add 14. Multiply by 6.,96
+576,3,Start with 18. Subtract 7. Subtract 6. Multiply by 15.,75
+577,3,Start with 19. Multiply by 5. Subtract 27. Add 23.,91
+578,3,Start with 20. Add 64. Add 3. Add 2.,89
+579,3,Start with 5. Multiply by 7. Divide by 5. Add 38.,45
+580,3,Start with 5. Multiply by 5. Multiply by 2. Divide by 2.,25
+581,3,Start with 13. Subtract 8. Subtract 3. Multiply by 48.,96
+582,3,Start with 6. Divide by 2. Subtract 1. Add 14.,16
+583,3,Start with 6. Divide by 3. Multiply by 33. Add 8.,74
+584,3,Start with 12. Multiply by 6. Add 17. Subtract 80.,9
+585,3,Start with 17. Add 45. Divide by 31. Subtract 1.,1
+586,3,Start with 18. Add 61. Add 16. Subtract 22.,73
+587,3,Start with 9. Add 43. Divide by 13. Multiply by 3.,12
+588,3,Start with 15. Add 5. Add 72. Divide by 2.,46
+589,3,Start with 16. Multiply by 4. Add 31. Subtract 92.,3
+590,3,Start with 5. Multiply by 9. Divide by 3. Add 44.,59
+591,3,Start with 5. Multiply by 3. Multiply by 3. Multiply by 2.,90
+592,3,Start with 10. Subtract 4. Divide by 2. Add 16.,19
+593,3,Start with 16. Divide by 4. Add 85. Add 10.,99
+594,3,Start with 18. Subtract 2. Divide by 8. Add 56.,58
+595,3,Start with 9. Multiply by 6. Divide by 9. Divide by 3.,2
+596,3,Start with 6. Multiply by 8. Divide by 8. Subtract 5.,1
+597,3,Start with 8. Multiply by 11. Subtract 38. Subtract 44.,6
+598,3,Start with 18. Multiply by 4. Subtract 15. Subtract 49.,8
+599,3,Start with 14. Add 19. Add 7. Add 43.,83
+600,4,Start with 9. Divide by 3. Add 89. Subtract 86. Divide by 2.,3
+601,4,Start with 16. Multiply by 3. Subtract 44. Subtract 1. Multiply by 13.,39
+602,4,Start with 15. Subtract 5. Add 72. Divide by 41. Add 17.,19
+603,4,Start with 16. Subtract 12. Multiply by 6. Add 6. Multiply by 2.,60
+604,4,Start with 18. Add 9. Multiply by 2. Subtract 27. Subtract 18.,9
+605,4,Start with 8. Divide by 4. Add 43. Multiply by 2. Subtract 38.,52
+606,4,Start with 12. Divide by 2. Add 13. Multiply by 3. Subtract 50.,7
+607,4,Start with 15. Add 14. Add 27. Subtract 35. Subtract 14.,7
+608,4,Start with 12. Add 5. Subtract 3. Add 10. Divide by 2.,12
+609,4,Start with 10. Subtract 7. Multiply by 26. Add 15. Subtract 81.,12
+610,4,Start with 13. Add 65. Add 4. Add 10. Add 7.,99
+611,4,Start with 6. Add 51. Divide by 19. Subtract 1. Subtract 1.,1
+612,4,Start with 3. Multiply by 2. Add 74. Subtract 77. Add 51.,54
+613,4,Start with 10. Subtract 4. Subtract 1. Subtract 2. Subtract 1.,2
+614,4,Start with 10. Divide by 2. Add 26. Multiply by 3. Add 3.,96
+615,4,Start with 11. Multiply by 3. Subtract 13. Subtract 11. Add 63.,72
+616,4,Start with 20. Divide by 5. Multiply by 12. Multiply by 2. Subtract 22.,74
+617,4,Start with 16. Multiply by 5. Subtract 46. Multiply by 2. Divide by 34.,2
+618,4,Start with 18. Subtract 17. Multiply by 13. Subtract 7. Divide by 3.,2
+619,4,Start with 16. Add 21. Subtract 12. Subtract 19. Subtract 5.,1
+620,4,Start with 7. Multiply by 7. Subtract 39. Subtract 2. Subtract 6.,2
+621,4,Start with 6. Subtract 5. Add 6. Subtract 5. Subtract 1.,1
+622,4,Start with 14. Multiply by 5. Divide by 5. Add 14. Subtract 1.,27
+623,4,Start with 6. Add 78. Add 9. Add 1. Divide by 47.,2
+624,4,Start with 9. Divide by 3. Multiply by 26. Add 12. Divide by 45.,2
+625,4,Start with 8. Add 1. Multiply by 2. Divide by 2. Multiply by 10.,90
+626,4,Start with 15. Add 47. Divide by 2. Subtract 5. Multiply by 3.,78
+627,4,Start with 8. Divide by 2. Add 77. Subtract 66. Multiply by 6.,90
+628,4,Start with 9. Subtract 1. Subtract 2. Add 12. Multiply by 4.,72
+629,4,Start with 20. Divide by 4. Multiply by 18. Divide by 2. Divide by 3.,15
+630,4,Start with 10. Divide by 2. Add 49. Divide by 27. Add 29.,31
+631,4,Start with 18. Subtract 1. Multiply by 4. Divide by 4. Multiply by 4.,68
+632,4,Start with 19. Add 23. Divide by 7. Multiply by 7. Add 23.,65
+633,4,Start with 17. Subtract 7. Multiply by 5. Subtract 48. Subtract 1.,1
+634,4,Start with 9. Multiply by 11. Subtract 46. Subtract 10. Subtract 7.,36
+635,4,Start with 19. Add 6. Add 62. Divide by 29. Add 80.,83
+636,4,Start with 7. Multiply by 14. Divide by 14. Multiply by 8. Divide by 4.,14
+637,4,Start with 20. Add 13. Add 42. Subtract 47. Divide by 7.,4
+638,4,Start with 17. Subtract 11. Multiply by 7. Subtract 12. Multiply by 3.,90
+639,4,Start with 20. Divide by 4. Multiply by 9. Divide by 3. Subtract 12.,3
+640,4,Start with 10. Subtract 9. Multiply by 74. Divide by 2. Multiply by 2.,74
+641,4,Start with 10. Add 61. Subtract 13. Add 29. Subtract 43.,44
+642,4,Start with 14. Multiply by 6. Divide by 7. Divide by 6. Add 81.,83
+643,4,Start with 20. Subtract 13. Subtract 1. Multiply by 3. Divide by 3.,6
+644,4,Start with 10. Subtract 2. Add 27. Subtract 11. Subtract 13.,11
+645,4,Start with 19. Add 7. Add 4. Add 51. Divide by 27.,3
+646,4,Start with 16. Multiply by 3. Subtract 9. Subtract 34. Multiply by 7.,35
+647,4,Start with 6. Multiply by 6. Multiply by 2. Divide by 2. Multiply by 2.,72
+648,4,Start with 3. Subtract 1. Multiply by 13. Add 14. Subtract 19.,21
+649,4,Start with 9. Multiply by 3. Subtract 5. Divide by 2. Add 64.,75
+650,4,Start with 17. Subtract 12. Multiply by 16. Divide by 2. Multiply by 2.,80
+651,4,Start with 14. Divide by 7. Add 42. Subtract 11. Divide by 3.,11
+652,4,Start with 15. Add 42. Subtract 1. Add 11. Subtract 36.,31
+653,4,Start with 3. Add 75. Divide by 39. Subtract 1. Add 89.,90
+654,4,Start with 7. Subtract 4. Multiply by 7. Add 44. Subtract 8.,57
+655,4,Start with 8. Divide by 2. Divide by 2. Multiply by 22. Divide by 22.,2
+656,4,Start with 16. Multiply by 4. Subtract 53. Add 34. Subtract 35.,10
+657,4,Start with 7. Multiply by 2. Divide by 7. Add 80. Divide by 2.,41
+658,4,Start with 18. Multiply by 5. Add 9. Divide by 9. Subtract 10.,1
+659,4,Start with 5. Multiply by 5. Multiply by 2. Divide by 2. Multiply by 2.,50
+660,4,Start with 17. Subtract 7. Add 13. Subtract 2. Add 74.,95
+661,4,Start with 17. Subtract 3. Add 60. Add 21. Subtract 8.,87
+662,4,Start with 10. Multiply by 2. Divide by 2. Multiply by 6. Add 5.,65
+663,4,Start with 19. Subtract 13. Add 25. Add 25. Subtract 34.,22
+664,4,Start with 16. Multiply by 4. Subtract 10. Add 9. Add 17.,80
+665,4,Start with 11. Multiply by 3. Subtract 26. Subtract 5. Multiply by 15.,30
+666,4,Start with 4. Add 8. Multiply by 8. Add 2. Divide by 14.,7
+667,4,Start with 12. Divide by 3. Add 42. Multiply by 2. Add 2.,94
+668,4,Start with 18. Divide by 9. Multiply by 46. Add 2. Divide by 2.,47
+669,4,Start with 9. Subtract 3. Add 37. Add 1. Add 22.,66
+670,4,Start with 6. Subtract 1. Subtract 4. Multiply by 76. Divide by 2.,38
+671,4,Start with 19. Add 3. Subtract 2. Subtract 8. Divide by 4.,3
+672,4,Start with 2. Multiply by 24. Divide by 12. Divide by 2. Subtract 1.,1
+673,4,Start with 6. Subtract 1. Subtract 4. Multiply by 68. Divide by 4.,17
+674,4,Start with 6. Multiply by 11. Divide by 22. Subtract 1. Subtract 1.,1
+675,4,Start with 6. Add 4. Add 41. Subtract 27. Multiply by 3.,72
+676,4,Start with 8. Multiply by 3. Divide by 3. Multiply by 4. Subtract 1.,31
+677,4,Start with 2. Multiply by 24. Subtract 6. Subtract 31. Subtract 3.,8
+678,4,Start with 8. Add 27. Multiply by 2. Divide by 5. Subtract 8.,6
+679,4,Start with 15. Divide by 5. Multiply by 4. Divide by 6. Subtract 1.,1
+680,4,Start with 16. Divide by 2. Add 32. Add 34. Divide by 37.,2
+681,4,Start with 11. Add 57. Divide by 34. Add 39. Subtract 19.,22
+682,4,Start with 13. Add 11. Add 68. Add 6. Divide by 49.,2
+683,4,Start with 15. Subtract 5. Subtract 5. Subtract 4. Add 37.,38
+684,4,Start with 7. Subtract 2. Multiply by 3. Subtract 11. Add 45.,49
+685,4,Start with 12. Add 12. Subtract 2. Add 14. Multiply by 2.,72
+686,4,Start with 16. Subtract 12. Subtract 3. Multiply by 48. Subtract 3.,45
+687,4,Start with 11. Add 55. Add 21. Add 5. Divide by 23.,4
+688,4,Start with 5. Subtract 1. Multiply by 16. Subtract 41. Add 16.,39
+689,4,Start with 16. Add 69. Subtract 43. Divide by 7. Subtract 4.,2
+690,4,Start with 10. Multiply by 2. Multiply by 3. Add 25. Subtract 81.,4
+691,4,Start with 17. Add 31. Multiply by 2. Divide by 24. Add 39.,43
+692,4,Start with 13. Subtract 1. Multiply by 8. Subtract 26. Add 3.,73
+693,4,Start with 8. Divide by 4. Add 62. Divide by 32. Subtract 1.,1
+694,4,Start with 8. Multiply by 2. Subtract 8. Add 50. Subtract 46.,12
+695,4,Start with 10. Multiply by 7. Subtract 57. Subtract 11. Multiply by 9.,18
+696,4,Start with 11. Multiply by 7. Subtract 70. Subtract 4. Add 7.,10
+697,4,Start with 5. Subtract 4. Add 7. Divide by 2. Add 55.,59
+698,4,Start with 20. Multiply by 2. Subtract 6. Add 60. Divide by 2.,47
+699,4,Start with 12. Multiply by 5. Divide by 15. Subtract 1. Multiply by 6.,18
+700,4,Start with 16. Divide by 2. Add 37. Multiply by 2. Divide by 45.,2
+701,4,Start with 12. Subtract 9. Add 84. Divide by 3. Add 39.,68
+702,4,Start with 4. Divide by 2. Multiply by 9. Subtract 15. Subtract 2.,1
+703,4,Start with 3. Add 12. Divide by 3. Multiply by 6. Divide by 10.,3
+704,4,Start with 19. Add 38. Subtract 25. Subtract 20. Divide by 6.,2
+705,4,Start with 11. Add 4. Add 31. Multiply by 2. Add 6.,98
+706,4,Start with 14. Divide by 7. Multiply by 36. Divide by 6. Divide by 3.,4
+707,4,Start with 6. Divide by 2. Subtract 1. Multiply by 43. Subtract 3.,83
+708,4,Start with 18. Divide by 6. Add 53. Divide by 14. Subtract 3.,1
+709,4,Start with 13. Multiply by 2. Add 62. Add 2. Divide by 5.,18
+710,4,Start with 9. Multiply by 9. Divide by 27. Add 95. Add 1.,99
+711,4,Start with 18. Multiply by 2. Divide by 18. Add 36. Subtract 17.,21
+712,4,Start with 12. Subtract 2. Divide by 2. Subtract 2. Add 64.,67
+713,4,Start with 19. Subtract 1. Multiply by 2. Subtract 5. Multiply by 2.,62
+714,4,Start with 5. Add 12. Add 78. Subtract 17. Add 13.,91
+715,4,Start with 10. Divide by 2. Multiply by 4. Divide by 5. Multiply by 3.,12
+716,4,Start with 17. Add 20. Multiply by 2. Divide by 2. Add 43.,80
+717,4,Start with 14. Divide by 2. Multiply by 10. Subtract 63. Multiply by 9.,63
+718,4,Start with 8. Multiply by 4. Add 6. Divide by 19. Multiply by 44.,88
+719,4,Start with 13. Subtract 8. Multiply by 4. Divide by 10. Add 95.,97
+720,4,Start with 8. Multiply by 12. Add 3. Divide by 33. Add 87.,90
+721,4,Start with 6. Subtract 4. Subtract 1. Add 61. Add 3.,65
+722,4,Start with 5. Add 15. Divide by 10. Subtract 1. Add 9.,10
+723,4,Start with 12. Subtract 2. Divide by 2. Multiply by 12. Divide by 5.,12
+724,4,Start with 5. Add 36. Subtract 10. Multiply by 3. Add 2.,95
+725,4,Start with 17. Add 11. Divide by 2. Subtract 1. Add 23.,36
+726,4,Start with 13. Subtract 9. Subtract 3. Add 29. Add 60.,90
+727,4,Start with 5. Subtract 2. Multiply by 32. Add 2. Subtract 23.,75
+728,4,Start with 3. Multiply by 13. Divide by 3. Add 4. Add 63.,80
+729,4,Start with 20. Add 75. Add 3. Subtract 54. Divide by 4.,11
+730,4,Start with 10. Subtract 4. Divide by 3. Subtract 1. Multiply by 6.,6
+731,4,Start with 20. Subtract 8. Subtract 10. Multiply by 11. Divide by 2.,11
+732,4,Start with 18. Divide by 2. Add 55. Add 34. Divide by 49.,2
+733,4,Start with 9. Divide by 3. Add 72. Divide by 3. Divide by 5.,5
+734,4,Start with 16. Multiply by 5. Subtract 18. Divide by 31. Add 24.,26
+735,4,Start with 14. Multiply by 7. Divide by 14. Add 68. Add 2.,77
+736,4,Start with 4. Multiply by 21. Divide by 12. Multiply by 13. Subtract 8.,83
+737,4,Start with 13. Multiply by 5. Add 3. Add 12. Divide by 16.,5
+738,4,Start with 12. Subtract 4. Add 70. Subtract 15. Subtract 42.,21
+739,4,Start with 4. Multiply by 13. Divide by 13. Multiply by 16. Add 32.,96
+740,4,Start with 13. Add 9. Divide by 2. Multiply by 9. Divide by 3.,33
+741,4,Start with 4. Add 14. Divide by 3. Subtract 3. Multiply by 9.,27
+742,4,Start with 13. Multiply by 5. Divide by 13. Subtract 1. Divide by 2.,2
+743,4,Start with 18. Subtract 11. Add 53. Add 38. Subtract 44.,54
+744,4,Start with 7. Multiply by 5. Subtract 8. Subtract 2. Subtract 11.,14
+745,4,Start with 14. Subtract 8. Multiply by 14. Add 3. Add 8.,95
+746,4,Start with 17. Subtract 2. Divide by 3. Multiply by 19. Add 1.,96
+747,4,Start with 16. Multiply by 4. Add 6. Divide by 7. Subtract 1.,9
+748,4,Start with 11. Multiply by 7. Divide by 11. Multiply by 6. Add 29.,71
+749,4,Start with 20. Multiply by 3. Divide by 3. Multiply by 2. Add 27.,67
+750,4,Start with 20. Divide by 10. Add 34. Multiply by 2. Divide by 3.,24
+751,4,Start with 7. Multiply by 2. Divide by 7. Subtract 1. Multiply by 55.,55
+752,4,Start with 19. Subtract 11. Subtract 7. Add 41. Subtract 20.,22
+753,4,Start with 12. Multiply by 3. Multiply by 2. Divide by 6. Divide by 3.,4
+754,4,Start with 17. Add 45. Add 20. Subtract 47. Add 18.,53
+755,4,Start with 9. Add 40. Subtract 9. Subtract 14. Subtract 5.,21
+756,4,Start with 2. Add 62. Divide by 16. Add 6. Add 26.,36
+757,4,Start with 5. Add 33. Add 3. Add 5. Divide by 23.,2
+758,4,Start with 20. Add 26. Add 12. Add 23. Subtract 4.,77
+759,4,Start with 18. Subtract 7. Add 25. Add 62. Add 1.,99
+760,4,Start with 18. Subtract 16. Add 47. Add 45. Subtract 76.,18
+761,4,Start with 13. Subtract 7. Divide by 3. Add 28. Subtract 17.,13
+762,4,Start with 11. Add 72. Subtract 6. Divide by 7. Multiply by 7.,77
+763,4,Start with 5. Add 19. Divide by 6. Divide by 2. Add 89.,91
+764,4,Start with 4. Subtract 2. Add 87. Add 1. Add 3.,93
+765,4,Start with 11. Add 85. Divide by 24. Divide by 2. Subtract 1.,1
+766,4,Start with 5. Multiply by 14. Add 15. Add 6. Divide by 13.,7
+767,4,Start with 9. Divide by 3. Multiply by 21. Add 6. Subtract 9.,60
+768,4,Start with 20. Divide by 10. Add 42. Multiply by 2. Divide by 11.,8
+769,4,Start with 17. Multiply by 2. Multiply by 2. Divide by 17. Subtract 2.,2
+770,4,Start with 15. Multiply by 5. Divide by 15. Multiply by 18. Subtract 59.,31
+771,4,Start with 8. Subtract 6. Add 96. Subtract 60. Divide by 19.,2
+772,4,Start with 16. Divide by 2. Add 31. Subtract 10. Multiply by 3.,87
+773,4,Start with 2. Subtract 1. Add 40. Subtract 30. Subtract 8.,3
+774,4,Start with 12. Divide by 4. Add 9. Add 53. Add 24.,89
+775,4,Start with 8. Subtract 3. Subtract 4. Add 53. Subtract 17.,37
+776,4,Start with 12. Add 70. Divide by 41. Multiply by 32. Add 16.,80
+777,4,Start with 19. Add 50. Add 10. Subtract 47. Multiply by 2.,64
+778,4,Start with 7. Add 57. Subtract 41. Multiply by 3. Subtract 53.,16
+779,4,Start with 10. Multiply by 3. Divide by 5. Add 54. Subtract 39.,21
+780,4,Start with 7. Multiply by 12. Divide by 21. Add 83. Add 3.,90
+781,4,Start with 12. Add 74. Divide by 2. Subtract 8. Multiply by 2.,70
+782,4,Start with 11. Subtract 4. Multiply by 3. Subtract 14. Multiply by 7.,49
+783,4,Start with 10. Subtract 3. Add 7. Divide by 7. Subtract 1.,1
+784,4,Start with 15. Subtract 3. Subtract 7. Multiply by 6. Subtract 1.,29
+785,4,Start with 6. Divide by 3. Add 89. Add 7. Divide by 7.,14
+786,4,Start with 7. Subtract 5. Add 64. Subtract 44. Multiply by 3.,66
+787,4,Start with 6. Subtract 3. Add 15. Multiply by 4. Divide by 2.,36
+788,4,Start with 16. Divide by 4. Add 91. Divide by 19. Add 59.,64
+789,4,Start with 7. Add 66. Subtract 35. Multiply by 2. Subtract 75.,1
+790,4,Start with 9. Add 64. Subtract 13. Divide by 10. Add 4.,10
+791,4,Start with 20. Multiply by 2. Add 54. Divide by 47. Multiply by 11.,22
+792,4,Start with 16. Add 81. Add 2. Divide by 3. Divide by 11.,3
+793,4,Start with 8. Add 7. Divide by 5. Multiply by 22. Subtract 8.,58
+794,4,Start with 10. Add 23. Divide by 3. Add 52. Divide by 3.,21
+795,4,Start with 14. Add 37. Subtract 42. Subtract 3. Divide by 2.,3
+796,4,Start with 15. Divide by 5. Multiply by 13. Divide by 13. Add 81.,84
+797,4,Start with 9. Multiply by 10. Subtract 55. Subtract 19. Multiply by 6.,96
+798,4,Start with 18. Add 55. Add 14. Add 2. Add 8.,97
+799,4,Start with 8. Divide by 2. Multiply by 4. Multiply by 6. Subtract 34.,62
+800,5,Start with 6. Multiply by 2. Divide by 3. Multiply by 5. Add 3. Subtract 7.,16
+801,5,Start with 15. Add 81. Subtract 69. Divide by 3. Subtract 2. Subtract 3.,4
+802,5,Start with 12. Subtract 1. Subtract 2. Multiply by 8. Divide by 12. Add 64.,70
+803,5,Start with 16. Multiply by 3. Divide by 8. Subtract 4. Subtract 1. Multiply by 88.,88
+804,5,Start with 7. Add 38. Subtract 29. Add 65. Subtract 64. Multiply by 2.,34
+805,5,Start with 3. Multiply by 25. Subtract 34. Multiply by 2. Divide by 2. Add 4.,45
+806,5,Start with 6. Multiply by 13. Subtract 55. Multiply by 3. Divide by 3. Add 12.,35
+807,5,Start with 11. Add 37. Subtract 14. Subtract 12. Divide by 11. Add 1.,3
+808,5,Start with 6. Multiply by 14. Divide by 4. Multiply by 4. Divide by 21. Divide by 2.,2
+809,5,Start with 14. Divide by 2. Subtract 4. Multiply by 23. Add 18. Divide by 3.,29
+810,5,Start with 20. Divide by 5. Multiply by 19. Add 21. Subtract 16. Add 18.,99
+811,5,Start with 18. Add 3. Subtract 4. Add 69. Subtract 24. Divide by 2.,31
+812,5,Start with 5. Add 13. Multiply by 3. Divide by 6. Multiply by 4. Add 12.,48
+813,5,Start with 8. Multiply by 5. Multiply by 2. Divide by 40. Add 66. Add 25.,93
+814,5,Start with 16. Add 11. Subtract 21. Subtract 5. Multiply by 28. Divide by 4.,7
+815,5,Start with 11. Subtract 2. Multiply by 8. Add 23. Subtract 16. Add 5.,84
+816,5,Start with 7. Subtract 4. Add 72. Divide by 25. Add 51. Add 35.,89
+817,5,Start with 13. Add 49. Add 23. Add 7. Divide by 4. Add 2.,25
+818,5,Start with 10. Subtract 4. Add 67. Subtract 36. Add 13. Subtract 44.,6
+819,5,Start with 3. Add 42. Multiply by 2. Divide by 15. Add 36. Divide by 2.,21
+820,5,Start with 9. Add 26. Add 22. Subtract 22. Divide by 7. Add 9.,14
+821,5,Start with 20. Add 43. Add 17. Divide by 8. Divide by 2. Add 61.,66
+822,5,Start with 3. Add 49. Divide by 13. Add 89. Add 1. Add 2.,96
+823,5,Start with 15. Add 62. Subtract 57. Subtract 6. Multiply by 3. Multiply by 2.,84
+824,5,Start with 18. Add 46. Add 20. Subtract 75. Multiply by 10. Divide by 5.,18
+825,5,Start with 13. Subtract 1. Divide by 3. Multiply by 3. Multiply by 3. Multiply by 2.,72
+826,5,Start with 4. Divide by 2. Multiply by 14. Subtract 22. Subtract 4. Subtract 1.,1
+827,5,Start with 9. Add 60. Divide by 3. Subtract 8. Add 62. Subtract 43.,34
+828,5,Start with 8. Subtract 3. Multiply by 7. Add 29. Add 17. Subtract 23.,58
+829,5,Start with 7. Multiply by 6. Subtract 7. Subtract 2. Subtract 9. Add 49.,73
+830,5,Start with 9. Add 7. Subtract 11. Multiply by 10. Subtract 9. Multiply by 2.,82
+831,5,Start with 18. Subtract 13. Add 83. Divide by 22. Add 48. Subtract 32.,20
+832,5,Start with 9. Divide by 3. Multiply by 30. Divide by 6. Add 51. Subtract 28.,38
+833,5,Start with 10. Multiply by 3. Divide by 3. Divide by 2. Subtract 3. Multiply by 30.,60
+834,5,Start with 14. Divide by 2. Multiply by 4. Divide by 14. Multiply by 16. Multiply by 3.,96
+835,5,Start with 9. Add 27. Divide by 6. Subtract 2. Divide by 2. Subtract 1.,1
+836,5,Start with 6. Multiply by 7. Multiply by 2. Add 7. Add 4. Subtract 51.,44
+837,5,Start with 17. Add 4. Subtract 6. Add 26. Subtract 5. Add 59.,95
+838,5,Start with 18. Divide by 2. Multiply by 9. Subtract 8. Subtract 48. Multiply by 2.,50
+839,5,Start with 5. Subtract 2. Multiply by 28. Divide by 21. Divide by 2. Subtract 1.,1
+840,5,Start with 16. Add 60. Divide by 2. Subtract 6. Multiply by 3. Divide by 24.,4
+841,5,Start with 7. Subtract 3. Add 81. Divide by 17. Add 86. Subtract 9.,82
+842,5,Start with 8. Multiply by 10. Divide by 2. Divide by 8. Subtract 1. Multiply by 4.,16
+843,5,Start with 5. Subtract 4. Add 22. Add 10. Subtract 1. Multiply by 3.,96
+844,5,Start with 16. Divide by 2. Add 77. Add 1. Divide by 2. Multiply by 2.,86
+845,5,Start with 4. Subtract 1. Subtract 2. Multiply by 5. Subtract 1. Subtract 2.,2
+846,5,Start with 7. Subtract 1. Add 54. Subtract 33. Add 14. Subtract 21.,20
+847,5,Start with 2. Multiply by 26. Subtract 14. Add 30. Divide by 4. Multiply by 2.,34
+848,5,Start with 12. Multiply by 2. Subtract 20. Multiply by 20. Divide by 40. Add 49.,51
+849,5,Start with 11. Subtract 4. Add 55. Subtract 49. Add 32. Add 40.,85
+850,5,Start with 11. Add 26. Add 10. Subtract 25. Multiply by 2. Divide by 2.,22
+851,5,Start with 12. Add 44. Divide by 4. Multiply by 3. Add 35. Subtract 7.,70
+852,5,Start with 16. Subtract 11. Subtract 1. Divide by 2. Multiply by 33. Subtract 9.,57
+853,5,Start with 4. Multiply by 12. Divide by 4. Multiply by 7. Divide by 21. Divide by 2.,2
+854,5,Start with 6. Multiply by 6. Add 16. Subtract 39. Multiply by 6. Divide by 39.,2
+855,5,Start with 14. Subtract 12. Add 76. Add 3. Add 17. Divide by 7.,14
+856,5,Start with 4. Add 90. Subtract 54. Divide by 10. Add 54. Add 19.,77
+857,5,Start with 7. Subtract 1. Multiply by 6. Divide by 2. Divide by 9. Add 16.,18
+858,5,Start with 4. Subtract 2. Subtract 1. Add 22. Subtract 15. Divide by 2.,4
+859,5,Start with 9. Add 33. Subtract 31. Multiply by 3. Divide by 3. Multiply by 9.,99
+860,5,Start with 12. Multiply by 8. Subtract 75. Divide by 3. Add 91. Subtract 39.,59
+861,5,Start with 6. Subtract 4. Add 32. Add 5. Multiply by 2. Divide by 3.,26
+862,5,Start with 2. Add 76. Add 19. Add 2. Divide by 11. Subtract 2.,7
+863,5,Start with 3. Subtract 1. Add 74. Divide by 4. Multiply by 3. Add 6.,63
+864,5,Start with 3. Multiply by 14. Subtract 10. Add 39. Add 28. Subtract 28.,71
+865,5,Start with 15. Subtract 2. Subtract 9. Multiply by 10. Multiply by 2. Subtract 49.,31
+866,5,Start with 9. Subtract 2. Multiply by 6. Divide by 2. Divide by 3. Add 88.,95
+867,5,Start with 13. Add 69. Subtract 71. Multiply by 8. Divide by 11. Subtract 5.,3
+868,5,Start with 6. Subtract 4. Multiply by 38. Add 9. Subtract 7. Subtract 48.,30
+869,5,Start with 4. Multiply by 11. Multiply by 2. Divide by 8. Subtract 2. Multiply by 3.,27
+870,5,Start with 4. Add 37. Subtract 36. Add 64. Subtract 2. Add 28.,95
+871,5,Start with 16. Add 22. Divide by 2. Multiply by 3. Subtract 5. Add 24.,76
+872,5,Start with 14. Subtract 3. Multiply by 7. Add 4. Divide by 9. Divide by 3.,3
+873,5,Start with 13. Add 2. Add 13. Multiply by 3. Subtract 63. Divide by 3.,7
+874,5,Start with 6. Multiply by 7. Add 48. Divide by 15. Divide by 2. Subtract 2.,1
+875,5,Start with 6. Subtract 4. Add 54. Subtract 48. Multiply by 7. Add 3.,59
+876,5,Start with 12. Subtract 7. Multiply by 2. Add 56. Subtract 62. Add 38.,42
+877,5,Start with 6. Multiply by 13. Divide by 26. Add 24. Divide by 3. Subtract 5.,4
+878,5,Start with 17. Add 14. Multiply by 2. Subtract 13. Divide by 7. Subtract 2.,5
+879,5,Start with 15. Add 68. Subtract 40. Add 45. Add 11. Divide by 9.,11
+880,5,Start with 18. Subtract 14. Multiply by 22. Divide by 2. Divide by 11. Add 15.,19
+881,5,Start with 12. Add 28. Subtract 19. Add 61. Add 9. Add 2.,93
+882,5,Start with 12. Divide by 4. Subtract 1. Multiply by 8. Divide by 8. Multiply by 2.,4
+883,5,Start with 20. Add 25. Add 13. Subtract 46. Add 58. Add 4.,74
+884,5,Start with 13. Subtract 8. Subtract 1. Divide by 2. Multiply by 6. Multiply by 5.,60
+885,5,Start with 10. Multiply by 2. Add 32. Subtract 14. Multiply by 2. Subtract 1.,75
+886,5,Start with 15. Subtract 7. Add 19. Subtract 12. Add 84. Subtract 37.,62
+887,5,Start with 12. Multiply by 3. Add 25. Add 29. Subtract 62. Subtract 27.,1
+888,5,Start with 4. Add 42. Add 9. Divide by 5. Multiply by 8. Subtract 46.,42
+889,5,Start with 20. Add 10. Divide by 6. Multiply by 7. Add 4. Add 10.,49
+890,5,Start with 2. Multiply by 38. Subtract 54. Add 20. Subtract 12. Add 61.,91
+891,5,Start with 18. Add 21. Subtract 1. Add 26. Add 28. Subtract 88.,4
+892,5,Start with 14. Multiply by 6. Add 1. Divide by 5. Subtract 13. Subtract 1.,3
+893,5,Start with 14. Add 22. Divide by 2. Divide by 6. Multiply by 29. Divide by 3.,29
+894,5,Start with 8. Add 71. Add 7. Subtract 82. Add 5. Multiply by 5.,45
+895,5,Start with 3. Multiply by 22. Add 6. Add 10. Divide by 2. Add 23.,64
+896,5,Start with 13. Multiply by 3. Divide by 3. Subtract 6. Multiply by 8. Divide by 28.,2
+897,5,Start with 20. Add 5. Subtract 10. Add 21. Divide by 3. Divide by 6.,2
+898,5,Start with 7. Add 65. Add 17. Subtract 78. Subtract 9. Subtract 1.,1
+899,5,Start with 6. Add 40. Subtract 36. Divide by 2. Add 64. Add 4.,73
+900,5,Start with 4. Divide by 2. Multiply by 38. Subtract 47. Multiply by 3. Subtract 12.,75
+901,5,Start with 10. Add 57. Subtract 18. Divide by 7. Multiply by 11. Divide by 11.,7
+902,5,Start with 6. Multiply by 15. Add 2. Add 3. Subtract 49. Add 11.,57
+903,5,Start with 15. Add 26. Add 26. Subtract 43. Add 9. Divide by 11.,3
+904,5,Start with 10. Multiply by 9. Divide by 2. Subtract 35. Divide by 2. Add 61.,66
+905,5,Start with 12. Multiply by 8. Subtract 39. Add 11. Add 7. Divide by 15.,5
+906,5,Start with 12. Divide by 4. Add 2. Subtract 2. Add 59. Subtract 60.,2
+907,5,Start with 15. Divide by 5. Multiply by 13. Add 36. Subtract 21. Divide by 18.,3
+908,5,Start with 5. Add 64. Add 24. Add 5. Add 1. Divide by 33.,3
+909,5,Start with 10. Subtract 9. Add 21. Subtract 11. Add 27. Divide by 2.,19
+910,5,Start with 2. Add 80. Add 3. Divide by 17. Add 4. Subtract 3.,6
+911,5,Start with 10. Subtract 2. Subtract 2. Divide by 2. Multiply by 8. Add 15.,39
+912,5,Start with 10. Divide by 2. Add 12. Add 10. Subtract 16. Multiply by 7.,77
+913,5,Start with 12. Multiply by 4. Add 31. Subtract 77. Add 70. Add 1.,73
+914,5,Start with 19. Subtract 1. Multiply by 3. Add 14. Subtract 47. Add 15.,36
+915,5,Start with 5. Subtract 1. Multiply by 12. Multiply by 2. Subtract 92. Multiply by 12.,48
+916,5,Start with 14. Subtract 5. Divide by 3. Multiply by 15. Subtract 7. Add 36.,74
+917,5,Start with 11. Add 17. Multiply by 3. Add 1. Add 9. Divide by 2.,47
+918,5,Start with 12. Subtract 7. Add 29. Add 22. Subtract 6. Add 13.,63
+919,5,Start with 20. Divide by 10. Add 82. Subtract 58. Multiply by 2. Subtract 34.,18
+920,5,Start with 14. Add 25. Subtract 32. Add 14. Subtract 11. Divide by 2.,5
+921,5,Start with 6. Multiply by 5. Multiply by 3. Divide by 15. Subtract 4. Add 80.,82
+922,5,Start with 15. Subtract 3. Divide by 4. Subtract 1. Add 19. Multiply by 3.,63
+923,5,Start with 7. Add 35. Add 2. Subtract 31. Add 85. Divide by 49.,2
+924,5,Start with 10. Subtract 9. Multiply by 79. Subtract 64. Divide by 5. Subtract 1.,2
+925,5,Start with 3. Add 5. Subtract 5. Add 35. Subtract 16. Add 9.,31
+926,5,Start with 11. Multiply by 5. Add 11. Add 21. Subtract 9. Divide by 3.,26
+927,5,Start with 17. Subtract 14. Multiply by 23. Divide by 3. Subtract 6. Add 34.,51
+928,5,Start with 20. Add 1. Subtract 16. Add 32. Multiply by 2. Divide by 2.,37
+929,5,Start with 17. Multiply by 4. Divide by 17. Divide by 2. Multiply by 2. Multiply by 13.,52
+930,5,Start with 18. Multiply by 2. Multiply by 2. Divide by 12. Add 29. Multiply by 2.,70
+931,5,Start with 15. Add 46. Add 1. Divide by 2. Multiply by 3. Add 2.,95
+932,5,Start with 8. Multiply by 6. Subtract 9. Divide by 13. Multiply by 14. Subtract 20.,22
+933,5,Start with 5. Multiply by 4. Multiply by 2. Add 10. Divide by 2. Subtract 17.,8
+934,5,Start with 2. Multiply by 13. Divide by 2. Add 85. Divide by 7. Subtract 3.,11
+935,5,Start with 2. Multiply by 12. Subtract 12. Divide by 3. Divide by 2. Multiply by 47.,94
+936,5,Start with 20. Divide by 5. Add 59. Subtract 46. Subtract 5. Multiply by 4.,48
+937,5,Start with 17. Multiply by 3. Divide by 17. Add 17. Divide by 5. Divide by 2.,2
+938,5,Start with 9. Divide by 3. Add 86. Add 2. Add 8. Subtract 87.,12
+939,5,Start with 7. Add 42. Add 7. Divide by 28. Multiply by 30. Add 25.,85
+940,5,Start with 16. Subtract 11. Subtract 3. Subtract 1. Multiply by 27. Divide by 3.,9
+941,5,Start with 8. Divide by 2. Subtract 1. Add 1. Add 47. Add 27.,78
+942,5,Start with 7. Multiply by 6. Multiply by 2. Divide by 28. Multiply by 17. Add 34.,85
+943,5,Start with 10. Multiply by 2. Divide by 2. Add 44. Add 27. Divide by 9.,9
+944,5,Start with 19. Subtract 11. Multiply by 12. Add 1. Subtract 31. Subtract 64.,2
+945,5,Start with 8. Multiply by 10. Subtract 78. Add 49. Add 44. Add 1.,96
+946,5,Start with 11. Add 6. Add 41. Subtract 23. Divide by 5. Subtract 3.,4
+947,5,Start with 11. Multiply by 5. Add 8. Subtract 24. Subtract 10. Subtract 2.,27
+948,5,Start with 10. Multiply by 8. Divide by 40. Multiply by 3. Add 49. Add 25.,80
+949,5,Start with 15. Add 74. Add 10. Divide by 11. Multiply by 4. Divide by 6.,6
+950,5,Start with 10. Divide by 2. Subtract 2. Subtract 2. Add 44. Multiply by 2.,90
+951,5,Start with 7. Multiply by 4. Multiply by 2. Divide by 4. Subtract 2. Subtract 11.,1
+952,5,Start with 19. Add 30. Subtract 4. Divide by 9. Multiply by 10. Add 2.,52
+953,5,Start with 15. Add 10. Subtract 21. Subtract 2. Multiply by 20. Multiply by 2.,80
+954,5,Start with 12. Divide by 4. Add 25. Add 38. Divide by 3. Divide by 11.,2
+955,5,Start with 18. Divide by 9. Add 55. Subtract 23. Add 17. Subtract 26.,25
+956,5,Start with 12. Multiply by 2. Add 73. Subtract 67. Multiply by 3. Divide by 9.,10
+957,5,Start with 3. Multiply by 15. Divide by 15. Multiply by 19. Subtract 37. Subtract 11.,9
+958,5,Start with 19. Subtract 17. Multiply by 12. Subtract 1. Add 6. Subtract 18.,11
+959,5,Start with 6. Multiply by 11. Subtract 49. Add 29. Add 44. Subtract 26.,64
+960,5,Start with 17. Multiply by 4. Divide by 4. Subtract 7. Divide by 2. Subtract 2.,3
+961,5,Start with 7. Add 5. Divide by 6. Add 89. Divide by 13. Subtract 5.,2
+962,5,Start with 11. Multiply by 9. Divide by 33. Subtract 1. Multiply by 38. Add 6.,82
+963,5,Start with 2. Subtract 1. Add 12. Multiply by 7. Subtract 43. Add 23.,71
+964,5,Start with 3. Add 21. Add 37. Add 20. Divide by 3. Divide by 3.,9
+965,5,Start with 14. Subtract 3. Add 35. Multiply by 2. Add 1. Divide by 3.,31
+966,5,Start with 20. Divide by 10. Add 25. Add 40. Subtract 42. Add 55.,80
+967,5,Start with 15. Divide by 5. Multiply by 32. Divide by 8. Add 69. Subtract 65.,16
+968,5,Start with 13. Subtract 9. Divide by 2. Add 58. Divide by 5. Divide by 2.,6
+969,5,Start with 8. Multiply by 9. Subtract 32. Add 6. Add 10. Subtract 26.,30
+970,5,Start with 15. Divide by 5. Subtract 2. Add 20. Divide by 3. Multiply by 7.,49
+971,5,Start with 3. Add 55. Subtract 32. Subtract 6. Divide by 10. Add 18.,20
+972,5,Start with 15. Subtract 3. Subtract 3. Divide by 3. Add 9. Multiply by 2.,24
+973,5,Start with 12. Multiply by 2. Subtract 2. Subtract 20. Add 60. Divide by 2.,31
+974,5,Start with 20. Multiply by 2. Divide by 2. Multiply by 4. Subtract 28. Add 18.,70
+975,5,Start with 12. Subtract 10. Multiply by 39. Add 20. Subtract 36. Divide by 31.,2
+976,5,Start with 12. Subtract 2. Subtract 1. Subtract 3. Divide by 3. Add 55.,57
+977,5,Start with 6. Multiply by 15. Add 7. Subtract 72. Subtract 15. Multiply by 9.,90
+978,5,Start with 2. Multiply by 25. Add 30. Divide by 16. Multiply by 15. Subtract 28.,47
+979,5,Start with 8. Subtract 4. Divide by 2. Multiply by 35. Subtract 25. Add 1.,46
+980,5,Start with 4. Multiply by 15. Add 8. Subtract 8. Subtract 29. Subtract 21.,10
+981,5,Start with 3. Subtract 2. Multiply by 79. Add 7. Subtract 65. Divide by 7.,3
+982,5,Start with 8. Subtract 6. Multiply by 25. Add 30. Subtract 11. Add 29.,98
+983,5,Start with 3. Subtract 2. Multiply by 92. Subtract 37. Subtract 12. Multiply by 2.,86
+984,5,Start with 10. Subtract 4. Multiply by 4. Divide by 4. Subtract 3. Subtract 2.,1
+985,5,Start with 13. Multiply by 7. Add 8. Divide by 9. Multiply by 2. Multiply by 4.,88
+986,5,Start with 9. Multiply by 10. Divide by 3. Divide by 6. Multiply by 15. Add 9.,84
+987,5,Start with 15. Multiply by 2. Add 32. Subtract 10. Subtract 44. Subtract 5.,3
+988,5,Start with 5. Multiply by 17. Add 9. Divide by 47. Subtract 1. Multiply by 62.,62
+989,5,Start with 7. Add 31. Multiply by 2. Divide by 19. Add 44. Subtract 33.,15
+990,5,Start with 17. Add 25. Divide by 2. Add 28. Subtract 20. Subtract 14.,15
+991,5,Start with 14. Add 2. Divide by 2. Add 41. Multiply by 2. Add 1.,99
+992,5,Start with 18. Multiply by 4. Divide by 18. Multiply by 24. Add 2. Divide by 14.,7
+993,5,Start with 7. Add 11. Multiply by 2. Add 9. Divide by 5. Subtract 8.,1
+994,5,Start with 18. Divide by 9. Multiply by 4. Multiply by 3. Divide by 4. Subtract 3.,3
+995,5,Start with 15. Divide by 3. Add 25. Subtract 19. Multiply by 6. Add 20.,86
+996,5,Start with 11. Subtract 5. Multiply by 2. Add 53. Divide by 5. Subtract 1.,12
+997,5,Start with 12. Divide by 2. Subtract 2. Multiply by 9. Multiply by 2. Divide by 9.,8
+998,5,Start with 8. Multiply by 11. Subtract 60. Multiply by 3. Add 4. Add 11.,99
+999,5,Start with 9. Subtract 8. Multiply by 28. Divide by 7. Multiply by 5. Subtract 11.,9
+1000,6,Start with 9. Multiply by 7. Add 24. Subtract 38. Subtract 20. Multiply by 2. Add 37.,95
+1001,6,Start with 6. Divide by 2. Multiply by 18. Subtract 24. Add 66. Subtract 67. Multiply by 3.,87
+1002,6,Start with 14. Divide by 7. Subtract 1. Multiply by 69. Subtract 62. Multiply by 4. Multiply by 3.,84
+1003,6,Start with 7. Add 89. Add 3. Divide by 9. Subtract 4. Subtract 6. Multiply by 93.,93
+1004,6,Start with 18. Divide by 9. Add 64. Subtract 21. Divide by 5. Add 9. Multiply by 5.,90
+1005,6,Start with 7. Subtract 5. Multiply by 44. Subtract 21. Subtract 42. Divide by 5. Subtract 4.,1
+1006,6,Start with 19. Subtract 17. Add 38. Divide by 20. Subtract 1. Multiply by 19. Multiply by 2.,38
+1007,6,Start with 16. Multiply by 3. Multiply by 2. Divide by 12. Subtract 3. Subtract 2. Multiply by 18.,54
+1008,6,Start with 14. Multiply by 5. Add 26. Subtract 7. Add 9. Divide by 2. Divide by 7.,7
+1009,6,Start with 20. Add 43. Divide by 3. Add 10. Multiply by 2. Divide by 2. Multiply by 2.,62
+1010,6,Start with 16. Add 58. Divide by 2. Subtract 22. Add 10. Divide by 5. Multiply by 12.,60
+1011,6,Start with 9. Add 75. Subtract 42. Multiply by 2. Divide by 6. Subtract 13. Multiply by 75.,75
+1012,6,Start with 16. Multiply by 2. Subtract 27. Subtract 4. Multiply by 5. Add 57. Subtract 56.,6
+1013,6,Start with 13. Subtract 12. Add 41. Subtract 27. Subtract 4. Add 27. Divide by 2.,19
+1014,6,Start with 11. Multiply by 8. Add 11. Subtract 48. Add 17. Divide by 17. Subtract 1.,3
+1015,6,Start with 15. Add 6. Multiply by 4. Add 7. Divide by 7. Add 21. Subtract 7.,27
+1016,6,Start with 11. Multiply by 7. Add 15. Subtract 86. Subtract 5. Multiply by 68. Subtract 67.,1
+1017,6,Start with 19. Subtract 10. Add 17. Subtract 12. Divide by 7. Add 58. Add 28.,88
+1018,6,Start with 13. Subtract 3. Multiply by 4. Divide by 5. Multiply by 2. Multiply by 2. Divide by 4.,8
+1019,6,Start with 9. Multiply by 9. Add 7. Divide by 4. Subtract 1. Subtract 10. Subtract 4.,7
+1020,6,Start with 20. Add 7. Subtract 15. Multiply by 6. Subtract 57. Divide by 5. Multiply by 29.,87
+1021,6,Start with 17. Add 19. Subtract 5. Add 46. Divide by 7. Add 36. Multiply by 2.,94
+1022,6,Start with 7. Multiply by 6. Subtract 26. Divide by 2. Multiply by 5. Divide by 5. Add 83.,91
+1023,6,Start with 19. Subtract 3. Multiply by 4. Divide by 4. Divide by 4. Divide by 2. Add 31.,33
+1024,6,Start with 18. Multiply by 3. Divide by 18. Subtract 2. Multiply by 89. Add 1. Divide by 6.,15
+1025,6,Start with 8. Add 64. Divide by 6. Subtract 10. Subtract 1. Multiply by 7. Add 49.,56
+1026,6,Start with 7. Add 33. Subtract 26. Divide by 7. Add 69. Subtract 37. Multiply by 2.,68
+1027,6,Start with 19. Multiply by 5. Add 2. Add 1. Divide by 2. Subtract 31. Add 62.,80
+1028,6,Start with 4. Add 89. Add 1. Subtract 31. Add 28. Divide by 13. Subtract 4.,3
+1029,6,Start with 8. Subtract 6. Multiply by 5. Multiply by 8. Subtract 49. Multiply by 2. Divide by 31.,2
+1030,6,Start with 2. Add 57. Subtract 5. Subtract 16. Subtract 34. Multiply by 11. Divide by 4.,11
+1031,6,Start with 14. Multiply by 2. Add 8. Subtract 25. Add 73. Subtract 16. Add 28.,96
+1032,6,Start with 12. Divide by 3. Multiply by 23. Divide by 46. Add 67. Subtract 56. Subtract 3.,10
+1033,6,Start with 20. Divide by 4. Add 83. Subtract 52. Divide by 9. Subtract 1. Multiply by 11.,33
+1034,6,Start with 12. Divide by 2. Multiply by 12. Divide by 3. Subtract 3. Subtract 3. Divide by 2.,9
+1035,6,Start with 15. Multiply by 2. Multiply by 3. Add 3. Subtract 72. Subtract 18. Subtract 2.,1
+1036,6,Start with 5. Add 86. Subtract 26. Subtract 42. Multiply by 3. Divide by 3. Subtract 12.,11
+1037,6,Start with 8. Divide by 4. Add 67. Divide by 3. Subtract 16. Multiply by 7. Multiply by 2.,98
+1038,6,Start with 4. Multiply by 7. Add 48. Add 3. Subtract 20. Add 37. Subtract 31.,65
+1039,6,Start with 4. Multiply by 7. Add 12. Add 46. Add 2. Subtract 1. Subtract 56.,31
+1040,6,Start with 18. Subtract 7. Subtract 8. Add 26. Add 64. Divide by 3. Multiply by 3.,93
+1041,6,Start with 7. Multiply by 5. Add 34. Divide by 3. Subtract 18. Add 74. Add 7.,86
+1042,6,Start with 7. Add 51. Add 41. Subtract 76. Subtract 10. Multiply by 6. Subtract 53.,25
+1043,6,Start with 13. Multiply by 7. Subtract 8. Add 14. Add 1. Add 1. Divide by 3.,33
+1044,6,Start with 2. Subtract 1. Multiply by 86. Divide by 2. Subtract 10. Divide by 3. Multiply by 5.,55
+1045,6,Start with 8. Add 42. Add 45. Divide by 5. Multiply by 4. Divide by 38. Subtract 1.,1
+1046,6,Start with 2. Subtract 1. Multiply by 47. Add 40. Divide by 29. Subtract 1. Subtract 1.,1
+1047,6,Start with 11. Multiply by 2. Divide by 2. Multiply by 6. Subtract 32. Subtract 25. Add 55.,64
+1048,6,Start with 3. Add 83. Divide by 43. Multiply by 22. Divide by 2. Subtract 17. Multiply by 3.,15
+1049,6,Start with 6. Subtract 2. Divide by 2. Add 42. Add 25. Subtract 51. Subtract 1.,17
+1050,6,Start with 8. Multiply by 11. Divide by 2. Add 14. Divide by 2. Add 63. Add 1.,93
+1051,6,Start with 3. Multiply by 2. Subtract 3. Add 1. Add 39. Add 29. Add 13.,85
+1052,6,Start with 5. Subtract 1. Add 93. Add 1. Divide by 49. Subtract 1. Add 35.,36
+1053,6,Start with 14. Add 49. Divide by 3. Add 5. Subtract 16. Subtract 7. Add 60.,63
+1054,6,Start with 8. Multiply by 2. Subtract 1. Divide by 3. Multiply by 11. Subtract 8. Add 14.,61
+1055,6,Start with 4. Divide by 2. Add 60. Add 18. Subtract 73. Add 50. Divide by 3.,19
+1056,6,Start with 20. Divide by 10. Add 30. Multiply by 3. Subtract 90. Subtract 1. Multiply by 5.,25
+1057,6,Start with 20. Divide by 10. Multiply by 9. Multiply by 2. Divide by 3. Add 26. Subtract 10.,28
+1058,6,Start with 8. Add 25. Multiply by 3. Subtract 62. Multiply by 2. Subtract 28. Divide by 2.,23
+1059,6,Start with 10. Add 53. Subtract 4. Subtract 49. Divide by 5. Multiply by 4. Subtract 7.,1
+1060,6,Start with 16. Multiply by 6. Divide by 6. Add 17. Subtract 31. Multiply by 41. Divide by 41.,2
+1061,6,Start with 11. Subtract 4. Multiply by 7. Multiply by 2. Subtract 36. Subtract 17. Multiply by 2.,90
+1062,6,Start with 17. Multiply by 2. Divide by 17. Subtract 1. Multiply by 51. Add 21. Divide by 3.,24
+1063,6,Start with 5. Add 32. Subtract 27. Add 29. Multiply by 2. Divide by 13. Add 79.,85
+1064,6,Start with 9. Subtract 5. Subtract 2. Subtract 1. Multiply by 59. Add 14. Add 8.,81
+1065,6,Start with 14. Divide by 7. Add 47. Subtract 25. Add 3. Divide by 9. Add 56.,59
+1066,6,Start with 4. Subtract 3. Add 21. Divide by 2. Multiply by 2. Add 33. Subtract 6.,49
+1067,6,Start with 10. Multiply by 4. Divide by 4. Subtract 7. Multiply by 21. Subtract 11. Divide by 2.,26
+1068,6,Start with 15. Subtract 3. Add 31. Add 2. Subtract 13. Multiply by 2. Divide by 2.,32
+1069,6,Start with 16. Divide by 8. Subtract 1. Add 84. Subtract 39. Divide by 23. Subtract 1.,1
+1070,6,Start with 14. Subtract 8. Add 92. Subtract 60. Divide by 19. Multiply by 15. Divide by 6.,5
+1071,6,Start with 6. Add 19. Subtract 7. Divide by 2. Multiply by 11. Divide by 33. Multiply by 19.,57
+1072,6,Start with 17. Multiply by 2. Divide by 2. Add 59. Subtract 44. Divide by 8. Subtract 2.,2
+1073,6,Start with 20. Subtract 11. Add 39. Multiply by 2. Divide by 6. Divide by 2. Divide by 4.,2
+1074,6,Start with 3. Multiply by 27. Subtract 44. Add 43. Divide by 5. Subtract 12. Multiply by 17.,68
+1075,6,Start with 10. Multiply by 8. Divide by 4. Multiply by 3. Subtract 57. Add 43. Subtract 10.,36
+1076,6,Start with 7. Add 54. Subtract 3. Subtract 50. Divide by 2. Multiply by 22. Subtract 47.,41
+1077,6,Start with 18. Add 30. Subtract 3. Multiply by 2. Divide by 18. Multiply by 9. Add 26.,71
+1078,6,Start with 9. Multiply by 8. Add 18. Divide by 10. Subtract 3. Multiply by 10. Add 13.,73
+1079,6,Start with 5. Add 1. Multiply by 5. Multiply by 2. Add 18. Add 6. Subtract 15.,69
+1080,6,Start with 11. Multiply by 4. Divide by 11. Multiply by 14. Add 10. Add 18. Add 6.,90
+1081,6,Start with 15. Multiply by 2. Multiply by 3. Add 5. Divide by 5. Add 18. Multiply by 2.,74
+1082,6,Start with 13. Add 52. Add 7. Add 9. Divide by 3. Add 72. Divide by 9.,11
+1083,6,Start with 17. Add 28. Multiply by 2. Subtract 22. Subtract 66. Add 31. Add 53.,86
+1084,6,Start with 14. Add 76. Divide by 6. Multiply by 4. Divide by 4. Add 74. Add 3.,92
+1085,6,Start with 3. Add 94. Subtract 10. Subtract 51. Add 9. Subtract 14. Subtract 9.,22
+1086,6,Start with 5. Add 44. Add 14. Subtract 29. Add 19. Add 10. Divide by 3.,21
+1087,6,Start with 16. Multiply by 3. Divide by 2. Add 8. Multiply by 3. Add 3. Divide by 11.,9
+1088,6,Start with 11. Multiply by 8. Add 5. Divide by 31. Subtract 1. Subtract 1. Add 86.,87
+1089,6,Start with 4. Add 65. Divide by 3. Subtract 19. Divide by 2. Multiply by 2. Add 55.,59
+1090,6,Start with 20. Multiply by 2. Multiply by 2. Divide by 8. Subtract 3. Add 21. Add 30.,58
+1091,6,Start with 11. Add 59. Subtract 8. Subtract 43. Subtract 15. Subtract 1. Subtract 1.,2
+1092,6,Start with 13. Add 41. Divide by 9. Multiply by 12. Add 4. Add 17. Subtract 83.,10
+1093,6,Start with 9. Add 53. Add 36. Divide by 49. Add 80. Divide by 41. Subtract 1.,1
+1094,6,Start with 10. Subtract 4. Subtract 2. Divide by 2. Subtract 1. Add 90. Divide by 13.,7
+1095,6,Start with 2. Multiply by 17. Subtract 27. Multiply by 14. Divide by 7. Multiply by 4. Subtract 47.,9
+1096,6,Start with 13. Add 25. Multiply by 2. Subtract 41. Subtract 8. Subtract 13. Subtract 12.,2
+1097,6,Start with 18. Subtract 15. Subtract 1. Add 70. Add 2. Add 20. Divide by 2.,47
+1098,6,Start with 14. Subtract 11. Add 42. Subtract 15. Divide by 2. Subtract 7. Subtract 7.,1
+1099,6,Start with 5. Add 60. Add 33. Add 1. Divide by 3. Multiply by 2. Divide by 3.,22
+1100,6,Start with 14. Add 78. Subtract 12. Add 1. Subtract 50. Multiply by 2. Divide by 31.,2
+1101,6,Start with 11. Subtract 9. Multiply by 2. Multiply by 18. Add 15. Add 4. Subtract 44.,47
+1102,6,Start with 20. Multiply by 2. Multiply by 2. Subtract 77. Add 91. Divide by 47. Multiply by 41.,82
+1103,6,Start with 6. Subtract 4. Subtract 1. Add 73. Subtract 72. Subtract 1. Multiply by 54.,54
+1104,6,Start with 12. Divide by 4. Subtract 1. Subtract 1. Multiply by 86. Subtract 72. Subtract 13.,1
+1105,6,Start with 20. Multiply by 3. Subtract 55. Multiply by 18. Divide by 9. Subtract 1. Subtract 1.,8
+1106,6,Start with 4. Add 86. Add 4. Add 5. Divide by 11. Subtract 1. Add 7.,15
+1107,6,Start with 16. Divide by 2. Multiply by 3. Add 17. Subtract 21. Subtract 12. Subtract 6.,2
+1108,6,Start with 19. Subtract 3. Subtract 8. Multiply by 2. Divide by 2. Add 22. Divide by 15.,2
+1109,6,Start with 9. Add 55. Add 16. Subtract 66. Add 41. Divide by 5. Add 60.,71
+1110,6,Start with 16. Divide by 2. Multiply by 12. Divide by 32. Add 38. Subtract 20. Subtract 9.,12
+1111,6,Start with 17. Subtract 6. Subtract 2. Add 81. Add 4. Subtract 34. Add 34.,94
+1112,6,Start with 15. Divide by 3. Subtract 2. Multiply by 9. Divide by 3. Divide by 3. Subtract 2.,1
+1113,6,Start with 12. Subtract 11. Add 21. Subtract 3. Subtract 13. Subtract 3. Multiply by 2.,6
+1114,6,Start with 4. Multiply by 18. Divide by 4. Add 10. Multiply by 2. Divide by 7. Subtract 5.,3
+1115,6,Start with 2. Multiply by 45. Divide by 3. Divide by 3. Multiply by 6. Divide by 20. Add 23.,26
+1116,6,Start with 17. Subtract 9. Add 50. Divide by 29. Multiply by 3. Multiply by 11. Add 21.,87
+1117,6,Start with 3. Add 26. Add 67. Add 3. Divide by 11. Divide by 3. Subtract 2.,1
+1118,6,Start with 2. Add 6. Add 6. Divide by 2. Multiply by 14. Add 1. Subtract 48.,51
+1119,6,Start with 12. Subtract 6. Subtract 1. Add 27. Subtract 1. Subtract 11. Add 44.,64
+1120,6,Start with 4. Subtract 3. Multiply by 29. Subtract 26. Multiply by 13. Multiply by 2. Subtract 18.,60
+1121,6,Start with 11. Subtract 10. Add 12. Subtract 1. Subtract 7. Subtract 1. Add 12.,16
+1122,6,Start with 17. Add 23. Divide by 2. Add 59. Subtract 28. Divide by 3. Add 57.,74
+1123,6,Start with 13. Multiply by 7. Subtract 32. Subtract 51. Subtract 5. Subtract 1. Multiply by 22.,44
+1124,6,Start with 3. Multiply by 14. Multiply by 2. Subtract 36. Subtract 20. Divide by 4. Add 50.,57
+1125,6,Start with 6. Add 24. Add 6. Add 8. Divide by 2. Divide by 11. Add 18.,20
+1126,6,Start with 18. Multiply by 2. Subtract 10. Add 37. Subtract 12. Divide by 3. Multiply by 2.,34
+1127,6,Start with 20. Multiply by 4. Add 11. Divide by 7. Subtract 3. Multiply by 6. Add 25.,85
+1128,6,Start with 4. Subtract 3. Add 95. Subtract 84. Multiply by 2. Multiply by 2. Divide by 12.,4
+1129,6,Start with 16. Subtract 12. Divide by 2. Multiply by 29. Add 28. Subtract 76. Add 3.,13
+1130,6,Start with 3. Subtract 1. Add 3. Subtract 3. Multiply by 27. Add 32. Subtract 73.,13
+1131,6,Start with 18. Divide by 2. Add 5. Add 27. Add 2. Add 52. Add 4.,99
+1132,6,Start with 3. Subtract 2. Add 47. Divide by 8. Subtract 4. Multiply by 21. Add 13.,55
+1133,6,Start with 20. Divide by 10. Subtract 1. Add 45. Subtract 35. Add 68. Add 12.,91
+1134,6,Start with 10. Multiply by 8. Subtract 51. Subtract 14. Divide by 3. Subtract 1. Divide by 2.,2
+1135,6,Start with 15. Divide by 5. Add 13. Divide by 2. Divide by 2. Multiply by 17. Add 10.,78
+1136,6,Start with 16. Multiply by 2. Subtract 17. Divide by 5. Subtract 1. Add 14. Subtract 2.,14
+1137,6,Start with 16. Multiply by 6. Subtract 85. Multiply by 8. Divide by 4. Multiply by 3. Add 3.,69
+1138,6,Start with 19. Multiply by 4. Subtract 14. Add 25. Divide by 3. Add 21. Subtract 23.,27
+1139,6,Start with 14. Divide by 7. Subtract 1. Add 97. Divide by 49. Subtract 1. Multiply by 56.,56
+1140,6,Start with 14. Divide by 7. Add 70. Subtract 55. Multiply by 3. Subtract 45. Divide by 3.,2
+1141,6,Start with 12. Divide by 4. Multiply by 22. Divide by 33. Multiply by 5. Add 15. Multiply by 2.,50
+1142,6,Start with 14. Subtract 12. Subtract 1. Add 45. Divide by 2. Multiply by 2. Subtract 31.,15
+1143,6,Start with 15. Add 41. Divide by 4. Add 53. Subtract 17. Divide by 2. Subtract 17.,8
+1144,6,Start with 2. Multiply by 5. Multiply by 2. Multiply by 4. Add 19. Divide by 11. Divide by 3.,3
+1145,6,Start with 15. Divide by 3. Multiply by 9. Multiply by 2. Subtract 34. Subtract 52. Add 52.,56
+1146,6,Start with 2. Add 89. Divide by 13. Multiply by 4. Multiply by 2. Subtract 8. Add 12.,60
+1147,6,Start with 7. Multiply by 6. Add 46. Divide by 2. Add 6. Add 24. Add 17.,91
+1148,6,Start with 16. Subtract 5. Add 69. Add 16. Subtract 88. Subtract 5. Subtract 1.,2
+1149,6,Start with 4. Divide by 2. Subtract 1. Add 92. Subtract 2. Divide by 7. Subtract 2.,11
+1150,6,Start with 12. Divide by 3. Subtract 2. Multiply by 2. Subtract 1. Multiply by 8. Subtract 17.,7
+1151,6,Start with 10. Subtract 3. Add 27. Add 29. Divide by 21. Multiply by 12. Subtract 34.,2
+1152,6,Start with 6. Subtract 1. Subtract 1. Subtract 1. Add 2. Subtract 2. Subtract 1.,2
+1153,6,Start with 8. Add 41. Add 20. Divide by 23. Multiply by 22. Divide by 33. Subtract 1.,1
+1154,6,Start with 16. Multiply by 6. Add 2. Add 1. Subtract 52. Multiply by 2. Add 5.,99
+1155,6,Start with 20. Multiply by 3. Divide by 12. Subtract 1. Multiply by 24. Divide by 48. Add 31.,33
+1156,6,Start with 16. Subtract 14. Add 81. Add 6. Subtract 49. Divide by 2. Multiply by 3.,60
+1157,6,Start with 10. Multiply by 3. Divide by 10. Subtract 2. Add 18. Add 56. Subtract 35.,40
+1158,6,Start with 9. Divide by 3. Add 53. Add 18. Add 2. Add 15. Divide by 7.,13
+1159,6,Start with 19. Subtract 11. Subtract 6. Multiply by 19. Divide by 2. Subtract 2. Subtract 3.,14
+1160,6,Start with 3. Add 45. Divide by 2. Multiply by 2. Add 8. Divide by 14. Add 48.,52
+1161,6,Start with 13. Subtract 8. Subtract 3. Add 68. Divide by 5. Multiply by 4. Subtract 10.,46
+1162,6,Start with 15. Divide by 5. Add 25. Divide by 4. Multiply by 13. Divide by 13. Add 39.,46
+1163,6,Start with 11. Subtract 7. Multiply by 6. Subtract 18. Multiply by 2. Subtract 6. Divide by 3.,2
+1164,6,Start with 16. Add 65. Add 13. Subtract 13. Add 1. Add 5. Add 6.,93
+1165,6,Start with 2. Multiply by 7. Subtract 11. Multiply by 10. Multiply by 2. Add 29. Subtract 41.,48
+1166,6,Start with 4. Multiply by 12. Add 8. Add 22. Subtract 28. Divide by 5. Add 45.,55
+1167,6,Start with 11. Add 2. Add 27. Add 45. Divide by 5. Multiply by 2. Subtract 18.,16
+1168,6,Start with 6. Divide by 2. Multiply by 14. Add 37. Subtract 37. Divide by 6. Multiply by 11.,77
+1169,6,Start with 16. Multiply by 5. Subtract 21. Add 22. Add 11. Divide by 2. Divide by 2.,23
+1170,6,Start with 18. Divide by 6. Add 32. Multiply by 2. Subtract 20. Add 8. Divide by 2.,29
+1171,6,Start with 4. Multiply by 7. Divide by 14. Multiply by 21. Divide by 3. Multiply by 5. Subtract 6.,64
+1172,6,Start with 16. Subtract 6. Subtract 6. Divide by 2. Subtract 1. Add 33. Subtract 30.,4
+1173,6,Start with 4. Divide by 2. Add 21. Subtract 8. Add 71. Divide by 2. Add 12.,55
+1174,6,Start with 13. Subtract 9. Divide by 2. Subtract 1. Add 93. Subtract 1. Add 6.,99
+1175,6,Start with 8. Multiply by 10. Add 12. Divide by 23. Add 71. Add 18. Divide by 3.,31
+1176,6,Start with 10. Multiply by 3. Subtract 9. Subtract 9. Subtract 8. Subtract 2. Add 84.,86
+1177,6,Start with 20. Subtract 7. Subtract 12. Add 2. Add 87. Divide by 5. Multiply by 2.,36
+1178,6,Start with 3. Multiply by 10. Subtract 17. Add 12. Subtract 14. Multiply by 7. Subtract 7.,70
+1179,6,Start with 15. Subtract 11. Subtract 3. Add 96. Add 1. Subtract 61. Add 20.,57
+1180,6,Start with 10. Divide by 2. Add 70. Subtract 36. Subtract 5. Add 50. Add 7.,91
+1181,6,Start with 9. Multiply by 8. Divide by 4. Divide by 2. Divide by 3. Add 47. Divide by 10.,5
+1182,6,Start with 9. Subtract 4. Subtract 3. Multiply by 17. Add 18. Divide by 13. Multiply by 16.,64
+1183,6,Start with 9. Subtract 5. Multiply by 8. Add 5. Multiply by 2. Subtract 10. Subtract 6.,58
+1184,6,Start with 4. Multiply by 15. Divide by 5. Multiply by 4. Divide by 4. Divide by 2. Divide by 2.,3
+1185,6,Start with 14. Subtract 5. Divide by 3. Subtract 1. Multiply by 9. Multiply by 3. Divide by 2.,27
+1186,6,Start with 10. Divide by 2. Multiply by 14. Subtract 16. Subtract 53. Multiply by 38. Add 4.,42
+1187,6,Start with 11. Multiply by 7. Subtract 40. Subtract 14. Subtract 2. Divide by 7. Add 73.,76
+1188,6,Start with 4. Add 48. Divide by 26. Multiply by 7. Subtract 9. Subtract 3. Add 41.,43
+1189,6,Start with 18. Subtract 15. Subtract 2. Multiply by 36. Multiply by 2. Subtract 7. Divide by 5.,13
+1190,6,Start with 13. Add 79. Subtract 46. Divide by 2. Subtract 8. Multiply by 3. Subtract 11.,34
+1191,6,Start with 15. Divide by 5. Subtract 1. Multiply by 34. Subtract 45. Subtract 2. Subtract 16.,5
+1192,6,Start with 17. Subtract 4. Subtract 3. Divide by 5. Add 13. Add 46. Add 36.,97
+1193,6,Start with 4. Divide by 2. Add 74. Subtract 32. Add 49. Subtract 92. Multiply by 57.,57
+1194,6,Start with 14. Subtract 6. Subtract 3. Multiply by 8. Subtract 2. Add 33. Add 22.,93
+1195,6,Start with 7. Multiply by 3. Subtract 19. Subtract 1. Add 46. Subtract 2. Add 50.,95
+1196,6,Start with 11. Multiply by 9. Divide by 3. Divide by 3. Multiply by 2. Multiply by 2. Divide by 22.,2
+1197,6,Start with 15. Add 39. Subtract 16. Subtract 6. Divide by 8. Divide by 2. Subtract 1.,1
+1198,6,Start with 6. Subtract 2. Multiply by 3. Divide by 4. Multiply by 28. Add 3. Subtract 78.,9
+1199,6,Start with 6. Subtract 1. Add 27. Add 60. Subtract 43. Multiply by 2. Add 1.,99
+1200,7,Start with 4. Divide by 2. Subtract 1. Multiply by 35. Multiply by 2. Divide by 14. Add 39. Divide by 4.,11
+1201,7,Start with 10. Add 53. Subtract 14. Subtract 42. Multiply by 3. Divide by 3. Multiply by 6. Subtract 15.,27
+1202,7,Start with 16. Add 34. Subtract 13. Add 3. Divide by 5. Divide by 2. Multiply by 12. Add 4.,52
+1203,7,Start with 15. Subtract 7. Subtract 3. Multiply by 7. Add 58. Subtract 44. Subtract 47. Multiply by 12.,24
+1204,7,Start with 2. Multiply by 16. Divide by 4. Add 33. Subtract 27. Subtract 8. Add 57. Subtract 5.,58
+1205,7,Start with 6. Add 62. Divide by 17. Divide by 2. Multiply by 17. Add 8. Divide by 3. Divide by 7.,2
+1206,7,Start with 17. Multiply by 3. Subtract 16. Add 4. Add 14. Subtract 18. Subtract 9. Multiply by 2.,52
+1207,7,Start with 7. Subtract 2. Multiply by 6. Divide by 5. Add 7. Add 48. Add 4. Divide by 13.,5
+1208,7,Start with 6. Subtract 4. Multiply by 42. Add 3. Divide by 29. Multiply by 6. Subtract 6. Divide by 3.,4
+1209,7,Start with 4. Add 59. Divide by 3. Add 63. Subtract 38. Multiply by 2. Divide by 4. Add 20.,43
+1210,7,Start with 8. Multiply by 6. Multiply by 2. Divide by 8. Subtract 8. Subtract 1. Add 40. Subtract 33.,10
+1211,7,Start with 5. Multiply by 2. Subtract 6. Subtract 3. Multiply by 7. Subtract 3. Divide by 2. Subtract 1.,1
+1212,7,Start with 6. Add 13. Add 70. Subtract 66. Subtract 8. Subtract 6. Subtract 3. Subtract 4.,2
+1213,7,Start with 13. Add 85. Divide by 49. Add 23. Multiply by 2. Divide by 5. Subtract 7. Multiply by 26.,78
+1214,7,Start with 12. Multiply by 5. Divide by 5. Divide by 4. Subtract 1. Multiply by 23. Add 21. Subtract 29.,38
+1215,7,Start with 20. Divide by 2. Subtract 7. Multiply by 20. Divide by 30. Multiply by 36. Subtract 4. Divide by 17.,4
+1216,7,Start with 6. Subtract 3. Subtract 2. Add 23. Multiply by 2. Multiply by 2. Divide by 3. Divide by 2.,16
+1217,7,Start with 17. Multiply by 4. Subtract 62. Subtract 4. Multiply by 21. Divide by 14. Add 37. Multiply by 2.,80
+1218,7,Start with 19. Multiply by 3. Subtract 21. Divide by 2. Multiply by 5. Subtract 11. Add 5. Subtract 37.,47
+1219,7,Start with 15. Subtract 1. Divide by 7. Add 65. Add 12. Subtract 72. Subtract 1. Subtract 3.,3
+1220,7,Start with 8. Multiply by 7. Subtract 47. Add 29. Divide by 19. Multiply by 34. Divide by 2. Multiply by 2.,68
+1221,7,Start with 20. Subtract 19. Multiply by 76. Divide by 2. Divide by 2. Multiply by 2. Multiply by 2. Add 18.,94
+1222,7,Start with 5. Multiply by 4. Divide by 10. Subtract 1. Add 37. Subtract 11. Multiply by 3. Subtract 50.,31
+1223,7,Start with 16. Multiply by 6. Subtract 60. Add 47. Add 3. Subtract 18. Subtract 39. Add 68.,97
+1224,7,Start with 20. Subtract 8. Add 79. Subtract 63. Multiply by 2. Divide by 7. Add 44. Add 37.,89
+1225,7,Start with 9. Multiply by 11. Divide by 33. Subtract 1. Add 46. Multiply by 2. Divide by 3. Divide by 2.,16
+1226,7,Start with 5. Add 50. Divide by 11. Multiply by 3. Subtract 4. Add 40. Divide by 3. Add 76.,93
+1227,7,Start with 9. Divide by 3. Multiply by 5. Add 80. Subtract 62. Subtract 20. Multiply by 2. Multiply by 2.,52
+1228,7,Start with 16. Subtract 2. Subtract 4. Multiply by 2. Add 58. Add 6. Divide by 4. Subtract 3.,18
+1229,7,Start with 17. Add 19. Subtract 12. Divide by 2. Add 4. Divide by 4. Add 41. Divide by 9.,5
+1230,7,Start with 6. Subtract 3. Subtract 1. Multiply by 15. Subtract 19. Add 35. Divide by 2. Add 19.,42
+1231,7,Start with 14. Add 59. Add 8. Add 4. Add 10. Divide by 5. Subtract 1. Multiply by 2.,36
+1232,7,Start with 13. Multiply by 3. Subtract 21. Add 31. Subtract 18. Multiply by 3. Add 4. Add 1.,98
+1233,7,Start with 9. Subtract 8. Multiply by 78. Add 10. Subtract 1. Add 3. Subtract 51. Subtract 10.,29
+1234,7,Start with 11. Multiply by 3. Subtract 11. Subtract 20. Multiply by 8. Divide by 8. Add 18. Add 71.,91
+1235,7,Start with 20. Divide by 10. Add 9. Add 45. Add 6. Subtract 9. Subtract 2. Subtract 42.,9
+1236,7,Start with 4. Multiply by 17. Divide by 34. Subtract 1. Multiply by 22. Subtract 11. Multiply by 3. Divide by 3.,11
+1237,7,Start with 15. Add 14. Subtract 26. Add 66. Subtract 39. Multiply by 3. Add 5. Add 2.,97
+1238,7,Start with 11. Add 29. Subtract 22. Divide by 6. Subtract 1. Add 93. Divide by 5. Subtract 17.,2
+1239,7,Start with 4. Subtract 3. Add 24. Subtract 8. Multiply by 2. Multiply by 2. Subtract 52. Multiply by 2.,32
+1240,7,Start with 18. Multiply by 5. Divide by 2. Add 4. Subtract 13. Divide by 3. Subtract 1. Add 26.,37
+1241,7,Start with 20. Divide by 5. Divide by 2. Multiply by 7. Add 42. Divide by 2. Add 15. Subtract 27.,16
+1242,7,Start with 11. Multiply by 6. Subtract 65. Multiply by 10. Subtract 4. Add 4. Subtract 1. Subtract 5.,4
+1243,7,Start with 8. Add 8. Multiply by 6. Add 2. Divide by 2. Add 24. Add 13. Divide by 43.,2
+1244,7,Start with 8. Add 52. Add 9. Subtract 59. Multiply by 5. Subtract 12. Subtract 4. Divide by 2.,17
+1245,7,Start with 20. Add 71. Subtract 2. Subtract 13. Subtract 35. Add 12. Subtract 44. Divide by 3.,3
+1246,7,Start with 3. Subtract 2. Add 73. Subtract 55. Add 8. Divide by 3. Subtract 7. Multiply by 47.,94
+1247,7,Start with 8. Add 23. Subtract 1. Subtract 6. Subtract 8. Multiply by 4. Subtract 5. Subtract 3.,56
+1248,7,Start with 10. Subtract 5. Add 12. Add 21. Multiply by 2. Subtract 57. Add 43. Subtract 49.,13
+1249,7,Start with 6. Add 55. Subtract 55. Add 36. Divide by 7. Multiply by 7. Subtract 10. Divide by 16.,2
+1250,7,Start with 16. Multiply by 3. Divide by 2. Add 1. Subtract 19. Add 76. Divide by 2. Add 43.,84
+1251,7,Start with 5. Multiply by 4. Multiply by 3. Subtract 45. Multiply by 3. Add 22. Subtract 46. Subtract 1.,20
+1252,7,Start with 19. Subtract 14. Multiply by 8. Divide by 10. Subtract 2. Multiply by 13. Divide by 2. Subtract 2.,11
+1253,7,Start with 20. Subtract 8. Subtract 7. Subtract 1. Multiply by 24. Divide by 2. Add 27. Add 1.,76
+1254,7,Start with 18. Add 46. Divide by 2. Divide by 2. Subtract 10. Divide by 3. Multiply by 16. Subtract 15.,17
+1255,7,Start with 18. Multiply by 5. Divide by 2. Add 6. Divide by 17. Multiply by 14. Multiply by 2. Add 5.,89
+1256,7,Start with 10. Subtract 5. Add 10. Subtract 13. Multiply by 33. Subtract 22. Divide by 4. Multiply by 6.,66
+1257,7,Start with 20. Multiply by 2. Divide by 4. Multiply by 7. Subtract 38. Divide by 8. Multiply by 9. Divide by 6.,6
+1258,7,Start with 10. Subtract 7. Multiply by 5. Add 40. Add 32. Subtract 83. Divide by 2. Add 95.,97
+1259,7,Start with 18. Multiply by 4. Add 22. Add 5. Divide by 3. Divide by 11. Multiply by 32. Subtract 27.,69
+1260,7,Start with 8. Add 30. Subtract 30. Divide by 2. Add 59. Subtract 48. Divide by 3. Multiply by 19.,95
+1261,7,Start with 2. Add 48. Divide by 10. Subtract 2. Add 35. Multiply by 2. Divide by 19. Subtract 3.,1
+1262,7,Start with 17. Subtract 1. Add 50. Subtract 49. Add 35. Divide by 4. Add 15. Divide by 7.,4
+1263,7,Start with 2. Add 26. Add 58. Divide by 2. Multiply by 2. Subtract 61. Add 7. Multiply by 2.,64
+1264,7,Start with 18. Divide by 2. Multiply by 10. Add 2. Divide by 46. Add 21. Subtract 13. Add 20.,30
+1265,7,Start with 6. Add 2. Divide by 2. Add 68. Subtract 18. Divide by 2. Divide by 3. Divide by 3.,3
+1266,7,Start with 11. Multiply by 4. Multiply by 2. Divide by 4. Add 48. Add 7. Subtract 53. Add 3.,27
+1267,7,Start with 7. Add 71. Subtract 35. Subtract 37. Divide by 3. Multiply by 27. Subtract 53. Add 91.,92
+1268,7,Start with 18. Divide by 3. Multiply by 3. Multiply by 4. Add 23. Subtract 73. Divide by 11. Multiply by 33.,66
+1269,7,Start with 20. Subtract 19. Add 53. Divide by 3. Divide by 3. Divide by 3. Add 49. Divide by 3.,17
+1270,7,Start with 6. Subtract 4. Add 2. Multiply by 2. Subtract 1. Subtract 1. Add 38. Subtract 20.,24
+1271,7,Start with 12. Add 20. Subtract 29. Multiply by 32. Add 1. Add 1. Subtract 76. Divide by 11.,2
+1272,7,Start with 12. Multiply by 6. Divide by 4. Multiply by 2. Subtract 34. Subtract 1. Multiply by 31. Add 44.,75
+1273,7,Start with 5. Multiply by 2. Subtract 1. Add 64. Subtract 63. Divide by 5. Multiply by 14. Divide by 4.,7
+1274,7,Start with 9. Multiply by 7. Divide by 3. Divide by 3. Add 89. Divide by 24. Divide by 2. Subtract 1.,1
+1275,7,Start with 8. Multiply by 11. Add 7. Subtract 51. Subtract 11. Subtract 3. Add 31. Add 33.,94
+1276,7,Start with 14. Multiply by 4. Divide by 4. Multiply by 6. Add 12. Divide by 12. Add 12. Subtract 13.,7
+1277,7,Start with 16. Subtract 13. Subtract 1. Add 19. Add 3. Divide by 4. Add 29. Multiply by 2.,70
+1278,7,Start with 4. Divide by 2. Add 3. Multiply by 6. Subtract 12. Add 63. Subtract 72. Divide by 3.,3
+1279,7,Start with 9. Add 82. Add 1. Subtract 19. Add 12. Add 3. Subtract 3. Add 10.,95
+1280,7,Start with 16. Subtract 14. Multiply by 42. Divide by 4. Add 54. Divide by 25. Add 3. Multiply by 4.,24
+1281,7,Start with 14. Add 71. Subtract 1. Subtract 48. Multiply by 2. Divide by 2. Multiply by 2. Divide by 6.,12
+1282,7,Start with 9. Subtract 3. Subtract 1. Subtract 1. Multiply by 10. Subtract 1. Add 5. Subtract 28.,16
+1283,7,Start with 8. Subtract 6. Add 20. Add 24. Add 50. Divide by 16. Multiply by 12. Subtract 20.,52
+1284,7,Start with 17. Multiply by 4. Add 1. Add 22. Divide by 13. Multiply by 9. Add 24. Subtract 65.,22
+1285,7,Start with 14. Subtract 13. Add 34. Add 53. Subtract 10. Divide by 6. Subtract 10. Multiply by 30.,90
+1286,7,Start with 5. Multiply by 12. Divide by 30. Add 37. Subtract 36. Add 44. Subtract 15. Add 33.,65
+1287,7,Start with 16. Multiply by 6. Divide by 24. Multiply by 4. Subtract 14. Subtract 1. Multiply by 18. Divide by 3.,6
+1288,7,Start with 8. Divide by 2. Add 1. Multiply by 16. Divide by 5. Divide by 2. Multiply by 8. Divide by 2.,32
+1289,7,Start with 6. Add 1. Add 13. Subtract 14. Divide by 3. Add 46. Divide by 12. Divide by 2.,2
+1290,7,Start with 10. Divide by 2. Multiply by 2. Add 7. Subtract 13. Multiply by 18. Divide by 18. Divide by 2.,2
+1291,7,Start with 11. Add 35. Divide by 2. Add 28. Subtract 33. Divide by 9. Subtract 1. Add 23.,24
+1292,7,Start with 10. Multiply by 4. Add 42. Subtract 6. Divide by 4. Add 12. Subtract 12. Multiply by 3.,57
+1293,7,Start with 3. Multiply by 16. Multiply by 2. Add 3. Divide by 33. Subtract 2. Multiply by 62. Subtract 19.,43
+1294,7,Start with 14. Divide by 7. Multiply by 13. Subtract 19. Add 28. Divide by 5. Subtract 3. Add 12.,16
+1295,7,Start with 12. Add 73. Divide by 17. Subtract 4. Multiply by 81. Subtract 71. Divide by 2. Multiply by 15.,75
+1296,7,Start with 17. Multiply by 3. Add 32. Add 7. Divide by 3. Subtract 12. Subtract 16. Multiply by 25.,50
+1297,7,Start with 7. Subtract 6. Multiply by 17. Multiply by 4. Divide by 17. Divide by 2. Multiply by 43. Divide by 2.,43
+1298,7,Start with 10. Divide by 2. Add 5. Add 18. Subtract 26. Multiply by 10. Divide by 4. Subtract 2.,3
+1299,7,Start with 3. Subtract 2. Add 81. Add 17. Divide by 11. Add 55. Divide by 8. Add 17.,25
+1300,7,Start with 20. Multiply by 4. Divide by 8. Add 32. Divide by 21. Add 10. Subtract 6. Divide by 3.,2
+1301,7,Start with 8. Subtract 1. Subtract 2. Add 65. Divide by 10. Add 43. Add 42. Subtract 89.,3
+1302,7,Start with 8. Multiply by 10. Subtract 19. Add 9. Add 5. Divide by 5. Divide by 5. Subtract 1.,2
+1303,7,Start with 10. Subtract 9. Add 40. Add 14. Add 15. Add 19. Add 2. Subtract 25.,66
+1304,7,Start with 15. Divide by 5. Multiply by 16. Subtract 22. Multiply by 2. Divide by 26. Multiply by 10. Divide by 5.,4
+1305,7,Start with 14. Divide by 2. Multiply by 6. Divide by 14. Subtract 2. Add 76. Divide by 7. Add 79.,90
+1306,7,Start with 20. Add 34. Divide by 18. Subtract 1. Multiply by 44. Add 2. Subtract 24. Divide by 33.,2
+1307,7,Start with 9. Divide by 3. Add 94. Subtract 75. Multiply by 2. Add 49. Add 1. Divide by 2.,47
+1308,7,Start with 20. Add 40. Add 2. Divide by 2. Add 39. Subtract 60. Subtract 1. Add 21.,30
+1309,7,Start with 12. Add 18. Multiply by 3. Add 2. Add 7. Subtract 78. Divide by 3. Multiply by 8.,56
+1310,7,Start with 15. Subtract 7. Multiply by 10. Add 2. Divide by 41. Add 13. Add 63. Add 5.,83
+1311,7,Start with 13. Subtract 8. Subtract 1. Subtract 3. Add 98. Divide by 33. Multiply by 17. Add 2.,53
+1312,7,Start with 9. Subtract 6. Add 64. Subtract 4. Add 15. Subtract 60. Add 72. Divide by 45.,2
+1313,7,Start with 14. Add 77. Subtract 74. Add 2. Subtract 11. Divide by 4. Multiply by 37. Subtract 42.,32
+1314,7,Start with 11. Multiply by 2. Subtract 2. Subtract 9. Subtract 2. Multiply by 9. Subtract 17. Subtract 20.,44
+1315,7,Start with 20. Multiply by 3. Divide by 2. Multiply by 2. Add 18. Divide by 3. Subtract 12. Divide by 7.,2
+1316,7,Start with 17. Add 78. Add 4. Subtract 11. Subtract 78. Subtract 1. Multiply by 2. Subtract 2.,16
+1317,7,Start with 7. Add 44. Subtract 25. Multiply by 3. Divide by 39. Add 64. Divide by 2. Subtract 24.,9
+1318,7,Start with 4. Add 87. Divide by 7. Add 51. Add 31. Subtract 81. Subtract 9. Subtract 4.,1
+1319,7,Start with 13. Subtract 10. Subtract 2. Add 49. Subtract 40. Subtract 4. Multiply by 4. Divide by 6.,4
+1320,7,Start with 16. Multiply by 6. Add 3. Subtract 90. Subtract 1. Subtract 3. Multiply by 13. Divide by 13.,5
+1321,7,Start with 18. Divide by 9. Add 26. Divide by 2. Subtract 2. Divide by 2. Subtract 2. Subtract 1.,3
+1322,7,Start with 10. Multiply by 7. Divide by 2. Multiply by 2. Add 12. Add 2. Subtract 1. Subtract 10.,73
+1323,7,Start with 5. Add 63. Add 27. Divide by 19. Multiply by 19. Divide by 19. Multiply by 3. Divide by 3.,5
+1324,7,Start with 7. Multiply by 8. Subtract 26. Multiply by 2. Subtract 7. Subtract 30. Subtract 16. Multiply by 7.,49
+1325,7,Start with 8. Multiply by 2. Multiply by 6. Divide by 48. Add 61. Subtract 9. Add 1. Divide by 11.,5
+1326,7,Start with 8. Add 38. Subtract 44. Add 38. Add 32. Subtract 28. Multiply by 2. Subtract 45.,43
+1327,7,Start with 10. Add 60. Add 11. Add 15. Subtract 72. Divide by 3. Multiply by 5. Subtract 21.,19
+1328,7,Start with 11. Multiply by 8. Subtract 61. Multiply by 2. Divide by 6. Add 50. Subtract 16. Add 46.,89
+1329,7,Start with 3. Multiply by 4. Multiply by 7. Subtract 19. Divide by 5. Subtract 9. Multiply by 14. Add 43.,99
+1330,7,Start with 8. Multiply by 2. Multiply by 3. Subtract 16. Subtract 11. Divide by 7. Add 84. Divide by 3.,29
+1331,7,Start with 3. Multiply by 24. Divide by 24. Add 28. Multiply by 2. Subtract 1. Add 28. Add 8.,97
+1332,7,Start with 12. Divide by 2. Divide by 2. Multiply by 20. Add 8. Subtract 57. Multiply by 3. Add 50.,83
+1333,7,Start with 4. Subtract 3. Add 65. Add 26. Add 7. Subtract 81. Multiply by 2. Add 32.,68
+1334,7,Start with 7. Multiply by 5. Subtract 13. Add 53. Divide by 5. Multiply by 2. Subtract 21. Subtract 1.,8
+1335,7,Start with 6. Divide by 3. Subtract 1. Add 50. Add 42. Divide by 31. Subtract 1. Add 34.,36
+1336,7,Start with 18. Subtract 10. Add 32. Divide by 4. Divide by 5. Multiply by 41. Divide by 2. Add 43.,84
+1337,7,Start with 8. Subtract 5. Add 6. Add 90. Divide by 33. Subtract 2. Multiply by 31. Subtract 30.,1
+1338,7,Start with 13. Add 5. Add 17. Divide by 5. Subtract 3. Multiply by 12. Multiply by 2. Add 3.,99
+1339,7,Start with 5. Multiply by 5. Subtract 5. Subtract 8. Divide by 4. Multiply by 3. Subtract 5. Add 22.,26
+1340,7,Start with 14. Divide by 2. Multiply by 14. Subtract 86. Divide by 4. Multiply by 9. Subtract 23. Divide by 2.,2
+1341,7,Start with 12. Subtract 8. Divide by 2. Multiply by 29. Divide by 2. Add 55. Subtract 33. Add 7.,58
+1342,7,Start with 4. Subtract 2. Add 96. Divide by 49. Subtract 1. Add 40. Subtract 22. Multiply by 2.,38
+1343,7,Start with 14. Subtract 8. Multiply by 4. Subtract 20. Divide by 2. Multiply by 9. Multiply by 4. Divide by 8.,9
+1344,7,Start with 6. Add 21. Divide by 3. Subtract 4. Add 51. Add 37. Divide by 3. Subtract 26.,5
+1345,7,Start with 19. Subtract 5. Multiply by 3. Divide by 7. Divide by 2. Multiply by 4. Multiply by 2. Add 32.,56
+1346,7,Start with 9. Subtract 5. Add 9. Subtract 1. Divide by 4. Add 7. Divide by 5. Multiply by 49.,98
+1347,7,Start with 10. Subtract 8. Add 16. Add 67. Divide by 5. Subtract 1. Subtract 2. Subtract 9.,5
+1348,7,Start with 6. Multiply by 3. Divide by 9. Multiply by 9. Divide by 2. Add 36. Multiply by 2. Subtract 43.,47
+1349,7,Start with 17. Subtract 3. Divide by 2. Add 74. Divide by 3. Multiply by 2. Divide by 9. Subtract 5.,1
+1350,7,Start with 15. Subtract 8. Add 45. Add 13. Subtract 22. Add 8. Divide by 17. Add 29.,32
+1351,7,Start with 10. Subtract 1. Divide by 3. Add 40. Subtract 39. Add 8. Divide by 3. Multiply by 17.,68
+1352,7,Start with 12. Subtract 2. Divide by 5. Multiply by 19. Subtract 5. Subtract 12. Subtract 11. Multiply by 3.,30
+1353,7,Start with 14. Multiply by 2. Divide by 2. Divide by 7. Subtract 1. Add 74. Subtract 34. Subtract 23.,18
+1354,7,Start with 8. Subtract 3. Multiply by 4. Add 54. Subtract 52. Add 66. Divide by 2. Divide by 2.,22
+1355,7,Start with 10. Multiply by 3. Add 68. Subtract 93. Multiply by 9. Subtract 4. Subtract 27. Subtract 11.,3
+1356,7,Start with 12. Divide by 4. Multiply by 10. Subtract 10. Add 42. Subtract 6. Divide by 28. Add 82.,84
+1357,7,Start with 14. Multiply by 7. Subtract 49. Subtract 28. Add 75. Subtract 85. Subtract 7. Divide by 2.,2
+1358,7,Start with 14. Divide by 7. Multiply by 4. Multiply by 6. Subtract 30. Multiply by 2. Add 52. Divide by 22.,4
+1359,7,Start with 14. Add 62. Add 12. Subtract 54. Multiply by 2. Divide by 17. Add 1. Multiply by 12.,60
+1360,7,Start with 12. Subtract 8. Multiply by 5. Subtract 10. Divide by 2. Add 17. Divide by 11. Subtract 1.,1
+1361,7,Start with 16. Divide by 4. Add 36. Divide by 5. Add 60. Divide by 34. Subtract 1. Add 23.,24
+1362,7,Start with 12. Multiply by 8. Divide by 24. Multiply by 8. Subtract 21. Multiply by 5. Add 4. Add 40.,99
+1363,7,Start with 20. Divide by 5. Add 54. Add 5. Add 6. Add 20. Subtract 77. Multiply by 6.,72
+1364,7,Start with 8. Divide by 2. Add 33. Multiply by 2. Divide by 37. Multiply by 12. Divide by 4. Subtract 4.,2
+1365,7,Start with 4. Divide by 2. Multiply by 2. Add 19. Subtract 12. Add 66. Subtract 48. Multiply by 2.,58
+1366,7,Start with 14. Multiply by 3. Add 17. Add 9. Add 23. Subtract 78. Add 23. Multiply by 2.,72
+1367,7,Start with 11. Multiply by 8. Subtract 12. Divide by 4. Subtract 8. Multiply by 3. Add 43. Add 21.,97
+1368,7,Start with 12. Multiply by 3. Add 4. Subtract 27. Add 40. Subtract 44. Divide by 3. Multiply by 8.,24
+1369,7,Start with 3. Add 90. Divide by 3. Add 21. Divide by 13. Divide by 2. Add 95. Add 1.,98
+1370,7,Start with 4. Subtract 2. Multiply by 23. Subtract 12. Divide by 2. Add 43. Subtract 44. Multiply by 6.,96
+1371,7,Start with 10. Subtract 8. Multiply by 27. Add 45. Divide by 11. Multiply by 2. Multiply by 2. Divide by 4.,9
+1372,7,Start with 6. Divide by 2. Subtract 1. Add 12. Subtract 2. Divide by 3. Add 72. Divide by 38.,2
+1373,7,Start with 18. Subtract 7. Multiply by 4. Subtract 16. Subtract 12. Subtract 4. Add 6. Add 56.,74
+1374,7,Start with 17. Multiply by 5. Subtract 53. Subtract 18. Multiply by 2. Subtract 19. Multiply by 10. Subtract 33.,57
+1375,7,Start with 17. Add 48. Divide by 13. Multiply by 4. Add 20. Add 37. Add 22. Divide by 11.,9
+1376,7,Start with 15. Subtract 6. Subtract 7. Multiply by 22. Divide by 2. Multiply by 3. Divide by 2. Divide by 11.,3
+1377,7,Start with 5. Add 57. Add 3. Add 25. Divide by 18. Multiply by 10. Add 37. Add 1.,88
+1378,7,Start with 2. Multiply by 6. Add 35. Subtract 13. Subtract 4. Multiply by 3. Add 5. Subtract 22.,73
+1379,7,Start with 10. Add 81. Add 3. Subtract 42. Subtract 11. Subtract 25. Subtract 2. Add 14.,28
+1380,7,Start with 10. Divide by 5. Subtract 1. Multiply by 49. Multiply by 2. Divide by 7. Multiply by 4. Divide by 28.,2
+1381,7,Start with 8. Divide by 2. Subtract 2. Subtract 1. Add 8. Add 13. Multiply by 2. Subtract 12.,32
+1382,7,Start with 5. Multiply by 4. Multiply by 3. Divide by 2. Multiply by 3. Divide by 6. Divide by 3. Multiply by 14.,70
+1383,7,Start with 12. Multiply by 8. Add 3. Divide by 3. Add 58. Subtract 88. Multiply by 5. Subtract 2.,13
+1384,7,Start with 13. Multiply by 5. Subtract 31. Multiply by 2. Subtract 11. Add 31. Add 5. Divide by 31.,3
+1385,7,Start with 4. Multiply by 11. Divide by 2. Subtract 3. Multiply by 3. Add 35. Add 2. Subtract 25.,69
+1386,7,Start with 4. Multiply by 14. Add 17. Subtract 70. Multiply by 16. Divide by 12. Add 27. Multiply by 2.,62
+1387,7,Start with 12. Add 64. Subtract 34. Subtract 22. Subtract 4. Multiply by 2. Divide by 8. Divide by 2.,2
+1388,7,Start with 19. Add 77. Add 2. Divide by 7. Subtract 3. Multiply by 2. Add 53. Subtract 70.,5
+1389,7,Start with 12. Divide by 3. Multiply by 21. Subtract 40. Subtract 6. Multiply by 2. Divide by 19. Divide by 2.,2
+1390,7,Start with 9. Add 10. Subtract 16. Add 5. Subtract 1. Subtract 5. Subtract 1. Add 72.,73
+1391,7,Start with 17. Add 47. Subtract 20. Add 24. Subtract 35. Subtract 5. Add 51. Add 9.,88
+1392,7,Start with 10. Add 22. Add 7. Multiply by 2. Subtract 51. Divide by 3. Divide by 3. Multiply by 23.,69
+1393,7,Start with 13. Add 6. Multiply by 2. Multiply by 2. Add 16. Divide by 46. Add 86. Add 3.,91
+1394,7,Start with 19. Add 20. Subtract 36. Multiply by 24. Add 5. Subtract 31. Add 15. Add 10.,71
+1395,7,Start with 20. Add 7. Multiply by 2. Divide by 6. Multiply by 10. Subtract 83. Add 3. Subtract 5.,5
+1396,7,Start with 20. Subtract 10. Multiply by 2. Divide by 2. Divide by 5. Add 90. Add 3. Add 4.,99
+1397,7,Start with 15. Subtract 13. Subtract 1. Multiply by 8. Multiply by 11. Subtract 11. Add 9. Subtract 81.,5
+1398,7,Start with 17. Multiply by 5. Subtract 11. Subtract 46. Subtract 8. Multiply by 4. Divide by 2. Divide by 4.,10
+1399,7,Start with 9. Divide by 3. Subtract 1. Multiply by 32. Divide by 4. Subtract 5. Subtract 6. Add 32.,37
+1400,8,Start with 13. Add 6. Multiply by 4. Subtract 10. Divide by 11. Subtract 1. Add 17. Subtract 8. Subtract 3.,11
+1401,8,Start with 4. Add 11. Multiply by 6. Subtract 80. Subtract 3. Multiply by 7. Multiply by 2. Divide by 2. Multiply by 2.,98
+1402,8,Start with 15. Multiply by 2. Divide by 5. Subtract 1. Multiply by 11. Subtract 10. Add 4. Add 21. Divide by 14.,5
+1403,8,Start with 16. Subtract 13. Multiply by 22. Add 26. Divide by 2. Subtract 1. Subtract 11. Multiply by 2. Subtract 32.,36
+1404,8,Start with 20. Add 53. Subtract 1. Divide by 12. Divide by 2. Add 4. Multiply by 6. Add 30. Subtract 12.,60
+1405,8,Start with 15. Add 72. Add 9. Subtract 86. Multiply by 5. Divide by 10. Subtract 1. Multiply by 3. Divide by 3.,4
+1406,8,Start with 20. Add 1. Multiply by 3. Add 20. Subtract 58. Subtract 2. Multiply by 4. Add 3. Divide by 19.,5
+1407,8,Start with 8. Multiply by 9. Divide by 8. Multiply by 6. Add 40. Divide by 47. Multiply by 2. Add 78. Subtract 30.,52
+1408,8,Start with 2. Multiply by 5. Multiply by 9. Add 8. Divide by 2. Add 49. Subtract 10. Divide by 11. Add 63.,71
+1409,8,Start with 18. Subtract 4. Divide by 2. Multiply by 3. Multiply by 3. Subtract 7. Subtract 37. Add 55. Divide by 2.,37
+1410,8,Start with 20. Multiply by 4. Divide by 20. Divide by 2. Multiply by 25. Subtract 11. Subtract 15. Subtract 19. Multiply by 5.,25
+1411,8,Start with 12. Subtract 1. Multiply by 8. Divide by 44. Subtract 1. Add 48. Add 49. Divide by 14. Subtract 4.,3
+1412,8,Start with 15. Divide by 3. Add 11. Subtract 9. Subtract 6. Add 51. Subtract 19. Subtract 8. Add 62.,87
+1413,8,Start with 20. Subtract 5. Divide by 5. Subtract 2. Multiply by 36. Divide by 12. Multiply by 7. Multiply by 2. Add 5.,47
+1414,8,Start with 6. Subtract 2. Subtract 1. Add 42. Add 3. Subtract 10. Divide by 2. Add 1. Divide by 4.,5
+1415,8,Start with 13. Add 85. Add 1. Divide by 9. Add 15. Multiply by 2. Divide by 4. Add 49. Add 34.,96
+1416,8,Start with 6. Divide by 2. Add 1. Add 88. Subtract 64. Multiply by 3. Divide by 14. Divide by 2. Add 95.,98
+1417,8,Start with 20. Add 21. Subtract 10. Multiply by 2. Add 13. Add 23. Divide by 14. Subtract 3. Divide by 2.,2
+1418,8,Start with 9. Multiply by 6. Divide by 9. Subtract 4. Multiply by 6. Add 38. Subtract 28. Subtract 20. Subtract 1.,1
+1419,8,Start with 13. Add 73. Divide by 43. Multiply by 32. Add 26. Subtract 15. Divide by 5. Multiply by 2. Multiply by 2.,60
+1420,8,Start with 12. Subtract 4. Subtract 1. Add 62. Subtract 11. Divide by 2. Subtract 6. Add 54. Add 2.,79
+1421,8,Start with 16. Multiply by 3. Divide by 8. Divide by 3. Add 23. Divide by 5. Add 60. Divide by 5. Multiply by 5.,65
+1422,8,Start with 10. Subtract 2. Add 52. Subtract 51. Multiply by 2. Subtract 3. Multiply by 6. Subtract 78. Multiply by 2.,24
+1423,8,Start with 2. Add 93. Add 2. Add 1. Divide by 14. Add 7. Add 20. Divide by 17. Multiply by 44.,88
+1424,8,Start with 11. Multiply by 3. Subtract 26. Multiply by 6. Subtract 8. Divide by 17. Multiply by 48. Subtract 28. Add 15.,83
+1425,8,Start with 5. Subtract 1. Multiply by 4. Multiply by 2. Subtract 30. Multiply by 46. Subtract 67. Divide by 5. Add 89.,94
+1426,8,Start with 16. Multiply by 2. Divide by 16. Multiply by 48. Divide by 32. Add 33. Multiply by 2. Subtract 24. Subtract 6.,42
+1427,8,Start with 8. Divide by 2. Multiply by 17. Divide by 4. Subtract 16. Add 70. Add 25. Subtract 7. Add 7.,96
+1428,8,Start with 4. Multiply by 7. Multiply by 3. Add 7. Add 1. Subtract 41. Subtract 40. Multiply by 6. Subtract 50.,16
+1429,8,Start with 14. Divide by 7. Add 38. Subtract 9. Subtract 26. Subtract 4. Add 96. Subtract 62. Divide by 7.,5
+1430,8,Start with 5. Subtract 2. Add 93. Add 3. Subtract 64. Add 12. Subtract 25. Subtract 5. Add 70.,87
+1431,8,Start with 19. Subtract 1. Subtract 4. Multiply by 4. Divide by 4. Add 27. Multiply by 2. Add 9. Add 4.,95
+1432,8,Start with 10. Divide by 5. Add 61. Add 5. Add 7. Add 7. Subtract 77. Multiply by 15. Subtract 23.,52
+1433,8,Start with 3. Add 12. Subtract 5. Add 76. Subtract 40. Add 36. Subtract 5. Add 6. Subtract 80.,3
+1434,8,Start with 5. Add 57. Subtract 10. Add 15. Subtract 56. Subtract 7. Multiply by 17. Divide by 2. Subtract 20.,14
+1435,8,Start with 11. Add 5. Divide by 4. Add 4. Add 15. Subtract 8. Add 27. Add 51. Divide by 3.,31
+1436,8,Start with 19. Multiply by 3. Subtract 40. Add 22. Divide by 3. Multiply by 5. Divide by 13. Multiply by 2. Multiply by 9.,90
+1437,8,Start with 4. Subtract 1. Multiply by 28. Add 13. Add 2. Divide by 3. Multiply by 2. Add 18. Add 14.,98
+1438,8,Start with 16. Divide by 2. Multiply by 6. Subtract 20. Add 60. Add 10. Add 1. Divide by 11. Add 75.,84
+1439,8,Start with 15. Subtract 5. Subtract 9. Multiply by 79. Add 16. Divide by 5. Subtract 2. Subtract 2. Subtract 2.,13
+1440,8,Start with 19. Subtract 1. Multiply by 3. Subtract 49. Subtract 2. Multiply by 27. Add 16. Subtract 74. Add 75.,98
+1441,8,Start with 5. Subtract 1. Multiply by 2. Divide by 2. Add 88. Divide by 46. Multiply by 2. Divide by 2. Subtract 1.,1
+1442,8,Start with 15. Add 66. Divide by 9. Multiply by 4. Add 42. Divide by 3. Subtract 9. Multiply by 5. Add 7.,92
+1443,8,Start with 19. Subtract 10. Add 19. Add 27. Subtract 17. Subtract 3. Divide by 5. Add 58. Add 1.,66
+1444,8,Start with 20. Divide by 2. Subtract 4. Divide by 3. Multiply by 41. Subtract 78. Multiply by 16. Subtract 59. Subtract 2.,3
+1445,8,Start with 16. Divide by 2. Divide by 2. Multiply by 16. Add 18. Subtract 32. Divide by 10. Multiply by 13. Divide by 5.,13
+1446,8,Start with 6. Divide by 2. Multiply by 4. Subtract 9. Add 74. Divide by 11. Subtract 3. Multiply by 14. Add 39.,95
+1447,8,Start with 11. Add 54. Subtract 38. Divide by 9. Add 55. Add 1. Add 20. Subtract 76. Multiply by 5.,15
+1448,8,Start with 10. Divide by 5. Add 21. Subtract 5. Subtract 2. Subtract 10. Subtract 3. Add 6. Subtract 1.,8
+1449,8,Start with 6. Multiply by 13. Add 2. Divide by 8. Divide by 2. Add 50. Add 38. Subtract 48. Divide by 3.,15
+1450,8,Start with 7. Add 42. Add 23. Add 19. Subtract 66. Subtract 16. Subtract 3. Subtract 1. Add 55.,60
+1451,8,Start with 10. Divide by 5. Add 73. Add 11. Divide by 43. Add 36. Multiply by 2. Add 1. Subtract 52.,25
+1452,8,Start with 11. Subtract 3. Multiply by 12. Add 3. Divide by 3. Multiply by 3. Subtract 80. Multiply by 4. Add 15.,91
+1453,8,Start with 18. Multiply by 5. Subtract 16. Add 16. Add 5. Divide by 19. Multiply by 18. Divide by 10. Subtract 1.,8
+1454,8,Start with 2. Multiply by 35. Subtract 42. Subtract 24. Multiply by 18. Subtract 40. Multiply by 3. Divide by 3. Add 58.,90
+1455,8,Start with 17. Subtract 11. Divide by 2. Multiply by 6. Multiply by 3. Divide by 27. Add 50. Subtract 36. Add 47.,63
+1456,8,Start with 8. Multiply by 5. Subtract 5. Divide by 7. Multiply by 5. Multiply by 2. Divide by 10. Multiply by 9. Multiply by 2.,90
+1457,8,Start with 19. Subtract 14. Multiply by 4. Subtract 17. Multiply by 7. Multiply by 3. Divide by 21. Multiply by 5. Multiply by 3.,45
+1458,8,Start with 8. Subtract 6. Multiply by 9. Multiply by 4. Add 24. Divide by 32. Add 28. Multiply by 3. Divide by 31.,3
+1459,8,Start with 17. Multiply by 5. Subtract 15. Divide by 7. Divide by 2. Subtract 1. Subtract 1. Subtract 1. Add 11.,13
+1460,8,Start with 14. Subtract 13. Add 33. Multiply by 2. Add 23. Add 1. Add 3. Divide by 5. Add 44.,63
+1461,8,Start with 16. Divide by 8. Subtract 1. Multiply by 22. Multiply by 3. Divide by 11. Add 1. Multiply by 3. Multiply by 2.,42
+1462,8,Start with 8. Multiply by 11. Divide by 22. Divide by 2. Add 34. Subtract 8. Subtract 11. Subtract 5. Divide by 2.,6
+1463,8,Start with 16. Multiply by 6. Add 1. Add 2. Divide by 33. Multiply by 19. Add 33. Divide by 6. Add 2.,17
+1464,8,Start with 9. Multiply by 2. Subtract 6. Subtract 4. Add 46. Subtract 26. Divide by 7. Divide by 2. Subtract 1.,1
+1465,8,Start with 17. Add 51. Divide by 17. Multiply by 8. Add 9. Subtract 19. Subtract 12. Divide by 2. Subtract 2.,3
+1466,8,Start with 7. Subtract 4. Add 37. Add 4. Add 3. Multiply by 2. Subtract 88. Subtract 2. Add 91.,95
+1467,8,Start with 14. Subtract 7. Add 38. Subtract 31. Multiply by 4. Add 10. Subtract 53. Multiply by 4. Subtract 18.,34
+1468,8,Start with 14. Multiply by 6. Add 8. Divide by 2. Divide by 23. Multiply by 18. Multiply by 2. Subtract 28. Multiply by 2.,88
+1469,8,Start with 3. Subtract 2. Add 20. Add 17. Divide by 2. Add 68. Add 5. Divide by 23. Add 59.,63
+1470,8,Start with 7. Multiply by 7. Divide by 7. Multiply by 3. Add 15. Multiply by 2. Subtract 28. Divide by 11. Add 65.,69
+1471,8,Start with 11. Subtract 4. Subtract 1. Add 23. Multiply by 3. Subtract 55. Add 53. Subtract 45. Divide by 8.,5
+1472,8,Start with 12. Add 66. Subtract 3. Subtract 54. Subtract 5. Divide by 4. Add 59. Divide by 9. Multiply by 7.,49
+1473,8,Start with 7. Multiply by 8. Subtract 44. Subtract 5. Add 53. Subtract 48. Add 68. Subtract 43. Multiply by 2.,74
+1474,8,Start with 9. Add 54. Add 13. Subtract 31. Subtract 1. Multiply by 2. Divide by 11. Multiply by 7. Subtract 45.,11
+1475,8,Start with 20. Subtract 9. Multiply by 8. Divide by 4. Add 2. Divide by 6. Divide by 2. Multiply by 29. Add 10.,68
+1476,8,Start with 20. Divide by 5. Add 74. Add 1. Add 18. Subtract 9. Divide by 44. Add 60. Add 4.,66
+1477,8,Start with 20. Subtract 4. Add 20. Add 25. Subtract 52. Add 63. Divide by 3. Multiply by 4. Divide by 3.,32
+1478,8,Start with 9. Divide by 3. Subtract 1. Subtract 1. Multiply by 43. Subtract 42. Add 51. Subtract 34. Add 17.,35
+1479,8,Start with 6. Divide by 2. Subtract 1. Multiply by 7. Multiply by 5. Add 21. Divide by 13. Subtract 5. Subtract 1.,1
+1480,8,Start with 7. Multiply by 11. Add 9. Subtract 26. Divide by 5. Multiply by 6. Divide by 3. Multiply by 3. Divide by 24.,3
+1481,8,Start with 12. Multiply by 7. Divide by 21. Multiply by 3. Subtract 4. Multiply by 6. Add 30. Add 12. Add 7.,97
+1482,8,Start with 12. Add 52. Subtract 5. Add 25. Subtract 66. Subtract 2. Multiply by 6. Add 2. Divide by 49.,2
+1483,8,Start with 12. Add 78. Subtract 14. Divide by 38. Subtract 1. Add 35. Subtract 8. Divide by 7. Divide by 2.,2
+1484,8,Start with 7. Multiply by 8. Subtract 31. Multiply by 2. Add 41. Subtract 32. Subtract 50. Multiply by 4. Divide by 2.,18
+1485,8,Start with 15. Multiply by 3. Multiply by 2. Divide by 6. Subtract 9. Multiply by 16. Divide by 2. Divide by 12. Divide by 2.,2
+1486,8,Start with 9. Add 55. Add 15. Add 13. Divide by 23. Divide by 2. Multiply by 23. Multiply by 2. Add 3.,95
+1487,8,Start with 16. Divide by 2. Add 68. Subtract 73. Subtract 1. Subtract 1. Add 40. Subtract 29. Add 41.,53
+1488,8,Start with 17. Subtract 7. Add 10. Add 12. Subtract 10. Divide by 2. Multiply by 5. Divide by 5. Subtract 1.,10
+1489,8,Start with 11. Subtract 7. Add 1. Add 9. Divide by 2. Multiply by 12. Add 5. Add 2. Add 4.,95
+1490,8,Start with 19. Subtract 11. Add 31. Multiply by 2. Divide by 39. Multiply by 10. Multiply by 2. Subtract 24. Add 36.,52
+1491,8,Start with 18. Subtract 4. Multiply by 2. Divide by 4. Subtract 1. Multiply by 3. Divide by 9. Add 37. Multiply by 2.,78
+1492,8,Start with 16. Multiply by 4. Add 13. Divide by 7. Add 46. Add 25. Subtract 61. Multiply by 3. Subtract 2.,61
+1493,8,Start with 5. Multiply by 4. Subtract 11. Divide by 3. Subtract 1. Multiply by 42. Add 2. Subtract 15. Subtract 4.,67
+1494,8,Start with 12. Multiply by 2. Subtract 16. Multiply by 7. Add 3. Subtract 56. Multiply by 33. Subtract 92. Add 86.,93
+1495,8,Start with 16. Divide by 2. Add 57. Add 10. Divide by 25. Add 18. Subtract 12. Subtract 2. Multiply by 13.,91
+1496,8,Start with 3. Subtract 2. Add 80. Subtract 27. Add 15. Divide by 23. Subtract 2. Add 30. Multiply by 2.,62
+1497,8,Start with 18. Add 63. Subtract 42. Add 22. Add 35. Divide by 12. Divide by 2. Divide by 2. Multiply by 38.,76
+1498,8,Start with 9. Add 1. Subtract 1. Multiply by 10. Divide by 10. Divide by 3. Subtract 2. Add 76. Subtract 15.,62
+1499,8,Start with 16. Divide by 2. Multiply by 9. Subtract 6. Subtract 55. Multiply by 2. Divide by 2. Multiply by 9. Divide by 11.,9
+1500,8,Start with 10. Multiply by 5. Divide by 2. Divide by 5. Subtract 1. Add 70. Subtract 25. Subtract 37. Add 31.,43
+1501,8,Start with 14. Subtract 1. Multiply by 7. Divide by 7. Multiply by 6. Add 20. Divide by 2. Subtract 48. Multiply by 57.,57
+1502,8,Start with 15. Divide by 3. Subtract 2. Subtract 1. Add 87. Add 6. Divide by 5. Multiply by 3. Divide by 19.,3
+1503,8,Start with 8. Multiply by 5. Subtract 12. Multiply by 2. Add 38. Divide by 47. Multiply by 3. Multiply by 4. Add 34.,58
+1504,8,Start with 2. Multiply by 42. Subtract 8. Subtract 60. Divide by 8. Add 20. Multiply by 2. Subtract 29. Subtract 7.,8
+1505,8,Start with 5. Subtract 1. Multiply by 21. Subtract 28. Divide by 4. Add 70. Divide by 12. Multiply by 5. Divide by 5.,7
+1506,8,Start with 18. Add 55. Add 21. Add 4. Add 1. Divide by 11. Subtract 5. Subtract 2. Multiply by 25.,50
+1507,8,Start with 15. Multiply by 6. Divide by 9. Subtract 2. Subtract 3. Subtract 3. Multiply by 49. Divide by 49. Multiply by 49.,98
+1508,8,Start with 4. Subtract 3. Multiply by 48. Add 7. Divide by 11. Multiply by 14. Divide by 14. Subtract 4. Multiply by 47.,47
+1509,8,Start with 16. Multiply by 4. Divide by 4. Multiply by 3. Divide by 16. Add 95. Add 1. Subtract 67. Subtract 9.,23
+1510,8,Start with 10. Subtract 6. Add 46. Add 31. Subtract 76. Subtract 3. Subtract 1. Multiply by 60. Add 9.,69
+1511,8,Start with 14. Multiply by 6. Add 12. Subtract 25. Subtract 35. Add 31. Subtract 54. Add 75. Add 2.,90
+1512,8,Start with 9. Divide by 3. Subtract 2. Add 20. Multiply by 2. Subtract 5. Add 60. Add 1. Subtract 32.,66
+1513,8,Start with 5. Add 24. Subtract 20. Subtract 6. Add 78. Divide by 3. Divide by 3. Subtract 2. Add 85.,92
+1514,8,Start with 20. Divide by 2. Divide by 5. Multiply by 26. Divide by 13. Add 28. Add 23. Add 19. Add 10.,84
+1515,8,Start with 7. Add 15. Subtract 13. Add 86. Subtract 88. Multiply by 2. Add 4. Subtract 12. Subtract 5.,1
+1516,8,Start with 16. Subtract 7. Subtract 3. Multiply by 7. Add 10. Subtract 42. Subtract 1. Multiply by 4. Subtract 6.,30
+1517,8,Start with 10. Divide by 5. Multiply by 30. Divide by 30. Add 56. Add 33. Divide by 13. Add 25. Divide by 2.,16
+1518,8,Start with 7. Multiply by 5. Subtract 28. Multiply by 3. Divide by 7. Add 75. Divide by 6. Subtract 3. Divide by 5.,2
+1519,8,Start with 12. Divide by 2. Subtract 2. Multiply by 4. Multiply by 2. Divide by 2. Divide by 8. Add 38. Divide by 4.,10
+1520,8,Start with 20. Divide by 4. Add 80. Add 5. Divide by 45. Multiply by 45. Subtract 55. Subtract 21. Divide by 2.,7
+1521,8,Start with 16. Subtract 8. Multiply by 3. Subtract 6. Add 48. Subtract 24. Subtract 35. Multiply by 6. Subtract 34.,8
+1522,8,Start with 2. Multiply by 18. Multiply by 2. Divide by 9. Multiply by 4. Multiply by 3. Subtract 20. Subtract 68. Add 49.,57
+1523,8,Start with 15. Divide by 3. Multiply by 12. Add 37. Subtract 48. Divide by 7. Subtract 1. Divide by 3. Multiply by 9.,18
+1524,8,Start with 17. Add 37. Divide by 9. Multiply by 11. Subtract 2. Subtract 8. Add 32. Add 7. Subtract 27.,68
+1525,8,Start with 6. Subtract 2. Multiply by 12. Subtract 27. Divide by 3. Multiply by 3. Divide by 3. Subtract 1. Multiply by 5.,30
+1526,8,Start with 4. Add 91. Divide by 5. Multiply by 2. Divide by 2. Subtract 17. Add 11. Multiply by 5. Subtract 63.,2
+1527,8,Start with 4. Divide by 2. Subtract 1. Add 98. Subtract 74. Add 55. Subtract 51. Subtract 28. Add 62.,63
+1528,8,Start with 20. Divide by 10. Subtract 1. Multiply by 70. Add 15. Subtract 37. Multiply by 2. Add 3. Subtract 90.,9
+1529,8,Start with 15. Subtract 11. Multiply by 21. Divide by 42. Multiply by 5. Multiply by 3. Subtract 27. Multiply by 25. Subtract 14.,61
+1530,8,Start with 13. Multiply by 3. Add 44. Subtract 75. Subtract 3. Subtract 1. Add 65. Divide by 23. Subtract 2.,1
+1531,8,Start with 10. Multiply by 2. Multiply by 2. Multiply by 2. Add 12. Subtract 52. Multiply by 2. Subtract 4. Add 7.,83
+1532,8,Start with 14. Subtract 8. Subtract 2. Add 51. Subtract 14. Multiply by 2. Divide by 41. Subtract 1. Multiply by 33.,33
+1533,8,Start with 9. Subtract 7. Add 56. Subtract 12. Add 49. Add 2. Add 2. Divide by 11. Divide by 3.,3
+1534,8,Start with 14. Add 81. Divide by 19. Subtract 3. Multiply by 22. Multiply by 2. Add 4. Add 7. Divide by 9.,11
+1535,8,Start with 18. Add 74. Divide by 4. Multiply by 3. Add 9. Subtract 33. Multiply by 2. Subtract 59. Subtract 3.,28
+1536,8,Start with 2. Add 45. Add 41. Divide by 44. Subtract 1. Multiply by 56. Add 28. Subtract 57. Subtract 4.,23
+1537,8,Start with 7. Multiply by 2. Multiply by 3. Multiply by 2. Add 6. Subtract 84. Subtract 2. Multiply by 3. Subtract 9.,3
+1538,8,Start with 15. Multiply by 6. Subtract 56. Add 22. Divide by 7. Divide by 2. Add 42. Add 49. Subtract 8.,87
+1539,8,Start with 19. Add 1. Multiply by 2. Divide by 8. Multiply by 18. Add 4. Subtract 65. Add 20. Add 23.,72
+1540,8,Start with 18. Multiply by 5. Divide by 18. Multiply by 4. Subtract 14. Add 74. Divide by 4. Subtract 13. Add 41.,48
+1541,8,Start with 2. Multiply by 18. Subtract 4. Divide by 4. Add 45. Add 25. Divide by 2. Multiply by 2. Subtract 38.,40
+1542,8,Start with 14. Multiply by 7. Divide by 2. Divide by 7. Subtract 6. Add 90. Subtract 45. Divide by 2. Add 24.,47
+1543,8,Start with 2. Subtract 1. Multiply by 51. Divide by 3. Subtract 11. Divide by 3. Subtract 1. Multiply by 48. Divide by 3.,16
+1544,8,Start with 15. Divide by 5. Add 54. Subtract 2. Add 9. Subtract 62. Add 82. Add 2. Divide by 2.,43
+1545,8,Start with 15. Divide by 5. Add 54. Subtract 44. Add 46. Subtract 32. Subtract 23. Add 16. Multiply by 3.,60
+1546,8,Start with 10. Multiply by 9. Subtract 50. Subtract 17. Subtract 4. Subtract 6. Add 53. Divide by 2. Subtract 14.,19
+1547,8,Start with 20. Multiply by 2. Subtract 9. Subtract 5. Multiply by 3. Subtract 17. Subtract 24. Multiply by 2. Subtract 62.,12
+1548,8,Start with 15. Divide by 5. Subtract 1. Multiply by 41. Subtract 39. Subtract 34. Divide by 3. Multiply by 4. Divide by 4.,3
+1549,8,Start with 14. Subtract 12. Add 53. Divide by 11. Add 86. Add 5. Divide by 24. Multiply by 6. Divide by 12.,2
+1550,8,Start with 15. Add 65. Divide by 8. Add 7. Subtract 7. Multiply by 4. Subtract 23. Multiply by 3. Divide by 17.,3
+1551,8,Start with 14. Divide by 7. Add 93. Add 4. Divide by 3. Subtract 12. Subtract 13. Multiply by 3. Divide by 4.,6
+1552,8,Start with 16. Subtract 8. Divide by 4. Multiply by 46. Subtract 8. Divide by 12. Subtract 3. Multiply by 11. Divide by 2.,22
+1553,8,Start with 14. Add 66. Add 19. Subtract 25. Subtract 61. Subtract 5. Add 54. Subtract 2. Subtract 11.,49
+1554,8,Start with 9. Multiply by 6. Add 21. Subtract 7. Subtract 42. Divide by 2. Multiply by 2. Subtract 20. Divide by 3.,2
+1555,8,Start with 10. Divide by 5. Add 62. Divide by 16. Subtract 2. Multiply by 17. Subtract 29. Multiply by 7. Divide by 5.,7
+1556,8,Start with 12. Divide by 2. Multiply by 11. Subtract 51. Subtract 13. Multiply by 12. Subtract 17. Multiply by 4. Divide by 2.,14
+1557,8,Start with 8. Multiply by 11. Divide by 22. Divide by 2. Add 22. Add 36. Divide by 10. Divide by 2. Multiply by 31.,93
+1558,8,Start with 5. Subtract 4. Add 31. Multiply by 2. Subtract 56. Multiply by 8. Add 13. Subtract 73. Divide by 2.,2
+1559,8,Start with 6. Divide by 2. Subtract 1. Subtract 1. Multiply by 38. Divide by 2. Multiply by 2. Multiply by 2. Divide by 2.,38
+1560,8,Start with 19. Add 13. Subtract 12. Add 7. Subtract 4. Multiply by 3. Divide by 23. Add 42. Subtract 17.,28
+1561,8,Start with 20. Multiply by 4. Divide by 40. Multiply by 9. Divide by 9. Multiply by 16. Multiply by 2. Add 6. Add 25.,95
+1562,8,Start with 16. Add 32. Multiply by 2. Divide by 12. Divide by 2. Subtract 2. Add 23. Subtract 16. Subtract 7.,2
+1563,8,Start with 8. Divide by 2. Subtract 2. Subtract 1. Add 77. Subtract 2. Add 11. Divide by 3. Add 39.,68
+1564,8,Start with 9. Divide by 3. Subtract 1. Subtract 1. Multiply by 18. Add 9. Subtract 2. Divide by 5. Add 5.,10
+1565,8,Start with 15. Divide by 3. Add 23. Add 50. Subtract 7. Subtract 27. Multiply by 2. Subtract 50. Add 48.,86
+1566,8,Start with 4. Multiply by 20. Divide by 4. Divide by 5. Multiply by 11. Divide by 4. Multiply by 8. Add 1. Add 8.,97
+1567,8,Start with 7. Subtract 3. Multiply by 23. Add 6. Add 1. Divide by 3. Multiply by 3. Subtract 61. Multiply by 2.,76
+1568,8,Start with 18. Subtract 12. Add 13. Add 44. Divide by 7. Multiply by 5. Divide by 9. Add 89. Subtract 55.,39
+1569,8,Start with 12. Divide by 3. Multiply by 9. Subtract 7. Add 56. Divide by 17. Multiply by 12. Divide by 2. Multiply by 3.,90
+1570,8,Start with 19. Multiply by 5. Divide by 19. Subtract 4. Add 96. Add 2. Divide by 3. Add 15. Divide by 6.,8
+1571,8,Start with 4. Add 77. Divide by 9. Subtract 5. Subtract 1. Multiply by 26. Add 6. Divide by 21. Add 66.,70
+1572,8,Start with 8. Add 48. Subtract 49. Subtract 6. Add 6. Add 23. Add 34. Divide by 16. Multiply by 20.,80
+1573,8,Start with 20. Multiply by 4. Subtract 30. Subtract 34. Multiply by 4. Add 4. Add 26. Add 2. Subtract 94.,2
+1574,8,Start with 16. Multiply by 2. Divide by 8. Divide by 2. Subtract 1. Multiply by 14. Divide by 7. Multiply by 17. Subtract 14.,20
+1575,8,Start with 11. Multiply by 2. Subtract 12. Add 81. Add 1. Add 4. Subtract 81. Multiply by 5. Add 1.,76
+1576,8,Start with 18. Add 15. Add 22. Subtract 43. Add 14. Divide by 13. Multiply by 24. Add 12. Add 24.,84
+1577,8,Start with 15. Subtract 3. Multiply by 8. Subtract 69. Multiply by 3. Add 10. Add 8. Divide by 33. Add 59.,62
+1578,8,Start with 17. Add 80. Add 1. Divide by 7. Add 7. Multiply by 3. Divide by 3. Divide by 3. Add 68.,75
+1579,8,Start with 10. Multiply by 8. Add 12. Subtract 76. Add 45. Add 7. Subtract 11. Divide by 3. Add 4.,23
+1580,8,Start with 12. Add 46. Divide by 2. Subtract 6. Add 55. Divide by 13. Subtract 5. Multiply by 79. Add 5.,84
+1581,8,Start with 13. Subtract 8. Multiply by 18. Subtract 13. Subtract 38. Divide by 13. Add 29. Subtract 26. Divide by 3.,2
+1582,8,Start with 9. Multiply by 2. Subtract 6. Add 14. Divide by 13. Multiply by 15. Divide by 6. Add 28. Divide by 3.,11
+1583,8,Start with 8. Add 68. Subtract 49. Subtract 11. Multiply by 4. Add 28. Add 4. Divide by 2. Add 11.,59
+1584,8,Start with 10. Multiply by 4. Multiply by 2. Divide by 10. Subtract 4. Multiply by 10. Divide by 2. Multiply by 3. Add 38.,98
+1585,8,Start with 5. Add 91. Add 3. Divide by 3. Divide by 3. Add 58. Add 30. Divide by 33. Multiply by 18.,54
+1586,8,Start with 15. Multiply by 5. Subtract 36. Divide by 3. Subtract 9. Multiply by 23. Divide by 2. Subtract 11. Subtract 3.,32
+1587,8,Start with 13. Subtract 8. Add 85. Subtract 5. Divide by 5. Add 52. Add 28. Add 1. Subtract 92.,6
+1588,8,Start with 15. Divide by 5. Add 42. Subtract 35. Multiply by 6. Add 33. Add 3. Add 1. Add 1.,98
+1589,8,Start with 13. Multiply by 2. Subtract 24. Multiply by 25. Divide by 2. Add 27. Add 40. Divide by 2. Divide by 23.,2
+1590,8,Start with 20. Add 65. Divide by 17. Multiply by 8. Add 26. Divide by 11. Subtract 5. Add 88. Add 3.,92
+1591,8,Start with 18. Add 3. Multiply by 3. Subtract 35. Multiply by 2. Subtract 44. Multiply by 5. Divide by 30. Multiply by 10.,20
+1592,8,Start with 16. Add 14. Divide by 3. Add 54. Subtract 48. Divide by 8. Subtract 1. Multiply by 4. Subtract 2.,2
+1593,8,Start with 2. Add 83. Divide by 17. Multiply by 7. Divide by 5. Subtract 3. Divide by 2. Multiply by 45. Subtract 26.,64
+1594,8,Start with 16. Multiply by 2. Divide by 2. Subtract 1. Subtract 10. Multiply by 16. Add 18. Add 1. Divide by 11.,9
+1595,8,Start with 11. Add 82. Subtract 20. Subtract 13. Add 33. Add 1. Add 3. Subtract 33. Divide by 8.,8
+1596,8,Start with 8. Multiply by 12. Subtract 39. Subtract 53. Subtract 2. Add 43. Divide by 15. Subtract 1. Add 79.,81
+1597,8,Start with 12. Subtract 4. Multiply by 9. Subtract 50. Add 77. Divide by 9. Subtract 3. Add 72. Add 15.,95
+1598,8,Start with 16. Subtract 10. Multiply by 5. Subtract 24. Divide by 2. Subtract 2. Add 84. Divide by 17. Multiply by 10.,50
+1599,8,Start with 15. Add 68. Subtract 43. Divide by 2. Divide by 10. Add 8. Multiply by 7. Divide by 35. Subtract 1.,1
+1600,9,Start with 6. Subtract 1. Multiply by 17. Add 6. Add 2. Add 3. Subtract 36. Add 24. Divide by 14. Divide by 3.,2
+1601,9,Start with 16. Multiply by 2. Add 54. Subtract 42. Subtract 4. Multiply by 2. Divide by 5. Multiply by 3. Add 43. Subtract 14.,77
+1602,9,Start with 9. Add 33. Divide by 21. Multiply by 11. Subtract 4. Multiply by 3. Subtract 37. Subtract 12. Subtract 4. Multiply by 75.,75
+1603,9,Start with 16. Multiply by 2. Divide by 16. Multiply by 4. Multiply by 8. Subtract 37. Divide by 3. Add 78. Subtract 77. Add 34.,44
+1604,9,Start with 6. Divide by 2. Multiply by 22. Divide by 3. Subtract 18. Multiply by 18. Add 18. Divide by 45. Multiply by 39. Add 1.,79
+1605,9,Start with 7. Add 50. Divide by 19. Multiply by 30. Divide by 9. Subtract 7. Add 1. Subtract 1. Add 8. Add 17.,28
+1606,9,Start with 12. Subtract 10. Add 81. Subtract 54. Multiply by 3. Add 6. Divide by 3. Multiply by 2. Add 37. Subtract 7.,92
+1607,9,Start with 20. Subtract 11. Divide by 3. Subtract 1. Multiply by 3. Divide by 3. Multiply by 8. Subtract 7. Subtract 3. Add 88.,94
+1608,9,Start with 16. Add 61. Divide by 11. Multiply by 14. Add 1. Divide by 11. Multiply by 8. Add 4. Subtract 51. Divide by 5.,5
+1609,9,Start with 15. Subtract 11. Multiply by 4. Divide by 2. Multiply by 11. Subtract 4. Divide by 42. Subtract 1. Multiply by 35. Subtract 21.,14
+1610,9,Start with 7. Multiply by 7. Add 21. Divide by 5. Add 85. Divide by 3. Add 25. Subtract 17. Subtract 6. Multiply by 2.,70
+1611,9,Start with 14. Add 37. Add 25. Subtract 36. Divide by 20. Multiply by 28. Divide by 8. Add 49. Subtract 17. Add 30.,69
+1612,9,Start with 15. Divide by 5. Subtract 2. Add 52. Subtract 38. Add 19. Subtract 5. Multiply by 2. Add 2. Add 22.,82
+1613,9,Start with 12. Subtract 7. Subtract 4. Multiply by 99. Subtract 42. Divide by 3. Add 34. Subtract 5. Add 44. Add 2.,94
+1614,9,Start with 11. Subtract 2. Divide by 3. Subtract 2. Add 87. Add 8. Subtract 92. Add 16. Multiply by 3. Subtract 48.,12
+1615,9,Start with 7. Add 58. Subtract 13. Subtract 18. Divide by 17. Subtract 1. Multiply by 33. Subtract 21. Add 32. Subtract 27.,17
+1616,9,Start with 13. Subtract 10. Subtract 2. Add 24. Subtract 12. Subtract 1. Multiply by 2. Add 52. Subtract 48. Divide by 14.,2
+1617,9,Start with 11. Add 43. Divide by 6. Divide by 3. Multiply by 12. Multiply by 2. Divide by 8. Add 27. Subtract 34. Add 18.,20
+1618,9,Start with 12. Divide by 2. Add 93. Divide by 11. Divide by 3. Subtract 2. Add 38. Multiply by 2. Add 15. Subtract 36.,57
+1619,9,Start with 13. Add 32. Subtract 25. Subtract 11. Multiply by 2. Subtract 10. Add 82. Add 6. Subtract 52. Add 34.,78
+1620,9,Start with 12. Divide by 3. Divide by 2. Add 2. Add 35. Add 58. Subtract 16. Subtract 41. Subtract 30. Add 42.,52
+1621,9,Start with 20. Multiply by 3. Divide by 5. Multiply by 2. Divide by 2. Multiply by 6. Divide by 9. Subtract 1. Subtract 5. Subtract 1.,1
+1622,9,Start with 8. Subtract 7. Add 51. Divide by 26. Add 24. Add 10. Add 48. Add 7. Subtract 80. Add 81.,92
+1623,9,Start with 15. Multiply by 5. Add 2. Divide by 7. Subtract 1. Add 74. Divide by 28. Subtract 1. Add 45. Multiply by 2.,94
+1624,9,Start with 19. Multiply by 5. Subtract 41. Divide by 9. Multiply by 4. Divide by 6. Subtract 1. Add 2. Subtract 1. Subtract 2.,2
+1625,9,Start with 15. Subtract 10. Subtract 2. Add 22. Subtract 7. Add 76. Divide by 47. Add 49. Add 42. Add 4.,97
+1626,9,Start with 20. Subtract 6. Subtract 12. Multiply by 26. Subtract 13. Divide by 13. Subtract 2. Multiply by 80. Subtract 42. Multiply by 2.,76
+1627,9,Start with 6. Add 43. Add 23. Divide by 9. Multiply by 12. Subtract 54. Multiply by 2. Divide by 28. Multiply by 19. Subtract 28.,29
+1628,9,Start with 16. Multiply by 3. Divide by 8. Add 89. Add 3. Subtract 55. Multiply by 2. Add 10. Add 2. Divide by 49.,2
+1629,9,Start with 14. Divide by 2. Multiply by 6. Add 18. Subtract 14. Add 14. Add 18. Divide by 39. Add 54. Divide by 2.,28
+1630,9,Start with 3. Multiply by 24. Add 23. Subtract 47. Multiply by 2. Subtract 92. Divide by 2. Multiply by 14. Divide by 2. Add 59.,73
+1631,9,Start with 15. Add 24. Subtract 38. Multiply by 37. Subtract 34. Subtract 2. Multiply by 54. Divide by 27. Add 63. Divide by 13.,5
+1632,9,Start with 16. Divide by 8. Multiply by 7. Multiply by 7. Subtract 6. Divide by 2. Subtract 3. Add 7. Divide by 5. Add 38.,48
+1633,9,Start with 10. Subtract 1. Subtract 1. Divide by 2. Add 22. Add 58. Add 12. Subtract 15. Add 5. Add 11.,97
+1634,9,Start with 8. Subtract 4. Subtract 2. Multiply by 20. Add 36. Subtract 55. Divide by 7. Add 47. Subtract 26. Add 61.,85
+1635,9,Start with 10. Add 13. Add 52. Add 1. Add 20. Subtract 88. Subtract 5. Add 4. Subtract 5. Subtract 1.,1
+1636,9,Start with 15. Multiply by 2. Multiply by 3. Subtract 39. Add 17. Add 8. Subtract 29. Subtract 43. Multiply by 23. Divide by 46.,2
+1637,9,Start with 13. Subtract 11. Multiply by 5. Add 84. Divide by 2. Multiply by 2. Subtract 66. Subtract 14. Add 58. Subtract 58.,14
+1638,9,Start with 2. Multiply by 48. Divide by 2. Add 4. Add 47. Divide by 9. Multiply by 7. Add 14. Divide by 7. Multiply by 7.,91
+1639,9,Start with 8. Multiply by 12. Subtract 81. Subtract 6. Add 7. Add 56. Subtract 62. Multiply by 4. Divide by 2. Multiply by 4.,80
+1640,9,Start with 3. Multiply by 9. Subtract 12. Multiply by 3. Divide by 9. Subtract 2. Subtract 1. Add 46. Add 15. Divide by 7.,9
+1641,9,Start with 16. Add 75. Add 7. Add 1. Subtract 48. Subtract 41. Subtract 7. Add 84. Add 8. Divide by 5.,19
+1642,9,Start with 18. Subtract 16. Subtract 1. Add 73. Divide by 2. Subtract 11. Subtract 1. Multiply by 2. Subtract 40. Multiply by 3.,30
+1643,9,Start with 4. Subtract 2. Multiply by 29. Add 20. Subtract 40. Add 12. Add 6. Add 19. Add 8. Subtract 60.,23
+1644,9,Start with 11. Multiply by 4. Subtract 9. Subtract 24. Add 73. Add 12. Add 1. Subtract 31. Divide by 33. Add 92.,94
+1645,9,Start with 16. Multiply by 5. Subtract 43. Subtract 3. Subtract 18. Subtract 5. Multiply by 2. Subtract 13. Subtract 4. Subtract 2.,3
+1646,9,Start with 15. Multiply by 2. Multiply by 3. Divide by 10. Multiply by 7. Divide by 9. Add 17. Multiply by 3. Add 19. Subtract 32.,59
+1647,9,Start with 17. Subtract 13. Subtract 1. Subtract 2. Multiply by 53. Subtract 24. Multiply by 3. Add 3. Divide by 5. Multiply by 4.,72
+1648,9,Start with 7. Add 19. Divide by 13. Multiply by 25. Divide by 2. Multiply by 2. Subtract 45. Add 53. Add 2. Add 18.,78
+1649,9,Start with 2. Multiply by 21. Subtract 21. Multiply by 2. Add 48. Subtract 42. Subtract 6. Subtract 14. Divide by 7. Add 84.,88
+1650,9,Start with 9. Divide by 3. Subtract 2. Multiply by 35. Subtract 29. Add 81. Divide by 3. Add 46. Add 9. Divide by 6.,14
+1651,9,Start with 18. Divide by 6. Add 1. Divide by 2. Multiply by 41. Subtract 58. Add 18. Subtract 39. Add 55. Divide by 29.,2
+1652,9,Start with 18. Divide by 6. Multiply by 22. Subtract 36. Multiply by 2. Divide by 15. Subtract 3. Add 27. Divide by 7. Subtract 1.,3
+1653,9,Start with 13. Add 6. Multiply by 4. Add 4. Divide by 4. Subtract 16. Subtract 1. Multiply by 11. Divide by 3. Add 18.,29
+1654,9,Start with 3. Add 9. Subtract 2. Multiply by 6. Add 29. Subtract 33. Add 29. Add 3. Subtract 79. Multiply by 11.,99
+1655,9,Start with 8. Divide by 2. Add 29. Subtract 5. Add 68. Subtract 49. Add 30. Divide by 7. Add 87. Divide by 2.,49
+1656,9,Start with 16. Subtract 6. Divide by 5. Subtract 1. Add 20. Add 56. Subtract 28. Divide by 7. Subtract 1. Multiply by 12.,72
+1657,9,Start with 8. Add 13. Add 35. Add 16. Subtract 22. Subtract 18. Divide by 2. Multiply by 5. Subtract 2. Subtract 60.,18
+1658,9,Start with 10. Divide by 2. Subtract 1. Add 4. Multiply by 11. Add 11. Subtract 11. Subtract 59. Multiply by 2. Subtract 8.,50
+1659,9,Start with 12. Multiply by 8. Subtract 91. Multiply by 10. Subtract 32. Subtract 13. Subtract 2. Multiply by 6. Multiply by 5. Divide by 45.,2
+1660,9,Start with 12. Add 36. Multiply by 2. Divide by 8. Multiply by 2. Subtract 3. Multiply by 3. Subtract 2. Add 17. Add 7.,85
+1661,9,Start with 16. Add 8. Subtract 12. Multiply by 3. Divide by 18. Subtract 1. Multiply by 7. Add 73. Divide by 8. Multiply by 8.,80
+1662,9,Start with 4. Add 70. Subtract 9. Divide by 13. Subtract 2. Add 35. Multiply by 2. Add 1. Add 13. Add 8.,98
+1663,9,Start with 18. Subtract 13. Subtract 1. Subtract 2. Multiply by 30. Add 10. Divide by 2. Multiply by 2. Subtract 63. Multiply by 2.,14
+1664,9,Start with 19. Multiply by 2. Add 4. Multiply by 2. Divide by 42. Subtract 1. Add 38. Multiply by 2. Add 1. Add 2.,81
+1665,9,Start with 11. Multiply by 4. Add 8. Divide by 13. Subtract 1. Subtract 2. Multiply by 56. Subtract 38. Divide by 6. Subtract 2.,1
+1666,9,Start with 19. Multiply by 5. Subtract 85. Subtract 9. Add 85. Divide by 43. Add 72. Subtract 38. Add 10. Subtract 43.,3
+1667,9,Start with 18. Divide by 6. Multiply by 19. Add 19. Divide by 2. Divide by 19. Add 37. Subtract 37. Multiply by 17. Divide by 2.,17
+1668,9,Start with 18. Subtract 16. Multiply by 8. Divide by 4. Add 81. Add 4. Add 9. Add 1. Subtract 76. Add 28.,51
+1669,9,Start with 10. Multiply by 2. Subtract 8. Divide by 4. Add 95. Add 1. Subtract 62. Add 48. Add 11. Subtract 15.,81
+1670,9,Start with 10. Add 24. Add 32. Subtract 63. Multiply by 17. Add 14. Divide by 5. Add 27. Subtract 20. Divide by 4.,5
+1671,9,Start with 10. Multiply by 4. Subtract 6. Subtract 22. Add 12. Add 62. Add 13. Divide by 11. Subtract 1. Divide by 4.,2
+1672,9,Start with 18. Divide by 9. Add 21. Multiply by 2. Multiply by 2. Divide by 23. Add 90. Divide by 47. Multiply by 31. Divide by 2.,31
+1673,9,Start with 18. Multiply by 2. Subtract 27. Divide by 3. Multiply by 29. Subtract 44. Add 54. Add 2. Subtract 95. Divide by 2.,2
+1674,9,Start with 16. Multiply by 4. Subtract 2. Add 17. Add 3. Subtract 18. Subtract 11. Subtract 27. Subtract 13. Multiply by 4.,52
+1675,9,Start with 20. Multiply by 4. Subtract 50. Divide by 2. Subtract 10. Add 16. Subtract 1. Multiply by 2. Subtract 30. Add 55.,65
+1676,9,Start with 5. Multiply by 4. Divide by 2. Add 17. Multiply by 3. Subtract 54. Multiply by 2. Subtract 16. Subtract 32. Add 58.,64
+1677,9,Start with 5. Add 74. Subtract 48. Multiply by 3. Add 6. Divide by 3. Add 39. Add 12. Add 2. Divide by 43.,2
+1678,9,Start with 4. Divide by 2. Add 84. Add 12. Divide by 7. Subtract 2. Divide by 6. Multiply by 20. Add 6. Multiply by 2.,92
+1679,9,Start with 11. Add 23. Subtract 28. Divide by 2. Multiply by 4. Divide by 6. Multiply by 10. Add 70. Subtract 83. Multiply by 11.,77
+1680,9,Start with 16. Subtract 8. Multiply by 7. Add 26. Divide by 41. Multiply by 22. Divide by 2. Multiply by 2. Subtract 33. Multiply by 7.,77
+1681,9,Start with 2. Subtract 1. Multiply by 87. Divide by 3. Add 5. Multiply by 2. Divide by 2. Multiply by 2. Divide by 4. Add 14.,31
+1682,9,Start with 19. Add 70. Add 10. Subtract 98. Add 43. Subtract 36. Divide by 4. Multiply by 41. Divide by 41. Add 78.,80
+1683,9,Start with 5. Subtract 3. Add 21. Add 69. Add 1. Subtract 78. Subtract 13. Multiply by 33. Divide by 2. Divide by 3.,11
+1684,9,Start with 4. Add 42. Divide by 23. Multiply by 4. Add 20. Divide by 7. Multiply by 10. Add 30. Subtract 65. Subtract 2.,3
+1685,9,Start with 18. Divide by 2. Divide by 3. Add 6. Multiply by 8. Subtract 2. Subtract 25. Subtract 4. Multiply by 2. Divide by 41.,2
+1686,9,Start with 6. Divide by 2. Add 68. Add 21. Subtract 47. Add 41. Subtract 74. Divide by 4. Subtract 1. Add 89.,91
+1687,9,Start with 15. Subtract 5. Multiply by 6. Add 28. Divide by 11. Subtract 7. Multiply by 66. Divide by 6. Add 62. Add 4.,77
+1688,9,Start with 16. Multiply by 2. Divide by 8. Divide by 2. Add 2. Add 83. Subtract 33. Subtract 31. Multiply by 2. Divide by 2.,23
+1689,9,Start with 11. Multiply by 2. Multiply by 2. Divide by 2. Divide by 11. Multiply by 28. Subtract 34. Multiply by 4. Divide by 44. Subtract 1.,1
+1690,9,Start with 18. Multiply by 2. Divide by 9. Multiply by 14. Subtract 37. Add 51. Divide by 14. Subtract 2. Multiply by 16. Add 50.,98
+1691,9,Start with 14. Multiply by 5. Divide by 10. Multiply by 3. Divide by 7. Multiply by 31. Add 1. Divide by 2. Multiply by 2. Divide by 2.,47
+1692,9,Start with 2. Multiply by 38. Subtract 2. Subtract 36. Add 1. Add 4. Add 16. Subtract 32. Subtract 14. Subtract 6.,7
+1693,9,Start with 10. Multiply by 3. Add 39. Add 29. Subtract 22. Add 1. Subtract 13. Divide by 4. Add 36. Divide by 13.,4
+1694,9,Start with 9. Add 83. Divide by 46. Subtract 1. Add 47. Subtract 27. Subtract 16. Multiply by 17. Subtract 79. Subtract 3.,3
+1695,9,Start with 4. Subtract 3. Multiply by 83. Subtract 31. Subtract 27. Subtract 13. Subtract 10. Add 93. Subtract 34. Subtract 40.,21
+1696,9,Start with 6. Multiply by 13. Divide by 26. Subtract 2. Multiply by 19. Multiply by 2. Multiply by 2. Divide by 38. Subtract 1. Add 75.,76
+1697,9,Start with 12. Subtract 11. Add 13. Add 18. Add 65. Subtract 46. Subtract 6. Add 14. Subtract 25. Add 36.,70
+1698,9,Start with 19. Add 16. Subtract 18. Multiply by 2. Multiply by 2. Subtract 43. Subtract 15. Subtract 1. Add 85. Divide by 47.,2
+1699,9,Start with 8. Multiply by 3. Divide by 12. Add 6. Add 17. Subtract 10. Add 21. Multiply by 2. Divide by 8. Divide by 3.,3
+1700,9,Start with 14. Subtract 7. Multiply by 7. Divide by 7. Multiply by 13. Add 7. Add 1. Divide by 33. Subtract 2. Add 5.,6
+1701,9,Start with 5. Multiply by 8. Add 8. Add 33. Divide by 3. Multiply by 2. Divide by 3. Multiply by 5. Divide by 2. Multiply by 2.,90
+1702,9,Start with 18. Add 67. Divide by 17. Multiply by 9. Divide by 9. Subtract 2. Multiply by 7. Multiply by 4. Add 14. Add 1.,99
+1703,9,Start with 4. Multiply by 9. Divide by 3. Add 1. Multiply by 7. Subtract 43. Add 33. Divide by 9. Subtract 3. Subtract 5.,1
+1704,9,Start with 11. Add 29. Divide by 5. Add 38. Add 40. Divide by 2. Subtract 37. Subtract 4. Add 40. Multiply by 2.,84
+1705,9,Start with 5. Add 27. Multiply by 2. Add 30. Divide by 2. Subtract 4. Subtract 3. Multiply by 2. Divide by 4. Multiply by 2.,40
+1706,9,Start with 12. Add 73. Divide by 5. Add 32. Add 47. Divide by 6. Subtract 6. Subtract 4. Subtract 1. Subtract 3.,2
+1707,9,Start with 11. Multiply by 6. Divide by 11. Divide by 2. Add 13. Divide by 4. Subtract 1. Subtract 2. Add 17. Subtract 16.,2
+1708,9,Start with 20. Add 36. Subtract 50. Subtract 2. Add 26. Subtract 21. Multiply by 7. Subtract 44. Add 34. Add 32.,85
+1709,9,Start with 4. Divide by 2. Add 30. Multiply by 3. Divide by 6. Divide by 2. Add 52. Add 15. Divide by 15. Add 80.,85
+1710,9,Start with 18. Add 14. Multiply by 2. Divide by 16. Divide by 2. Multiply by 2. Multiply by 17. Subtract 49. Multiply by 3. Divide by 3.,19
+1711,9,Start with 15. Add 17. Add 32. Divide by 4. Add 42. Subtract 22. Add 59. Divide by 5. Add 11. Divide by 15.,2
+1712,9,Start with 14. Subtract 7. Add 25. Multiply by 2. Subtract 46. Divide by 2. Multiply by 5. Multiply by 2. Divide by 5. Add 13.,31
+1713,9,Start with 11. Multiply by 2. Add 10. Subtract 16. Multiply by 6. Add 3. Subtract 10. Add 10. Subtract 39. Subtract 18.,42
+1714,9,Start with 4. Multiply by 3. Subtract 10. Add 15. Add 4. Add 34. Divide by 11. Subtract 1. Add 7. Add 43.,54
+1715,9,Start with 16. Add 52. Divide by 17. Add 85. Subtract 51. Subtract 8. Add 17. Multiply by 2. Subtract 77. Subtract 12.,5
+1716,9,Start with 18. Subtract 3. Add 66. Divide by 27. Multiply by 15. Subtract 21. Add 2. Add 57. Subtract 31. Subtract 40.,12
+1717,9,Start with 8. Multiply by 3. Add 17. Add 4. Subtract 23. Subtract 20. Subtract 1. Add 8. Multiply by 10. Add 9.,99
+1718,9,Start with 20. Divide by 2. Divide by 2. Subtract 2. Multiply by 7. Multiply by 2. Divide by 6. Subtract 3. Multiply by 8. Multiply by 2.,64
+1719,9,Start with 3. Add 34. Subtract 33. Multiply by 13. Add 38. Divide by 3. Subtract 12. Divide by 2. Divide by 3. Add 34.,37
+1720,9,Start with 17. Add 16. Add 56. Add 9. Divide by 49. Multiply by 21. Multiply by 2. Subtract 71. Multiply by 3. Add 21.,60
+1721,9,Start with 4. Divide by 2. Subtract 1. Multiply by 86. Subtract 72. Subtract 9. Multiply by 8. Add 45. Add 2. Add 5.,92
+1722,9,Start with 16. Multiply by 6. Subtract 83. Multiply by 4. Divide by 26. Add 35. Add 47. Divide by 6. Add 53. Subtract 37.,30
+1723,9,Start with 12. Subtract 9. Subtract 1. Subtract 1. Add 92. Subtract 20. Add 8. Divide by 3. Add 64. Subtract 19.,72
+1724,9,Start with 15. Subtract 3. Divide by 2. Add 36. Subtract 28. Subtract 8. Divide by 3. Subtract 1. Add 6. Add 29.,36
+1725,9,Start with 18. Divide by 9. Multiply by 8. Divide by 4. Multiply by 24. Add 2. Divide by 49. Subtract 1. Multiply by 80. Divide by 5.,16
+1726,9,Start with 15. Subtract 3. Add 52. Divide by 16. Multiply by 21. Add 15. Divide by 11. Subtract 1. Add 78. Divide by 2.,43
+1727,9,Start with 8. Add 24. Divide by 2. Multiply by 5. Add 15. Add 3. Divide by 14. Multiply by 7. Multiply by 2. Divide by 14.,7
+1728,9,Start with 4. Multiply by 12. Divide by 16. Multiply by 25. Subtract 20. Subtract 31. Divide by 6. Multiply by 3. Multiply by 2. Add 45.,69
+1729,9,Start with 16. Add 42. Add 38. Subtract 21. Subtract 62. Add 10. Multiply by 4. Subtract 60. Multiply by 3. Subtract 51.,45
+1730,9,Start with 3. Add 61. Divide by 2. Subtract 4. Multiply by 3. Subtract 60. Subtract 10. Subtract 5. Add 51. Add 2.,62
+1731,9,Start with 19. Subtract 7. Multiply by 2. Divide by 3. Multiply by 5. Add 15. Divide by 5. Multiply by 7. Add 22. Divide by 9.,11
+1732,9,Start with 9. Multiply by 9. Divide by 9. Divide by 3. Subtract 2. Add 14. Divide by 5. Multiply by 19. Add 36. Add 6.,99
+1733,9,Start with 20. Multiply by 3. Subtract 24. Multiply by 2. Subtract 63. Multiply by 2. Multiply by 4. Subtract 38. Add 33. Add 24.,91
+1734,9,Start with 7. Multiply by 4. Subtract 11. Subtract 2. Divide by 5. Multiply by 15. Subtract 20. Subtract 17. Subtract 2. Divide by 3.,2
+1735,9,Start with 17. Multiply by 5. Subtract 79. Add 2. Divide by 4. Add 35. Multiply by 2. Add 11. Add 13. Divide by 7.,14
+1736,9,Start with 6. Divide by 2. Add 24. Add 31. Divide by 2. Subtract 26. Subtract 1. Multiply by 21. Divide by 14. Multiply by 5.,15
+1737,9,Start with 10. Multiply by 8. Divide by 8. Multiply by 3. Subtract 26. Add 10. Divide by 7. Subtract 1. Add 3. Add 84.,88
+1738,9,Start with 2. Multiply by 23. Divide by 23. Add 89. Divide by 7. Subtract 8. Multiply by 15. Add 9. Subtract 62. Multiply by 2.,44
+1739,9,Start with 10. Divide by 5. Multiply by 10. Multiply by 3. Subtract 34. Subtract 14. Divide by 3. Subtract 1. Multiply by 12. Subtract 22.,14
+1740,9,Start with 15. Divide by 5. Multiply by 16. Multiply by 2. Subtract 39. Subtract 12. Add 51. Divide by 32. Add 5. Divide by 2.,4
+1741,9,Start with 16. Add 40. Divide by 2. Multiply by 3. Subtract 46. Divide by 2. Add 22. Multiply by 2. Subtract 68. Subtract 11.,3
+1742,9,Start with 10. Multiply by 5. Subtract 6. Divide by 2. Add 5. Add 4. Add 40. Subtract 23. Multiply by 2. Divide by 16.,6
+1743,9,Start with 4. Multiply by 6. Divide by 3. Divide by 4. Add 73. Divide by 25. Multiply by 4. Multiply by 4. Add 39. Subtract 83.,4
+1744,9,Start with 17. Multiply by 2. Subtract 28. Divide by 2. Add 80. Add 9. Subtract 64. Divide by 7. Add 39. Multiply by 2.,86
+1745,9,Start with 16. Multiply by 6. Divide by 48. Add 43. Add 15. Divide by 4. Divide by 5. Multiply by 30. Divide by 10. Divide by 3.,3
+1746,9,Start with 12. Add 39. Divide by 17. Multiply by 26. Divide by 6. Add 56. Subtract 50. Add 29. Multiply by 2. Divide by 6.,16
+1747,9,Start with 6. Multiply by 2. Subtract 2. Subtract 1. Subtract 2. Subtract 1. Add 62. Divide by 4. Multiply by 3. Subtract 10.,41
+1748,9,Start with 17. Subtract 14. Multiply by 12. Subtract 21. Subtract 2. Add 41. Divide by 3. Multiply by 2. Add 3. Add 20.,59
+1749,9,Start with 2. Add 56. Add 12. Subtract 60. Subtract 5. Subtract 1. Multiply by 13. Subtract 31. Subtract 2. Multiply by 3.,57
+1750,9,Start with 19. Subtract 11. Subtract 7. Add 85. Subtract 8. Subtract 21. Divide by 3. Multiply by 2. Multiply by 2. Divide by 19.,4
+1751,9,Start with 10. Subtract 7. Multiply by 22. Divide by 2. Subtract 13. Divide by 5. Multiply by 21. Add 2. Subtract 33. Subtract 28.,25
+1752,9,Start with 20. Divide by 10. Add 26. Add 23. Add 7. Subtract 24. Add 47. Divide by 3. Subtract 21. Multiply by 14.,84
+1753,9,Start with 2. Add 29. Multiply by 2. Add 5. Subtract 15. Add 42. Subtract 39. Add 1. Add 32. Add 6.,94
+1754,9,Start with 9. Add 19. Divide by 14. Add 16. Subtract 10. Divide by 4. Add 29. Multiply by 3. Add 3. Divide by 8.,12
+1755,9,Start with 16. Subtract 4. Add 32. Multiply by 2. Divide by 2. Add 11. Subtract 50. Subtract 3. Multiply by 22. Multiply by 2.,88
+1756,9,Start with 12. Subtract 9. Add 27. Multiply by 2. Divide by 6. Subtract 3. Add 70. Divide by 11. Add 28. Add 20.,55
+1757,9,Start with 10. Add 61. Subtract 26. Divide by 9. Multiply by 9. Add 40. Subtract 44. Subtract 25. Multiply by 3. Divide by 3.,16
+1758,9,Start with 8. Divide by 2. Add 61. Divide by 13. Subtract 2. Add 86. Add 6. Divide by 19. Subtract 2. Subtract 1.,2
+1759,9,Start with 12. Add 20. Multiply by 2. Add 1. Subtract 61. Subtract 3. Add 2. Add 64. Add 31. Divide by 49.,2
+1760,9,Start with 15. Multiply by 6. Subtract 6. Divide by 21. Divide by 2. Multiply by 47. Divide by 2. Add 47. Add 1. Divide by 5.,19
+1761,9,Start with 19. Add 63. Add 17. Divide by 3. Multiply by 2. Divide by 6. Subtract 3. Subtract 1. Subtract 1. Multiply by 16.,96
+1762,9,Start with 12. Multiply by 2. Divide by 12. Multiply by 42. Divide by 7. Divide by 2. Multiply by 7. Divide by 7. Subtract 1. Subtract 4.,1
+1763,9,Start with 10. Subtract 8. Add 90. Subtract 90. Multiply by 27. Subtract 8. Subtract 30. Add 36. Divide by 2. Subtract 8.,18
+1764,9,Start with 4. Add 29. Multiply by 2. Add 30. Subtract 4. Subtract 33. Subtract 43. Add 42. Subtract 51. Subtract 6.,1
+1765,9,Start with 12. Divide by 3. Divide by 2. Multiply by 8. Divide by 2. Add 90. Subtract 77. Add 43. Divide by 4. Multiply by 2.,32
+1766,9,Start with 8. Divide by 4. Add 10. Multiply by 2. Divide by 3. Divide by 2. Divide by 2. Multiply by 2. Divide by 2. Add 22.,24
+1767,9,Start with 9. Multiply by 4. Add 45. Subtract 46. Divide by 7. Add 83. Subtract 3. Subtract 39. Multiply by 2. Subtract 55.,37
+1768,9,Start with 12. Multiply by 8. Divide by 2. Divide by 4. Subtract 4. Add 19. Multiply by 3. Divide by 27. Multiply by 14. Subtract 40.,2
+1769,9,Start with 14. Multiply by 2. Subtract 17. Subtract 7. Add 88. Subtract 79. Subtract 11. Subtract 1. Multiply by 53. Add 2.,55
+1770,9,Start with 15. Multiply by 2. Subtract 5. Multiply by 2. Subtract 28. Divide by 2. Multiply by 4. Add 18. Subtract 54. Divide by 4.,2
+1771,9,Start with 14. Add 79. Add 2. Divide by 19. Subtract 3. Multiply by 6. Divide by 3. Add 4. Divide by 4. Multiply by 18.,36
+1772,9,Start with 11. Multiply by 4. Multiply by 2. Subtract 60. Multiply by 3. Divide by 12. Multiply by 14. Subtract 51. Add 28. Subtract 9.,66
+1773,9,Start with 12. Multiply by 6. Divide by 36. Multiply by 46. Subtract 70. Add 69. Divide by 13. Multiply by 5. Multiply by 2. Divide by 14.,5
+1774,9,Start with 17. Subtract 15. Multiply by 12. Subtract 14. Divide by 5. Add 16. Subtract 12. Add 55. Add 38. Divide by 3.,33
+1775,9,Start with 11. Subtract 5. Multiply by 14. Divide by 3. Multiply by 3. Add 14. Divide by 14. Multiply by 8. Subtract 28. Multiply by 3.,84
+1776,9,Start with 18. Divide by 2. Divide by 3. Add 20. Add 49. Subtract 61. Subtract 1. Add 89. Divide by 11. Multiply by 3.,27
+1777,9,Start with 6. Add 73. Subtract 70. Subtract 8. Add 23. Divide by 8. Subtract 2. Add 60. Subtract 5. Divide by 4.,14
+1778,9,Start with 4. Add 54. Divide by 2. Subtract 26. Add 90. Divide by 31. Multiply by 6. Multiply by 5. Divide by 9. Subtract 2.,8
+1779,9,Start with 20. Subtract 18. Add 94. Add 1. Add 1. Add 1. Divide by 3. Subtract 2. Add 46. Subtract 55.,22
+1780,9,Start with 20. Subtract 10. Add 29. Add 17. Subtract 12. Add 12. Divide by 2. Subtract 17. Subtract 3. Add 39.,47
+1781,9,Start with 5. Subtract 1. Subtract 1. Add 70. Subtract 63. Add 61. Subtract 25. Add 47. Add 5. Add 1.,99
+1782,9,Start with 19. Multiply by 2. Subtract 12. Subtract 16. Add 18. Divide by 7. Multiply by 21. Add 12. Subtract 6. Subtract 14.,76
+1783,9,Start with 13. Add 20. Subtract 32. Multiply by 45. Divide by 5. Multiply by 3. Multiply by 3. Divide by 9. Multiply by 11. Subtract 9.,90
+1784,9,Start with 4. Add 17. Add 58. Add 15. Add 4. Add 1. Subtract 50. Multiply by 2. Subtract 18. Add 12.,92
+1785,9,Start with 2. Multiply by 6. Divide by 4. Multiply by 10. Divide by 3. Multiply by 3. Add 68. Subtract 12. Add 6. Add 7.,99
+1786,9,Start with 9. Multiply by 4. Add 16. Subtract 24. Subtract 4. Divide by 2. Divide by 3. Divide by 2. Add 91. Subtract 22.,71
+1787,9,Start with 8. Add 8. Add 66. Add 4. Subtract 38. Subtract 6. Multiply by 2. Divide by 4. Add 29. Divide by 25.,2
+1788,9,Start with 18. Divide by 2. Multiply by 7. Add 29. Subtract 34. Add 38. Add 3. Divide by 3. Add 55. Divide by 11.,8
+1789,9,Start with 10. Add 75. Subtract 54. Add 63. Divide by 2. Subtract 38. Multiply by 6. Add 9. Divide by 21. Add 93.,96
+1790,9,Start with 10. Subtract 5. Add 28. Divide by 3. Subtract 10. Add 46. Multiply by 2. Add 1. Add 3. Subtract 56.,42
+1791,9,Start with 3. Multiply by 28. Subtract 39. Divide by 5. Add 17. Subtract 5. Multiply by 3. Subtract 45. Multiply by 5. Divide by 3.,30
+1792,9,Start with 14. Subtract 8. Subtract 3. Multiply by 28. Divide by 7. Multiply by 5. Divide by 12. Multiply by 17. Divide by 17. Multiply by 14.,70
+1793,9,Start with 3. Multiply by 22. Add 30. Subtract 69. Divide by 3. Divide by 3. Multiply by 7. Subtract 1. Divide by 2. Add 64.,74
+1794,9,Start with 14. Add 10. Subtract 10. Subtract 5. Add 90. Subtract 91. Subtract 5. Multiply by 9. Subtract 16. Subtract 10.,1
+1795,9,Start with 6. Subtract 1. Multiply by 8. Multiply by 2. Divide by 5. Divide by 4. Subtract 1. Add 33. Subtract 25. Add 49.,60
+1796,9,Start with 5. Add 70. Subtract 65. Divide by 5. Multiply by 21. Multiply by 2. Divide by 3. Divide by 7. Subtract 2. Add 90.,92
+1797,9,Start with 13. Add 17. Subtract 5. Multiply by 2. Subtract 17. Add 42. Add 2. Divide by 11. Multiply by 2. Add 62.,76
+1798,9,Start with 14. Add 3. Multiply by 4. Divide by 2. Multiply by 2. Subtract 54. Add 76. Subtract 1. Add 3. Divide by 2.,46
+1799,9,Start with 6. Subtract 2. Divide by 2. Multiply by 29. Divide by 29. Subtract 1. Add 88. Add 3. Divide by 2. Add 22.,68
+1800,10,Start with 20. Multiply by 2. Divide by 8. Add 32. Subtract 9. Divide by 14. Multiply by 30. Subtract 21. Subtract 22. Subtract 9. Multiply by 10.,80
+1801,10,Start with 5. Multiply by 11. Subtract 12. Add 55. Add 1. Subtract 25. Subtract 65. Subtract 1. Multiply by 3. Subtract 8. Divide by 8.,2
+1802,10,Start with 9. Divide by 3. Subtract 1. Multiply by 42. Subtract 60. Multiply by 3. Add 27. Divide by 3. Divide by 3. Multiply by 4. Divide by 2.,22
+1803,10,Start with 20. Divide by 2. Subtract 2. Divide by 4. Subtract 1. Add 38. Add 1. Multiply by 2. Subtract 47. Subtract 22. Multiply by 8.,88
+1804,10,Start with 10. Divide by 2. Multiply by 17. Divide by 17. Add 40. Multiply by 2. Add 1. Divide by 13. Multiply by 8. Divide by 8. Add 25.,32
+1805,10,Start with 8. Multiply by 4. Multiply by 3. Subtract 85. Subtract 5. Multiply by 15. Add 1. Subtract 67. Subtract 4. Divide by 5. Subtract 2.,2
+1806,10,Start with 16. Add 1. Multiply by 5. Add 2. Divide by 29. Multiply by 29. Divide by 3. Multiply by 2. Add 4. Add 10. Subtract 59.,13
+1807,10,Start with 10. Multiply by 3. Add 2. Subtract 23. Divide by 3. Add 13. Divide by 4. Add 71. Subtract 59. Multiply by 6. Add 3.,99
+1808,10,Start with 19. Subtract 13. Divide by 3. Add 72. Divide by 2. Multiply by 2. Add 8. Add 16. Subtract 49. Divide by 7. Multiply by 6.,42
+1809,10,Start with 8. Divide by 2. Add 15. Subtract 8. Multiply by 9. Divide by 33. Add 9. Divide by 6. Add 85. Add 10. Add 2.,99
+1810,10,Start with 10. Divide by 2. Subtract 1. Subtract 2. Subtract 1. Add 29. Subtract 25. Subtract 2. Add 50. Add 11. Divide by 32.,2
+1811,10,Start with 8. Divide by 2. Subtract 1. Subtract 2. Add 78. Add 3. Subtract 13. Add 22. Divide by 13. Multiply by 8. Subtract 20.,36
+1812,10,Start with 13. Add 13. Divide by 2. Subtract 7. Subtract 1. Subtract 4. Add 66. Subtract 39. Add 62. Add 1. Add 5.,96
+1813,10,Start with 4. Multiply by 15. Subtract 46. Add 66. Divide by 40. Multiply by 49. Subtract 92. Divide by 3. Add 29. Add 4. Divide by 7.,5
+1814,10,Start with 19. Add 67. Divide by 2. Add 12. Add 44. Subtract 27. Add 8. Add 11. Subtract 68. Multiply by 3. Divide by 3.,23
+1815,10,Start with 19. Subtract 10. Multiply by 5. Add 40. Divide by 5. Multiply by 2. Subtract 16. Multiply by 2. Subtract 28. Add 78. Add 7.,93
+1816,10,Start with 10. Divide by 5. Add 83. Subtract 56. Add 3. Divide by 2. Divide by 4. Divide by 2. Add 76. Divide by 3. Add 9.,35
+1817,10,Start with 19. Subtract 1. Add 35. Subtract 43. Subtract 4. Subtract 2. Divide by 2. Subtract 1. Multiply by 34. Multiply by 2. Subtract 35.,33
+1818,10,Start with 6. Add 34. Add 59. Subtract 71. Multiply by 3. Divide by 3. Add 40. Divide by 34. Add 7. Subtract 7. Subtract 1.,1
+1819,10,Start with 15. Multiply by 4. Divide by 15. Multiply by 2. Add 84. Add 3. Add 4. Subtract 85. Add 4. Divide by 2. Divide by 3.,3
+1820,10,Start with 3. Add 59. Add 32. Divide by 2. Add 5. Divide by 2. Subtract 14. Subtract 7. Add 45. Divide by 2. Multiply by 3.,75
+1821,10,Start with 16. Multiply by 5. Divide by 4. Add 8. Subtract 19. Add 12. Add 22. Add 4. Subtract 44. Multiply by 18. Add 22.,76
+1822,10,Start with 14. Divide by 7. Subtract 1. Add 38. Divide by 3. Subtract 9. Add 64. Subtract 32. Divide by 4. Add 47. Add 43.,99
+1823,10,Start with 17. Add 55. Subtract 60. Subtract 4. Divide by 2. Divide by 2. Multiply by 21. Divide by 3. Multiply by 5. Subtract 54. Subtract 13.,3
+1824,10,Start with 18. Add 61. Subtract 55. Divide by 6. Divide by 2. Multiply by 45. Divide by 9. Multiply by 6. Add 20. Subtract 61. Subtract 3.,16
+1825,10,Start with 4. Divide by 2. Add 43. Multiply by 2. Subtract 30. Divide by 10. Add 28. Subtract 9. Add 37. Add 8. Subtract 22.,48
+1826,10,Start with 13. Subtract 1. Multiply by 3. Multiply by 2. Add 3. Add 11. Add 6. Add 7. Subtract 33. Add 10. Add 15.,91
+1827,10,Start with 8. Divide by 2. Multiply by 11. Add 17. Subtract 36. Divide by 5. Subtract 2. Add 54. Add 28. Subtract 65. Subtract 2.,18
+1828,10,Start with 18. Add 50. Add 2. Subtract 7. Divide by 21. Multiply by 31. Subtract 88. Add 42. Subtract 29. Add 12. Divide by 5.,6
+1829,10,Start with 18. Divide by 9. Subtract 1. Multiply by 32. Add 30. Add 1. Subtract 55. Add 21. Multiply by 3. Subtract 53. Add 62.,96
+1830,10,Start with 13. Multiply by 4. Add 4. Divide by 28. Multiply by 27. Add 37. Divide by 13. Multiply by 7. Subtract 7. Subtract 18. Add 66.,90
+1831,10,Start with 15. Subtract 8. Multiply by 5. Add 15. Add 46. Divide by 24. Divide by 2. Add 21. Multiply by 2. Multiply by 2. Subtract 44.,48
+1832,10,Start with 11. Subtract 5. Multiply by 4. Add 25. Divide by 7. Add 40. Subtract 22. Add 36. Subtract 4. Add 16. Add 5.,78
+1833,10,Start with 15. Add 13. Add 58. Add 7. Subtract 18. Add 12. Subtract 12. Subtract 74. Add 59. Subtract 14. Add 44.,90
+1834,10,Start with 18. Add 19. Multiply by 2. Divide by 2. Multiply by 2. Add 20. Add 4. Subtract 5. Subtract 70. Multiply by 2. Divide by 23.,2
+1835,10,Start with 9. Subtract 2. Subtract 1. Add 38. Divide by 2. Add 22. Subtract 7. Add 23. Subtract 14. Multiply by 2. Divide by 2.,46
+1836,10,Start with 11. Subtract 3. Add 11. Multiply by 2. Add 25. Divide by 3. Subtract 4. Multiply by 4. Add 29. Subtract 9. Add 1.,89
+1837,10,Start with 7. Multiply by 3. Subtract 12. Multiply by 7. Add 23. Divide by 2. Add 17. Add 36. Subtract 74. Multiply by 4. Add 4.,92
+1838,10,Start with 18. Divide by 3. Subtract 3. Multiply by 3. Subtract 2. Add 45. Subtract 10. Divide by 2. Subtract 15. Add 27. Multiply by 2.,66
+1839,10,Start with 12. Divide by 6. Add 89. Add 2. Divide by 3. Subtract 27. Subtract 3. Multiply by 38. Multiply by 2. Subtract 28. Multiply by 2.,96
+1840,10,Start with 6. Subtract 1. Multiply by 5. Multiply by 2. Divide by 25. Multiply by 41. Add 3. Add 9. Subtract 52. Subtract 28. Subtract 1.,13
+1841,10,Start with 20. Subtract 8. Multiply by 4. Divide by 12. Multiply by 14. Subtract 23. Subtract 5. Add 29. Add 38. Add 1. Divide by 24.,4
+1842,10,Start with 11. Subtract 7. Add 45. Multiply by 2. Subtract 6. Subtract 52. Divide by 5. Add 31. Add 1. Add 12. Divide by 2.,26
+1843,10,Start with 15. Divide by 5. Multiply by 15. Subtract 41. Add 46. Add 32. Subtract 15. Add 31. Subtract 67. Add 55. Divide by 2.,43
+1844,10,Start with 10. Divide by 5. Add 45. Add 3. Divide by 5. Multiply by 3. Add 54. Add 15. Divide by 3. Divide by 11. Multiply by 31.,93
+1845,10,Start with 8. Subtract 6. Multiply by 20. Divide by 10. Subtract 1. Multiply by 14. Divide by 6. Multiply by 4. Subtract 13. Subtract 13. Multiply by 39.,78
+1846,10,Start with 16. Divide by 2. Divide by 4. Add 66. Divide by 2. Subtract 27. Multiply by 7. Multiply by 2. Divide by 2. Add 12. Add 28.,89
+1847,10,Start with 16. Subtract 7. Subtract 1. Subtract 2. Divide by 2. Subtract 1. Subtract 1. Add 57. Add 30. Divide by 4. Multiply by 4.,88
+1848,10,Start with 14. Add 17. Subtract 23. Multiply by 6. Divide by 3. Divide by 8. Multiply by 24. Subtract 6. Subtract 30. Subtract 9. Multiply by 27.,81
+1849,10,Start with 6. Multiply by 15. Divide by 6. Subtract 8. Multiply by 13. Add 1. Divide by 2. Divide by 2. Add 14. Subtract 16. Subtract 10.,11
+1850,10,Start with 16. Add 14. Multiply by 3. Add 8. Add 1. Divide by 9. Subtract 1. Divide by 5. Multiply by 38. Divide by 4. Subtract 11.,8
+1851,10,Start with 6. Add 56. Divide by 2. Add 46. Subtract 18. Subtract 34. Multiply by 2. Divide by 2. Multiply by 2. Add 14. Divide by 2.,32
+1852,10,Start with 11. Multiply by 4. Subtract 43. Add 54. Subtract 37. Multiply by 2. Subtract 35. Add 62. Add 35. Subtract 23. Add 11.,86
+1853,10,Start with 14. Subtract 2. Multiply by 3. Divide by 2. Divide by 3. Add 16. Divide by 11. Multiply by 35. Add 18. Divide by 44. Add 93.,95
+1854,10,Start with 13. Multiply by 5. Divide by 5. Multiply by 3. Subtract 9. Multiply by 2. Add 31. Divide by 7. Subtract 1. Subtract 9. Multiply by 13.,39
+1855,10,Start with 19. Multiply by 4. Subtract 61. Multiply by 5. Divide by 15. Add 90. Divide by 5. Add 4. Subtract 22. Multiply by 46. Add 25.,71
+1856,10,Start with 6. Divide by 2. Add 55. Subtract 38. Divide by 5. Divide by 2. Add 31. Subtract 17. Multiply by 4. Subtract 22. Multiply by 2.,84
+1857,10,Start with 2. Multiply by 26. Subtract 27. Subtract 1. Subtract 4. Divide by 2. Subtract 7. Multiply by 24. Divide by 9. Divide by 4. Multiply by 24.,48
+1858,10,Start with 12. Multiply by 6. Subtract 26. Subtract 16. Subtract 23. Add 3. Subtract 4. Multiply by 8. Subtract 41. Add 10. Subtract 8.,9
+1859,10,Start with 7. Subtract 2. Add 52. Subtract 40. Multiply by 3. Subtract 29. Divide by 2. Add 82. Subtract 67. Divide by 13. Subtract 1.,1
+1860,10,Start with 20. Multiply by 3. Subtract 56. Multiply by 18. Divide by 18. Add 83. Subtract 24. Add 2. Subtract 22. Subtract 2. Add 50.,91
+1861,10,Start with 3. Add 31. Multiply by 2. Divide by 17. Divide by 2. Multiply by 13. Subtract 8. Subtract 10. Divide by 2. Add 59. Divide by 21.,3
+1862,10,Start with 15. Multiply by 4. Subtract 21. Add 20. Subtract 31. Subtract 17. Add 27. Add 58. Subtract 74. Divide by 2. Add 36.,47
+1863,10,Start with 4. Divide by 2. Add 92. Add 1. Subtract 21. Add 20. Subtract 60. Subtract 26. Divide by 4. Add 7. Divide by 3.,3
+1864,10,Start with 16. Subtract 4. Subtract 4. Multiply by 10. Subtract 8. Subtract 50. Multiply by 2. Multiply by 2. Subtract 62. Divide by 2. Subtract 5.,8
+1865,10,Start with 10. Subtract 6. Subtract 1. Add 51. Divide by 18. Add 53. Add 6. Divide by 2. Subtract 16. Multiply by 2. Multiply by 2.,60
+1866,10,Start with 2. Multiply by 11. Divide by 2. Add 54. Divide by 5. Subtract 3. Multiply by 2. Add 42. Subtract 14. Subtract 33. Subtract 5.,10
+1867,10,Start with 14. Subtract 9. Add 41. Divide by 2. Multiply by 4. Subtract 20. Divide by 12. Divide by 2. Multiply by 33. Subtract 89. Multiply by 7.,70
+1868,10,Start with 16. Add 62. Add 4. Divide by 41. Subtract 1. Add 56. Divide by 19. Subtract 2. Multiply by 10. Add 88. Add 1.,99
+1869,10,Start with 9. Add 82. Subtract 46. Divide by 5. Multiply by 5. Subtract 21. Divide by 8. Multiply by 18. Add 44. Subtract 48. Subtract 39.,11
+1870,10,Start with 8. Subtract 2. Add 39. Divide by 3. Multiply by 3. Multiply by 2. Divide by 9. Subtract 4. Divide by 3. Multiply by 3. Subtract 2.,4
+1871,10,Start with 9. Multiply by 5. Divide by 3. Subtract 7. Subtract 4. Multiply by 5. Subtract 14. Subtract 2. Divide by 2. Add 95. Subtract 90.,7
+1872,10,Start with 20. Divide by 4. Add 64. Subtract 11. Subtract 36. Subtract 12. Multiply by 7. Divide by 35. Multiply by 6. Divide by 3. Divide by 2.,2
+1873,10,Start with 12. Divide by 3. Subtract 1. Multiply by 5. Multiply by 4. Divide by 20. Subtract 1. Add 16. Subtract 9. Add 54. Subtract 34.,29
+1874,10,Start with 7. Multiply by 11. Divide by 7. Add 13. Add 34. Subtract 38. Multiply by 2. Subtract 39. Add 18. Multiply by 3. Subtract 50.,7
+1875,10,Start with 13. Add 9. Subtract 16. Multiply by 4. Multiply by 3. Add 24. Divide by 24. Multiply by 24. Divide by 12. Divide by 2. Divide by 2.,2
+1876,10,Start with 19. Add 35. Divide by 6. Subtract 6. Subtract 2. Add 97. Add 1. Subtract 61. Subtract 20. Multiply by 3. Subtract 53.,1
+1877,10,Start with 20. Add 11. Add 18. Divide by 7. Multiply by 4. Multiply by 2. Subtract 20. Divide by 9. Subtract 1. Subtract 1. Add 93.,95
+1878,10,Start with 11. Add 29. Subtract 13. Add 64. Subtract 34. Subtract 21. Subtract 14. Subtract 14. Subtract 6. Subtract 1. Multiply by 53.,53
+1879,10,Start with 6. Add 42. Divide by 4. Multiply by 6. Subtract 64. Subtract 3. Multiply by 11. Add 2. Divide by 3. Subtract 4. Subtract 4.,11
+1880,10,Start with 20. Multiply by 4. Subtract 38. Subtract 20. Subtract 8. Multiply by 3. Subtract 34. Subtract 5. Multiply by 3. Add 21. Divide by 5.,6
+1881,10,Start with 8. Add 38. Add 46. Divide by 23. Subtract 2. Multiply by 22. Multiply by 2. Add 6. Divide by 2. Subtract 19. Divide by 14.,2
+1882,10,Start with 16. Add 64. Add 14. Divide by 2. Add 38. Add 3. Subtract 7. Divide by 3. Multiply by 3. Divide by 9. Divide by 3.,3
+1883,10,Start with 9. Divide by 3. Add 22. Add 74. Divide by 3. Subtract 31. Multiply by 42. Subtract 75. Multiply by 5. Subtract 43. Subtract 1.,1
+1884,10,Start with 16. Add 75. Divide by 13. Add 45. Subtract 16. Multiply by 2. Divide by 8. Divide by 3. Multiply by 8. Multiply by 2. Add 14.,62
+1885,10,Start with 16. Add 82. Divide by 7. Divide by 7. Add 12. Subtract 6. Multiply by 4. Multiply by 3. Subtract 36. Add 10. Add 24.,94
+1886,10,Start with 19. Add 8. Subtract 18. Add 63. Subtract 46. Subtract 25. Add 25. Multiply by 3. Subtract 39. Add 7. Add 12.,58
+1887,10,Start with 13. Subtract 6. Multiply by 4. Divide by 4. Subtract 1. Add 41. Subtract 13. Subtract 19. Multiply by 6. Subtract 8. Divide by 2.,41
+1888,10,Start with 16. Add 30. Add 37. Add 9. Subtract 72. Divide by 4. Subtract 3. Add 1. Add 28. Add 5. Add 28.,64
+1889,10,Start with 12. Add 8. Divide by 5. Divide by 2. Add 86. Divide by 2. Subtract 11. Divide by 11. Add 33. Subtract 26. Multiply by 6.,60
+1890,10,Start with 11. Subtract 3. Divide by 2. Multiply by 10. Subtract 21. Subtract 7. Multiply by 6. Divide by 4. Divide by 3. Subtract 2. Add 22.,26
+1891,10,Start with 14. Divide by 7. Add 34. Divide by 2. Add 51. Add 12. Divide by 3. Divide by 3. Add 19. Add 26. Divide by 6.,9
+1892,10,Start with 16. Multiply by 5. Divide by 5. Multiply by 2. Divide by 4. Subtract 6. Subtract 1. Multiply by 97. Add 2. Divide by 9. Multiply by 2.,22
+1893,10,Start with 5. Add 28. Divide by 3. Subtract 2. Divide by 3. Subtract 1. Multiply by 22. Add 4. Divide by 8. Subtract 2. Divide by 2.,2
+1894,10,Start with 8. Add 38. Add 3. Divide by 7. Add 13. Multiply by 2. Add 57. Subtract 83. Add 76. Add 3. Divide by 31.,3
+1895,10,Start with 10. Add 8. Multiply by 2. Add 36. Divide by 3. Divide by 4. Multiply by 12. Subtract 45. Multiply by 2. Divide by 27. Add 71.,73
+1896,10,Start with 15. Multiply by 3. Subtract 31. Add 66. Divide by 4. Divide by 2. Multiply by 8. Divide by 2. Add 44. Subtract 78. Multiply by 9.,54
+1897,10,Start with 6. Multiply by 2. Subtract 8. Multiply by 15. Subtract 58. Subtract 1. Add 88. Subtract 32. Add 22. Subtract 73. Multiply by 5.,30
+1898,10,Start with 9. Add 77. Subtract 70. Subtract 12. Multiply by 15. Subtract 19. Multiply by 2. Add 12. Add 3. Subtract 34. Divide by 21.,3
+1899,10,Start with 8. Divide by 2. Add 28. Add 65. Subtract 92. Add 57. Subtract 54. Divide by 4. Add 87. Subtract 83. Subtract 3.,3
+1900,10,Start with 5. Add 62. Add 15. Subtract 44. Divide by 19. Multiply by 44. Add 10. Subtract 79. Add 63. Add 4. Divide by 43.,2
+1901,10,Start with 3. Add 88. Subtract 69. Subtract 6. Add 17. Divide by 3. Multiply by 6. Divide by 11. Divide by 2. Subtract 1. Multiply by 8.,16
+1902,10,Start with 13. Subtract 7. Multiply by 9. Add 10. Divide by 2. Multiply by 3. Subtract 87. Multiply by 3. Add 3. Subtract 4. Subtract 9.,17
+1903,10,Start with 14. Divide by 2. Add 35. Divide by 21. Add 12. Divide by 2. Add 43. Add 22. Divide by 12. Add 63. Divide by 3.,23
+1904,10,Start with 3. Multiply by 6. Subtract 8. Subtract 3. Multiply by 3. Multiply by 3. Add 2. Add 9. Add 5. Subtract 68. Subtract 10.,1
+1905,10,Start with 17. Add 39. Subtract 48. Multiply by 10. Add 13. Add 1. Divide by 2. Subtract 26. Subtract 9. Multiply by 8. Add 3.,99
+1906,10,Start with 10. Divide by 2. Multiply by 19. Subtract 23. Subtract 58. Add 78. Divide by 2. Multiply by 2. Subtract 81. Add 41. Subtract 50.,2
+1907,10,Start with 8. Divide by 2. Add 91. Divide by 19. Subtract 3. Multiply by 23. Subtract 10. Subtract 1. Add 33. Add 12. Divide by 5.,16
+1908,10,Start with 6. Subtract 2. Multiply by 2. Divide by 2. Divide by 2. Add 14. Multiply by 4. Divide by 4. Subtract 13. Multiply by 8. Multiply by 2.,48
+1909,10,Start with 13. Subtract 3. Add 9. Multiply by 4. Subtract 65. Multiply by 7. Subtract 62. Add 44. Subtract 5. Add 29. Subtract 35.,48
+1910,10,Start with 9. Add 2. Multiply by 2. Subtract 8. Divide by 2. Multiply by 2. Multiply by 4. Subtract 44. Add 45. Divide by 3. Subtract 2.,17
+1911,10,Start with 8. Subtract 6. Subtract 1. Multiply by 65. Add 27. Divide by 23. Subtract 2. Add 36. Add 5. Multiply by 2. Divide by 2.,43
+1912,10,Start with 8. Add 56. Subtract 52. Divide by 2. Multiply by 15. Subtract 40. Subtract 37. Multiply by 4. Add 32. Add 5. Add 3.,92
+1913,10,Start with 20. Multiply by 2. Add 56. Add 2. Add 1. Subtract 80. Subtract 8. Add 51. Divide by 31. Subtract 1. Multiply by 31.,31
+1914,10,Start with 10. Subtract 1. Subtract 1. Divide by 4. Multiply by 49. Add 1. Subtract 43. Subtract 15. Multiply by 2. Subtract 40. Multiply by 2.,84
+1915,10,Start with 20. Divide by 5. Multiply by 24. Add 2. Divide by 2. Multiply by 2. Divide by 14. Add 76. Add 7. Subtract 45. Subtract 24.,21
+1916,10,Start with 18. Add 68. Divide by 2. Multiply by 2. Add 10. Add 2. Divide by 7. Divide by 2. Add 68. Subtract 17. Subtract 33.,25
+1917,10,Start with 12. Multiply by 4. Add 14. Subtract 2. Subtract 40. Multiply by 3. Divide by 4. Add 63. Add 15. Divide by 3. Add 54.,85
+1918,10,Start with 14. Multiply by 5. Subtract 6. Add 3. Subtract 24. Subtract 34. Multiply by 7. Add 21. Add 1. Subtract 27. Divide by 29.,2
+1919,10,Start with 7. Subtract 6. Multiply by 29. Subtract 13. Multiply by 3. Subtract 16. Subtract 19. Add 11. Multiply by 3. Divide by 3. Divide by 3.,8
+1920,10,Start with 5. Subtract 1. Multiply by 9. Add 9. Add 25. Subtract 31. Subtract 16. Add 69. Add 5. Subtract 53. Add 33.,77
+1921,10,Start with 16. Multiply by 2. Multiply by 2. Divide by 8. Multiply by 5. Multiply by 2. Subtract 30. Add 11. Add 27. Add 11. Divide by 3.,33
+1922,10,Start with 18. Add 14. Divide by 4. Add 90. Subtract 1. Subtract 89. Add 13. Subtract 5. Subtract 2. Divide by 7. Multiply by 3.,6
+1923,10,Start with 13. Add 46. Subtract 32. Subtract 25. Multiply by 42. Add 14. Add 1. Subtract 7. Add 1. Add 5. Add 1.,99
+1924,10,Start with 18. Subtract 13. Multiply by 11. Subtract 3. Divide by 13. Divide by 2. Add 10. Subtract 9. Multiply by 10. Add 11. Multiply by 2.,82
+1925,10,Start with 19. Multiply by 3. Add 24. Divide by 9. Subtract 1. Multiply by 7. Subtract 9. Subtract 44. Add 42. Add 42. Divide by 29.,3
+1926,10,Start with 3. Multiply by 23. Add 1. Divide by 14. Add 9. Multiply by 4. Divide by 8. Multiply by 12. Subtract 23. Subtract 32. Add 42.,71
+1927,10,Start with 18. Subtract 2. Subtract 14. Add 25. Multiply by 2. Subtract 29. Add 7. Multiply by 3. Divide by 12. Subtract 3. Subtract 3.,2
+1928,10,Start with 12. Add 68. Subtract 76. Divide by 2. Multiply by 3. Add 93. Subtract 96. Multiply by 32. Subtract 79. Subtract 1. Add 83.,99
+1929,10,Start with 7. Multiply by 13. Subtract 62. Multiply by 3. Add 9. Subtract 44. Add 24. Subtract 73. Add 52. Add 21. Subtract 21.,55
+1930,10,Start with 13. Multiply by 3. Subtract 38. Add 35. Divide by 18. Add 12. Multiply by 7. Subtract 84. Subtract 2. Add 66. Subtract 62.,16
+1931,10,Start with 9. Multiply by 3. Multiply by 3. Divide by 9. Divide by 3. Subtract 1. Multiply by 46. Add 2. Divide by 47. Subtract 1. Multiply by 75.,75
+1932,10,Start with 9. Add 17. Divide by 2. Add 30. Multiply by 2. Add 1. Add 10. Add 2. Subtract 4. Add 2. Add 1.,98
+1933,10,Start with 12. Subtract 3. Subtract 1. Divide by 4. Add 35. Subtract 2. Multiply by 2. Divide by 14. Add 83. Subtract 11. Add 15.,92
+1934,10,Start with 7. Multiply by 14. Add 1. Subtract 36. Divide by 21. Add 6. Subtract 8. Multiply by 46. Divide by 2. Subtract 10. Add 73.,86
+1935,10,Start with 17. Add 18. Divide by 7. Add 40. Subtract 2. Add 54. Add 2. Subtract 73. Divide by 13. Multiply by 14. Subtract 12.,16
+1936,10,Start with 15. Multiply by 3. Subtract 33. Subtract 10. Subtract 1. Multiply by 50. Add 21. Subtract 15. Subtract 40. Multiply by 4. Subtract 27.,37
+1937,10,Start with 10. Divide by 2. Multiply by 7. Add 1. Divide by 2. Divide by 3. Multiply by 4. Divide by 4. Add 66. Divide by 12. Divide by 3.,2
+1938,10,Start with 5. Add 15. Divide by 4. Add 83. Add 8. Divide by 48. Add 70. Subtract 39. Subtract 4. Add 48. Add 21.,98
+1939,10,Start with 13. Add 4. Multiply by 3. Add 33. Add 9. Subtract 87. Divide by 3. Subtract 1. Multiply by 33. Add 9. Divide by 7.,6
+1940,10,Start with 8. Subtract 3. Add 33. Subtract 10. Subtract 20. Divide by 2. Subtract 2. Subtract 1. Multiply by 24. Subtract 5. Subtract 8.,11
+1941,10,Start with 11. Add 70. Subtract 36. Multiply by 2. Subtract 33. Add 18. Add 2. Divide by 11. Subtract 1. Subtract 2. Subtract 3.,1
+1942,10,Start with 19. Multiply by 4. Divide by 38. Add 82. Add 14. Divide by 2. Divide by 7. Subtract 1. Add 24. Add 22. Subtract 32.,20
+1943,10,Start with 7. Subtract 3. Divide by 2. Multiply by 20. Divide by 5. Multiply by 5. Multiply by 2. Divide by 40. Multiply by 46. Divide by 4. Subtract 7.,16
+1944,10,Start with 12. Subtract 2. Add 42. Subtract 25. Subtract 7. Subtract 19. Add 29. Divide by 5. Multiply by 3. Add 31. Add 1.,50
+1945,10,Start with 4. Add 86. Divide by 18. Multiply by 17. Subtract 63. Add 66. Divide by 8. Multiply by 4. Subtract 24. Divide by 2. Multiply by 2.,20
+1946,10,Start with 14. Subtract 13. Multiply by 35. Add 60. Divide by 19. Subtract 1. Subtract 3. Multiply by 28. Add 56. Divide by 21. Subtract 2.,2
+1947,10,Start with 9. Divide by 3. Add 21. Divide by 2. Divide by 2. Subtract 1. Add 36. Add 21. Subtract 3. Subtract 5. Add 28.,82
+1948,10,Start with 20. Subtract 11. Subtract 6. Add 44. Add 25. Divide by 8. Divide by 3. Subtract 1. Multiply by 27. Divide by 2. Subtract 22.,5
+1949,10,Start with 4. Subtract 2. Multiply by 8. Add 56. Subtract 66. Add 73. Subtract 44. Divide by 5. Subtract 4. Multiply by 24. Add 15.,87
+1950,10,Start with 2. Add 58. Divide by 20. Subtract 2. Multiply by 32. Divide by 2. Add 22. Add 19. Divide by 3. Multiply by 4. Divide by 38.,2
+1951,10,Start with 4. Divide by 2. Multiply by 25. Divide by 2. Multiply by 3. Subtract 40. Multiply by 2. Subtract 30. Multiply by 2. Subtract 39. Add 46.,87
+1952,10,Start with 15. Multiply by 6. Divide by 9. Subtract 9. Multiply by 3. Add 90. Add 5. Subtract 95. Multiply by 24. Divide by 4. Multiply by 3.,54
+1953,10,Start with 12. Subtract 10. Multiply by 41. Divide by 41. Multiply by 43. Subtract 43. Subtract 6. Subtract 7. Divide by 5. Subtract 1. Subtract 4.,1
+1954,10,Start with 6. Multiply by 2. Add 85. Add 1. Add 1. Divide by 3. Divide by 11. Multiply by 11. Divide by 3. Add 7. Add 45.,63
+1955,10,Start with 11. Multiply by 4. Divide by 4. Multiply by 3. Add 2. Add 43. Subtract 53. Divide by 5. Add 85. Divide by 5. Add 13.,31
+1956,10,Start with 15. Subtract 11. Subtract 2. Add 92. Subtract 45. Add 13. Divide by 2. Add 46. Subtract 14. Subtract 29. Add 39.,73
+1957,10,Start with 2. Subtract 1. Multiply by 51. Divide by 3. Subtract 2. Add 81. Subtract 62. Subtract 3. Multiply by 3. Add 1. Divide by 2.,47
+1958,10,Start with 18. Add 19. Subtract 10. Divide by 3. Subtract 1. Subtract 1. Subtract 5. Add 35. Add 25. Divide by 2. Multiply by 3.,93
+1959,10,Start with 15. Divide by 5. Add 46. Add 21. Divide by 5. Subtract 5. Subtract 6. Multiply by 16. Divide by 2. Add 32. Divide by 7.,8
+1960,10,Start with 20. Add 63. Subtract 66. Multiply by 3. Subtract 29. Add 7. Subtract 3. Subtract 5. Multiply by 3. Divide by 21. Subtract 1.,2
+1961,10,Start with 20. Add 58. Add 20. Add 1. Subtract 83. Subtract 5. Subtract 5. Subtract 3. Add 23. Add 63. Subtract 82.,7
+1962,10,Start with 8. Divide by 4. Subtract 1. Add 71. Subtract 33. Add 57. Divide by 6. Divide by 2. Divide by 2. Add 92. Subtract 55.,41
+1963,10,Start with 4. Multiply by 6. Multiply by 4. Divide by 8. Subtract 1. Subtract 3. Multiply by 5. Subtract 33. Multiply by 3. Multiply by 3. Subtract 2.,61
+1964,10,Start with 15. Multiply by 6. Add 1. Divide by 13. Subtract 2. Add 84. Subtract 33. Subtract 33. Add 31. Subtract 27. Multiply by 3.,81
+1965,10,Start with 12. Multiply by 2. Subtract 19. Subtract 2. Subtract 1. Multiply by 27. Divide by 27. Add 45. Add 7. Add 23. Divide by 7.,11
+1966,10,Start with 11. Add 35. Multiply by 2. Add 6. Subtract 17. Subtract 38. Subtract 2. Multiply by 2. Divide by 2. Multiply by 2. Divide by 2.,41
+1967,10,Start with 10. Subtract 8. Multiply by 4. Multiply by 3. Divide by 2. Subtract 8. Subtract 1. Subtract 1. Add 73. Add 13. Add 4.,92
+1968,10,Start with 2. Multiply by 8. Multiply by 6. Divide by 16. Subtract 3. Subtract 1. Subtract 1. Add 93. Divide by 47. Add 10. Multiply by 5.,60
+1969,10,Start with 4. Subtract 3. Multiply by 19. Add 53. Divide by 36. Multiply by 20. Divide by 5. Subtract 4. Subtract 2. Add 47. Divide by 7.,7
+1970,10,Start with 20. Divide by 4. Subtract 2. Multiply by 33. Divide by 11. Subtract 4. Multiply by 14. Subtract 11. Subtract 18. Add 14. Divide by 5.,11
+1971,10,Start with 5. Add 68. Add 7. Divide by 16. Add 45. Subtract 17. Divide by 11. Multiply by 18. Add 18. Add 15. Divide by 3.,29
+1972,10,Start with 7. Add 43. Divide by 10. Subtract 3. Subtract 1. Multiply by 2. Multiply by 12. Multiply by 3. Add 22. Add 5. Divide by 9.,11
+1973,10,Start with 8. Add 68. Add 22. Divide by 49. Subtract 1. Multiply by 7. Subtract 2. Add 5. Add 50. Add 25. Add 7.,92
+1974,10,Start with 17. Subtract 9. Subtract 3. Multiply by 3. Add 47. Divide by 31. Add 89. Subtract 76. Subtract 6. Subtract 3. Divide by 2.,3
+1975,10,Start with 12. Divide by 4. Multiply by 32. Add 3. Subtract 35. Divide by 2. Divide by 8. Add 33. Multiply by 2. Subtract 62. Multiply by 2.,24
+1976,10,Start with 7. Multiply by 3. Add 46. Add 25. Add 2. Subtract 54. Multiply by 2. Subtract 38. Add 1. Multiply by 2. Subtract 37.,49
+1977,10,Start with 13. Subtract 1. Multiply by 3. Add 21. Add 16. Add 18. Add 2. Add 2. Subtract 88. Add 89. Add 1.,97
+1978,10,Start with 15. Subtract 6. Subtract 5. Divide by 2. Subtract 1. Multiply by 80. Divide by 20. Subtract 2. Multiply by 5. Multiply by 9. Add 4.,94
+1979,10,Start with 10. Subtract 7. Multiply by 13. Add 45. Divide by 7. Multiply by 5. Subtract 58. Add 6. Subtract 2. Multiply by 3. Subtract 16.,2
+1980,10,Start with 5. Subtract 3. Subtract 1. Add 47. Divide by 4. Multiply by 4. Subtract 13. Multiply by 2. Add 14. Divide by 2. Multiply by 2.,84
+1981,10,Start with 7. Add 45. Subtract 12. Divide by 20. Add 66. Subtract 39. Subtract 28. Add 29. Multiply by 3. Divide by 6. Multiply by 3.,45
+1982,10,Start with 9. Multiply by 3. Subtract 9. Subtract 8. Subtract 1. Multiply by 11. Subtract 5. Divide by 2. Add 4. Add 26. Divide by 7.,11
+1983,10,Start with 16. Add 65. Add 3. Add 5. Subtract 23. Add 28. Add 4. Subtract 32. Subtract 23. Multiply by 2. Add 6.,92
+1984,10,Start with 17. Multiply by 2. Add 61. Add 4. Divide by 3. Add 24. Subtract 50. Multiply by 3. Divide by 7. Multiply by 32. Divide by 8.,12
+1985,10,Start with 19. Multiply by 5. Divide by 5. Add 14. Add 30. Divide by 9. Add 80. Subtract 64. Add 42. Subtract 19. Divide by 23.,2
+1986,10,Start with 4. Multiply by 5. Subtract 4. Multiply by 4. Divide by 2. Subtract 17. Add 24. Add 50. Subtract 38. Subtract 44. Subtract 6.,1
+1987,10,Start with 15. Add 55. Add 24. Divide by 2. Add 46. Subtract 17. Divide by 19. Add 10. Subtract 7. Subtract 3. Add 52.,56
+1988,10,Start with 19. Subtract 5. Divide by 2. Add 45. Subtract 26. Add 42. Add 17. Divide by 17. Add 71. Divide by 2. Divide by 2.,19
+1989,10,Start with 14. Subtract 4. Divide by 2. Subtract 4. Multiply by 58. Divide by 29. Add 24. Multiply by 3. Add 1. Add 4. Subtract 67.,16
+1990,10,Start with 10. Subtract 6. Multiply by 2. Divide by 4. Multiply by 25. Add 36. Divide by 2. Add 19. Divide by 31. Add 73. Add 11.,86
+1991,10,Start with 15. Divide by 5. Multiply by 10. Multiply by 2. Subtract 29. Add 4. Divide by 5. Subtract 6. Add 7. Divide by 2. Divide by 2.,2
+1992,10,Start with 14. Divide by 2. Multiply by 4. Divide by 2. Divide by 7. Subtract 1. Add 71. Add 14. Add 9. Divide by 19. Subtract 1.,4
+1993,10,Start with 20. Multiply by 4. Subtract 34. Multiply by 2. Divide by 2. Multiply by 2. Divide by 46. Add 28. Divide by 5. Subtract 1. Subtract 3.,2
+1994,10,Start with 18. Subtract 7. Subtract 8. Multiply by 3. Multiply by 10. Subtract 79. Add 1. Divide by 4. Subtract 1. Add 64. Add 32.,98
+1995,10,Start with 12. Divide by 4. Subtract 2. Multiply by 23. Multiply by 2. Add 25. Subtract 54. Subtract 6. Add 53. Subtract 46. Divide by 6.,3
+1996,10,Start with 8. Add 57. Add 17. Subtract 78. Add 64. Subtract 56. Multiply by 8. Add 1. Add 1. Divide by 2. Divide by 7.,7
+1997,10,Start with 10. Add 15. Add 10. Add 12. Add 29. Subtract 18. Add 14. Divide by 8. Multiply by 8. Subtract 51. Divide by 3.,7
+1998,10,Start with 18. Subtract 2. Add 30. Add 27. Add 26. Subtract 27. Add 26. Divide by 2. Add 15. Divide by 8. Add 58.,66
+1999,10,Start with 17. Subtract 15. Subtract 1. Add 39. Divide by 4. Subtract 6. Subtract 3. Add 84. Divide by 5. Subtract 11. Divide by 2.,3
