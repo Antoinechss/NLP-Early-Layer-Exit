@@ -1,0 +1,1001 @@
+id,hops,question,answer,distractor_value
+0,1,"n=55, c=n, h=8, r=h. What is c?",55,8
+1,1,"u=7, s=u, b=29, m=b. What is s?",7,29
+2,1,"e=74, j=16, n=j, r=e. What is n?",16,74
+3,1,"s=13, u=s, g=71, l=g. What is u?",13,71
+4,1,"p=55, v=p, t=69, g=t. What is g?",69,55
+5,1,"s=32, o=s, l=24, j=l. What is o?",32,24
+6,1,"q=94, p=q, s=44, j=s. What is j?",44,94
+7,1,"d=22, t=54, q=d, c=t. What is c?",54,22
+8,1,"v=72, c=v, n=98, b=n. What is b?",98,72
+9,1,"w=75, l=w, t=59, p=t. What is l?",75,59
+10,1,"w=8, v=w, i=9, p=i. What is p?",9,8
+11,1,"m=3, v=m, j=45, w=j. What is w?",45,3
+12,1,"d=28, f=8, t=f, p=d. What is t?",8,28
+13,1,"c=52, m=58, f=c, p=m. What is p?",58,52
+14,1,"w=88, r=46, i=r, n=w. What is i?",46,88
+15,1,"c=85, e=30, f=c, h=e. What is f?",85,30
+16,1,"a=69, e=a, i=54, j=i. What is j?",54,69
+17,1,"e=84, q=87, t=q, w=e. What is w?",84,87
+18,1,"m=52, d=m, p=8, u=p. What is d?",52,8
+19,1,"g=44, o=g, f=77, d=f. What is o?",44,77
+20,1,"a=13, s=a, e=47, r=e. What is s?",13,47
+21,1,"m=33, e=m, g=82, t=g. What is t?",82,33
+22,1,"p=11, o=19, j=o, d=p. What is d?",11,19
+23,1,"f=27, p=3, w=p, q=f. What is w?",3,27
+24,1,"j=90, u=j, y=12, q=y. What is q?",12,90
+25,1,"y=70, f=69, l=f, h=y. What is l?",69,70
+26,1,"m=26, x=m, z=30, h=z. What is h?",30,26
+27,1,"x=61, z=34, i=z, a=x. What is a?",61,34
+28,1,"z=29, l=14, x=z, c=l. What is x?",29,14
+29,1,"p=1, t=p, k=79, g=k. What is g?",79,1
+30,1,"z=16, c=50, u=z, v=c. What is u?",16,50
+31,1,"u=93, k=u, n=12, z=n. What is z?",12,93
+32,1,"m=22, x=m, c=17, f=c. What is x?",22,17
+33,1,"z=79, u=z, s=19, o=s. What is o?",19,79
+34,1,"e=93, r=e, a=84, z=a. What is r?",93,84
+35,1,"n=28, a=38, i=a, g=n. What is g?",28,38
+36,1,"e=46, b=e, r=95, n=r. What is n?",95,46
+37,1,"q=57, e=q, r=24, a=r. What is e?",57,24
+38,1,"f=93, p=16, t=p, e=f. What is e?",93,16
+39,1,"z=8, d=32, y=z, r=d. What is y?",8,32
+40,1,"y=72, q=4, o=q, d=y. What is d?",72,4
+41,1,"g=58, t=36, w=g, q=t. What is q?",36,58
+42,1,"o=16, e=o, r=54, g=r. What is g?",54,16
+43,1,"k=55, v=10, c=k, h=v. What is c?",55,10
+44,1,"y=85, w=47, e=y, u=w. What is e?",85,47
+45,1,"o=51, h=o, x=63, d=x. What is h?",51,63
+46,1,"n=44, f=52, q=n, w=f. What is w?",52,44
+47,1,"x=44, l=x, k=3, c=k. What is c?",3,44
+48,1,"m=80, w=67, a=w, k=m. What is a?",67,80
+49,1,"z=34, h=z, d=35, c=d. What is h?",34,35
+50,1,"e=34, i=87, n=e, y=i. What is y?",87,34
+51,1,"w=8, c=89, k=w, i=c. What is k?",8,89
+52,1,"i=34, a=i, u=11, c=u. What is a?",34,11
+53,1,"o=71, a=o, i=44, d=i. What is d?",44,71
+54,1,"t=91, e=t, b=31, q=b. What is e?",91,31
+55,1,"f=81, i=40, g=f, b=i. What is b?",40,81
+56,1,"o=35, v=45, q=o, f=v. What is q?",35,45
+57,1,"q=66, a=25, r=q, x=a. What is x?",25,66
+58,1,"u=64, n=u, d=85, v=d. What is v?",85,64
+59,1,"w=26, h=91, k=h, g=w. What is g?",26,91
+60,1,"a=95, c=a, b=81, e=b. What is e?",81,95
+61,1,"c=65, f=49, v=c, b=f. What is b?",49,65
+62,1,"f=1, i=f, b=58, o=b. What is o?",58,1
+63,1,"h=28, k=40, r=k, b=h. What is r?",40,28
+64,1,"k=36, m=k, c=65, p=c. What is m?",36,65
+65,1,"q=34, a=12, y=q, c=a. What is y?",34,12
+66,1,"m=30, j=11, u=j, a=m. What is a?",30,11
+67,1,"x=93, p=x, e=80, j=e. What is p?",93,80
+68,1,"w=94, q=w, u=90, n=u. What is q?",94,90
+69,1,"v=88, s=v, z=89, w=z. What is s?",88,89
+70,1,"e=14, u=e, a=47, b=a. What is b?",47,14
+71,1,"r=81, u=69, a=u, b=r. What is b?",81,69
+72,1,"a=96, o=a, z=65, c=z. What is o?",96,65
+73,1,"x=10, p=x, i=34, z=i. What is p?",10,34
+74,1,"h=64, u=49, o=u, x=h. What is x?",64,49
+75,1,"y=83, b=y, t=26, u=t. What is b?",83,26
+76,1,"k=89, i=k, u=39, x=u. What is i?",89,39
+77,1,"p=13, i=89, v=i, b=p. What is b?",13,89
+78,1,"w=60, q=w, j=99, o=j. What is q?",60,99
+79,1,"j=38, p=59, a=p, c=j. What is c?",38,59
+80,1,"c=19, s=c, m=12, g=m. What is g?",12,19
+81,1,"u=15, e=36, q=u, t=e. What is t?",36,15
+82,1,"a=63, f=a, p=1, m=p. What is m?",1,63
+83,1,"e=49, j=45, n=e, x=j. What is x?",45,49
+84,1,"a=16, y=26, m=y, k=a. What is k?",16,26
+85,1,"m=47, s=m, l=10, c=l. What is c?",10,47
+86,1,"b=37, i=b, d=82, v=d. What is i?",37,82
+87,1,"q=99, k=q, i=25, n=i. What is n?",25,99
+88,1,"a=52, z=a, y=71, u=y. What is z?",52,71
+89,1,"b=79, n=97, o=n, x=b. What is x?",79,97
+90,1,"e=54, f=e, b=61, r=b. What is r?",61,54
+91,1,"j=34, x=52, u=x, i=j. What is i?",34,52
+92,1,"r=22, v=r, m=83, d=m. What is v?",22,83
+93,1,"z=29, p=z, g=71, q=g. What is q?",71,29
+94,1,"y=71, o=y, n=25, e=n. What is o?",71,25
+95,1,"r=31, c=r, f=41, k=f. What is k?",41,31
+96,1,"g=53, a=g, z=96, s=z. What is s?",96,53
+97,1,"x=35, g=44, m=g, q=x. What is q?",35,44
+98,1,"s=65, l=s, e=68, v=e. What is l?",65,68
+99,1,"m=56, i=58, h=i, u=m. What is h?",58,56
+100,1,"w=76, b=61, n=b, y=w. What is n?",61,76
+101,1,"m=14, q=m, o=29, h=o. What is q?",14,29
+102,1,"d=83, q=90, v=q, x=d. What is v?",90,83
+103,1,"e=5, a=73, h=e, z=a. What is z?",73,5
+104,1,"q=98, u=q, n=15, w=n. What is u?",98,15
+105,1,"j=50, q=j, s=34, g=s. What is q?",50,34
+106,1,"a=36, j=41, r=a, o=j. What is r?",36,41
+107,1,"a=84, r=91, h=r, n=a. What is h?",91,84
+108,1,"v=11, g=54, u=v, p=g. What is p?",54,11
+109,1,"p=44, b=p, l=90, h=l. What is h?",90,44
+110,1,"v=38, m=v, g=95, a=g. What is m?",38,95
+111,1,"j=30, p=25, y=j, g=p. What is g?",25,30
+112,1,"y=64, j=y, d=79, t=d. What is j?",64,79
+113,1,"v=19, p=77, n=p, b=v. What is n?",77,19
+114,1,"a=7, t=a, e=91, n=e. What is t?",7,91
+115,1,"m=94, o=m, w=15, k=w. What is o?",94,15
+116,1,"f=96, k=68, u=f, g=k. What is g?",68,96
+117,1,"v=43, x=v, m=57, l=m. What is x?",43,57
+118,1,"a=54, i=16, l=i, c=a. What is c?",54,16
+119,1,"z=7, y=12, n=z, j=y. What is j?",12,7
+120,1,"g=95, r=47, k=g, o=r. What is o?",47,95
+121,1,"u=6, h=52, y=u, z=h. What is z?",52,6
+122,1,"c=25, b=96, i=b, z=c. What is z?",25,96
+123,1,"t=96, b=t, i=34, k=i. What is k?",34,96
+124,1,"j=77, a=j, x=82, y=x. What is a?",77,82
+125,1,"p=50, w=p, h=60, d=h. What is d?",60,50
+126,1,"p=95, e=p, f=39, a=f. What is e?",95,39
+127,1,"k=77, l=11, o=k, z=l. What is o?",77,11
+128,1,"c=62, h=5, u=c, n=h. What is n?",5,62
+129,1,"d=11, i=27, t=i, c=d. What is c?",11,27
+130,1,"f=54, w=18, o=w, h=f. What is o?",18,54
+131,1,"i=48, s=i, y=35, j=y. What is j?",35,48
+132,1,"g=32, h=31, o=g, f=h. What is o?",32,31
+133,1,"k=32, c=k, m=65, i=m. What is c?",32,65
+134,1,"u=1, b=61, d=b, o=u. What is o?",1,61
+135,1,"b=7, j=b, h=25, d=h. What is j?",7,25
+136,1,"l=78, q=l, f=34, o=f. What is q?",78,34
+137,1,"w=5, l=w, u=28, t=u. What is t?",28,5
+138,1,"e=5, b=e, g=77, i=g. What is b?",5,77
+139,1,"v=80, k=24, n=k, l=v. What is n?",24,80
+140,1,"p=9, b=62, r=p, z=b. What is z?",62,9
+141,1,"v=69, e=12, u=e, r=v. What is r?",69,12
+142,1,"v=96, b=v, n=40, j=n. What is j?",40,96
+143,1,"n=47, y=83, z=y, a=n. What is a?",47,83
+144,1,"g=55, n=15, f=n, a=g. What is a?",55,15
+145,1,"o=2, f=7, y=o, e=f. What is y?",2,7
+146,1,"s=65, l=22, x=l, t=s. What is t?",65,22
+147,1,"f=50, c=63, q=f, d=c. What is q?",50,63
+148,1,"b=82, p=b, k=50, t=k. What is p?",82,50
+149,1,"u=52, h=79, z=u, t=h. What is z?",52,79
+150,1,"b=21, m=b, s=67, g=s. What is g?",67,21
+151,1,"d=25, h=6, e=d, x=h. What is e?",25,6
+152,1,"o=40, r=o, m=81, t=m. What is t?",81,40
+153,1,"n=48, m=n, s=85, h=s. What is h?",85,48
+154,1,"t=31, p=t, f=60, a=f. What is a?",60,31
+155,1,"f=14, p=9, m=p, z=f. What is z?",14,9
+156,1,"l=65, c=l, z=66, o=z. What is c?",65,66
+157,1,"u=41, e=u, c=93, x=c. What is e?",41,93
+158,1,"y=18, q=y, m=4, u=m. What is q?",18,4
+159,1,"g=22, e=g, p=88, j=p. What is e?",22,88
+160,1,"y=42, i=y, l=21, t=l. What is t?",21,42
+161,1,"q=76, e=27, p=q, i=e. What is i?",27,76
+162,1,"g=21, f=g, l=52, b=l. What is b?",52,21
+163,1,"m=15, z=99, i=z, f=m. What is f?",15,99
+164,1,"s=33, w=s, r=14, q=r. What is q?",14,33
+165,1,"l=47, i=19, s=l, m=i. What is m?",19,47
+166,1,"t=38, x=t, h=7, f=h. What is f?",7,38
+167,1,"u=94, s=u, v=1, k=v. What is s?",94,1
+168,1,"t=54, e=56, j=e, u=t. What is j?",56,54
+169,1,"p=6, h=p, t=3, u=t. What is h?",6,3
+170,1,"s=67, j=46, d=j, l=s. What is l?",67,46
+171,1,"s=80, e=s, g=61, l=g. What is e?",80,61
+172,1,"a=20, z=a, h=58, w=h. What is z?",20,58
+173,1,"v=52, u=35, e=u, z=v. What is e?",35,52
+174,1,"l=75, t=l, u=83, r=u. What is r?",83,75
+175,1,"h=8, a=69, f=h, b=a. What is f?",8,69
+176,1,"h=14, f=h, b=2, y=b. What is f?",14,2
+177,1,"q=65, n=83, t=q, g=n. What is g?",83,65
+178,1,"c=93, u=62, b=u, j=c. What is j?",93,62
+179,1,"x=58, o=x, c=23, u=c. What is o?",58,23
+180,1,"u=43, i=16, b=u, h=i. What is h?",16,43
+181,1,"v=67, n=v, u=88, r=u. What is r?",88,67
+182,1,"c=22, u=2, g=u, q=c. What is g?",2,22
+183,1,"f=50, k=43, g=k, x=f. What is x?",50,43
+184,1,"p=4, w=56, q=p, a=w. What is q?",4,56
+185,1,"m=73, t=m, s=22, c=s. What is t?",73,22
+186,1,"a=45, d=a, t=19, f=t. What is d?",45,19
+187,1,"b=82, e=b, w=6, u=w. What is e?",82,6
+188,1,"c=26, y=69, s=c, l=y. What is s?",26,69
+189,1,"h=5, d=97, b=d, g=h. What is g?",5,97
+190,1,"z=27, y=z, d=83, e=d. What is e?",83,27
+191,1,"i=33, k=45, a=i, n=k. What is n?",45,33
+192,1,"k=61, t=37, y=k, q=t. What is y?",61,37
+193,1,"n=45, q=n, y=61, d=y. What is q?",45,61
+194,1,"w=22, c=w, s=56, j=s. What is c?",22,56
+195,1,"j=45, b=63, y=j, a=b. What is y?",45,63
+196,1,"p=34, l=74, s=p, q=l. What is s?",34,74
+197,1,"w=15, p=82, h=w, f=p. What is h?",15,82
+198,1,"u=52, l=51, k=u, d=l. What is k?",52,51
+199,1,"l=55, j=70, g=l, i=j. What is g?",55,70
+200,2,"t=45, o=5, w=t, u=w, e=o, r=e. What is r?",5,45
+201,2,"w=17, i=w, f=30, o=f, s=i, y=o. What is y?",30,17
+202,2,"t=93, e=t, j=32, y=j, v=e, w=y. What is w?",32,93
+203,2,"g=26, i=g, d=50, f=d, w=f, x=i. What is x?",26,50
+204,2,"u=50, i=27, g=i, x=u, z=x, d=g. What is d?",27,50
+205,2,"u=19, j=u, w=3, h=w, o=j, q=h. What is q?",3,19
+206,2,"w=86, s=w, y=s, u=93, n=u, h=n. What is y?",86,93
+207,2,"i=32, o=54, u=i, d=u, n=o, k=n. What is k?",54,32
+208,2,"p=87, t=85, o=p, n=t, q=n, a=o. What is a?",87,85
+209,2,"r=26, d=92, g=r, b=d, f=g, i=b. What is i?",92,26
+210,2,"l=95, q=53, a=q, z=l, u=a, k=z. What is u?",53,95
+211,2,"u=49, x=36, t=x, l=t, b=u, i=b. What is l?",36,49
+212,2,"n=75, z=n, w=34, v=w, u=z, l=v. What is u?",75,34
+213,2,"z=9, g=82, m=z, o=m, f=g, e=f. What is o?",9,82
+214,2,"l=98, n=71, o=n, v=l, j=o, u=v. What is u?",98,71
+215,2,"i=1, n=i, w=62, f=n, m=w, v=m. What is v?",62,1
+216,2,"n=85, k=11, t=n, u=t, p=k, y=p. What is y?",11,85
+217,2,"b=45, c=b, s=c, k=82, e=k, q=e. What is s?",45,82
+218,2,"c=75, u=c, i=19, t=i, j=u, d=t. What is j?",75,19
+219,2,"f=86, g=12, t=f, m=g, r=m, v=t. What is r?",12,86
+220,2,"x=34, o=x, d=54, r=d, v=o, w=r. What is v?",34,54
+221,2,"p=64, o=p, w=22, z=w, h=z, e=o. What is e?",64,22
+222,2,"v=87, l=10, j=v, o=j, n=l, z=n. What is o?",87,10
+223,2,"t=62, b=t, v=b, k=63, d=k, q=d. What is v?",62,63
+224,2,"e=47, k=e, w=85, d=k, n=w, u=n. What is u?",85,47
+225,2,"i=46, r=i, b=r, n=38, k=n, z=k. What is z?",38,46
+226,2,"l=16, q=64, g=l, u=g, i=q, z=i. What is z?",64,16
+227,2,"c=71, e=93, b=c, m=b, s=e, u=s. What is u?",93,71
+228,2,"d=99, g=85, a=d, b=a, p=g, t=p. What is b?",99,85
+229,2,"g=98, b=g, v=b, u=23, o=u, w=o. What is v?",98,23
+230,2,"u=40, a=u, n=18, l=a, y=n, d=y. What is d?",18,40
+231,2,"n=7, b=75, k=b, s=n, u=s, a=k. What is a?",75,7
+232,2,"o=76, v=85, m=v, c=o, a=c, t=m. What is a?",76,85
+233,2,"u=55, p=u, g=p, e=1, z=e, a=z. What is g?",55,1
+234,2,"g=93, p=73, d=g, e=d, a=p, i=a. What is e?",93,73
+235,2,"w=81, e=w, c=e, l=38, y=l, x=y. What is x?",38,81
+236,2,"b=84, a=88, x=a, y=x, w=b, z=w. What is z?",84,88
+237,2,"p=48, y=p, x=41, t=x, f=t, b=y. What is f?",41,48
+238,2,"y=58, n=y, p=n, l=50, u=l, f=u. What is f?",50,58
+239,2,"i=78, b=i, u=93, x=u, t=b, k=x. What is t?",78,93
+240,2,"m=58, y=37, t=y, h=t, z=m, v=z. What is v?",58,37
+241,2,"b=19, j=b, e=j, n=74, f=n, s=f. What is s?",74,19
+242,2,"r=26, x=97, c=r, p=x, m=p, z=c. What is z?",26,97
+243,2,"w=59, s=70, g=w, i=g, a=s, m=a. What is i?",59,70
+244,2,"m=62, s=m, q=s, i=65, x=i, k=x. What is q?",62,65
+245,2,"w=73, j=w, g=74, c=g, f=c, l=j. What is f?",74,73
+246,2,"y=20, p=11, u=y, o=u, l=p, d=l. What is d?",11,20
+247,2,"q=73, d=63, b=d, g=b, t=q, a=t. What is a?",73,63
+248,2,"d=5, o=d, t=44, s=o, e=t, i=e. What is s?",5,44
+249,2,"r=9, a=63, b=a, l=r, o=l, y=b. What is y?",63,9
+250,2,"c=24, s=51, v=c, h=s, u=h, q=v. What is u?",51,24
+251,2,"l=7, y=l, f=4, b=f, i=b, r=y. What is i?",4,7
+252,2,"k=76, g=57, v=g, j=v, y=k, a=y. What is a?",76,57
+253,2,"i=22, m=i, d=m, l=57, p=l, y=p. What is d?",22,57
+254,2,"b=80, o=10, f=b, w=o, h=f, g=w. What is g?",10,80
+255,2,"a=30, o=62, u=a, k=o, c=u, v=k. What is c?",30,62
+256,2,"x=19, w=57, o=w, r=o, b=x, f=b. What is f?",19,57
+257,2,"i=22, s=i, h=43, j=s, e=h, a=e. What is a?",43,22
+258,2,"o=81, e=86, q=e, p=o, b=q, d=p. What is d?",81,86
+259,2,"n=13, i=n, h=i, y=31, g=y, l=g. What is l?",31,13
+260,2,"j=57, f=3, e=j, b=f, u=e, x=b. What is x?",3,57
+261,2,"f=36, l=f, n=l, b=74, x=b, g=x. What is n?",36,74
+262,2,"q=77, w=11, f=w, y=q, h=y, g=f. What is h?",77,11
+263,2,"e=75, t=e, v=t, w=40, u=w, g=u. What is v?",75,40
+264,2,"n=43, b=n, w=45, x=w, y=b, q=x. What is q?",45,43
+265,2,"v=73, y=24, p=y, i=v, e=p, h=i. What is e?",24,73
+266,2,"l=46, y=92, c=y, q=l, d=c, o=q. What is o?",46,92
+267,2,"d=68, x=d, p=x, o=69, q=o, a=q. What is p?",68,69
+268,2,"c=40, h=c, t=h, f=33, w=f, d=w. What is t?",40,33
+269,2,"i=74, w=82, a=i, x=w, t=a, g=x. What is g?",82,74
+270,2,"b=64, d=60, w=d, f=w, i=b, z=i. What is f?",60,64
+271,2,"s=86, h=s, m=19, e=m, v=h, r=e. What is r?",19,86
+272,2,"x=7, q=x, b=q, w=51, n=w, t=n. What is t?",51,7
+273,2,"h=52, n=72, k=h, s=n, w=k, y=s. What is w?",52,72
+274,2,"n=68, a=24, l=a, v=n, u=v, d=l. What is u?",68,24
+275,2,"m=5, o=m, h=6, e=h, u=o, n=e. What is n?",6,5
+276,2,"n=15, h=n, d=37, q=d, a=q, b=h. What is a?",37,15
+277,2,"c=19, t=69, q=t, o=c, s=o, i=q. What is i?",69,19
+278,2,"s=37, h=59, j=s, c=h, r=c, i=j. What is i?",37,59
+279,2,"p=32, r=4, j=r, w=p, y=w, t=j. What is t?",4,32
+280,2,"h=63, k=h, a=42, r=k, l=a, f=l. What is f?",42,63
+281,2,"f=45, b=78, r=f, c=r, y=b, a=y. What is a?",78,45
+282,2,"q=44, l=54, x=l, h=q, d=x, e=h. What is d?",54,44
+283,2,"i=17, x=91, z=x, u=i, p=z, v=u. What is p?",91,17
+284,2,"p=80, e=78, n=e, i=n, m=p, s=m. What is s?",80,78
+285,2,"z=72, y=z, j=68, m=y, x=j, l=x. What is l?",68,72
+286,2,"f=56, m=19, o=m, r=f, x=r, j=o. What is j?",19,56
+287,2,"g=7, n=g, a=n, t=4, h=t, k=h. What is k?",4,7
+288,2,"z=94, t=z, n=t, r=67, y=r, j=y. What is j?",67,94
+289,2,"l=2, b=l, t=b, v=87, z=v, o=z. What is t?",2,87
+290,2,"n=74, m=20, u=m, r=u, l=n, q=l. What is q?",74,20
+291,2,"o=96, s=12, k=s, q=k, y=o, t=y. What is t?",96,12
+292,2,"f=89, d=f, c=38, u=d, j=c, q=j. What is q?",38,89
+293,2,"q=8, y=81, g=q, n=y, z=g, f=n. What is z?",8,81
+294,2,"z=39, a=z, j=a, w=51, r=w, y=r. What is j?",39,51
+295,2,"g=83, f=g, r=69, p=f, s=r, i=s. What is p?",83,69
+296,2,"e=13, x=10, d=x, a=d, f=e, q=f. What is q?",13,10
+297,2,"z=42, a=19, v=a, b=z, u=b, s=v. What is u?",42,19
+298,2,"s=58, i=25, u=i, d=u, c=s, l=c. What is d?",25,58
+299,2,"m=31, s=m, b=s, o=32, x=o, t=x. What is b?",31,32
+300,2,"a=78, o=a, s=54, f=s, j=o, k=f. What is k?",54,78
+301,2,"h=92, v=52, w=v, s=w, n=h, j=n. What is s?",52,92
+302,2,"m=51, f=38, y=m, a=y, z=f, l=z. What is l?",38,51
+303,2,"k=45, c=71, m=k, d=c, n=d, u=m. What is u?",45,71
+304,2,"l=44, h=l, n=h, b=20, i=b, a=i. What is n?",44,20
+305,2,"g=60, e=31, x=e, i=g, o=x, r=i. What is r?",60,31
+306,2,"m=65, g=27, u=m, j=g, p=j, s=u. What is s?",65,27
+307,2,"s=66, l=s, r=l, h=28, m=h, t=m. What is r?",66,28
+308,2,"r=19, m=40, i=r, x=i, a=m, s=a. What is x?",19,40
+309,2,"g=72, v=g, y=9, h=y, d=v, k=h. What is k?",9,72
+310,2,"e=52, c=46, m=e, h=c, j=h, x=m. What is j?",46,52
+311,2,"w=85, l=4, z=w, n=z, v=l, y=v. What is y?",4,85
+312,2,"u=78, d=u, j=94, f=d, y=j, i=y. What is f?",78,94
+313,2,"t=49, g=95, f=t, n=f, j=g, e=j. What is n?",49,95
+314,2,"q=88, s=86, p=s, i=q, w=p, n=i. What is w?",86,88
+315,2,"s=5, b=41, t=s, h=b, d=h, w=t. What is w?",5,41
+316,2,"i=55, q=i, c=q, x=45, t=x, h=t. What is h?",45,55
+317,2,"q=87, w=66, b=q, v=b, g=w, n=g. What is v?",87,66
+318,2,"f=31, w=82, r=w, i=r, y=f, z=y. What is i?",82,31
+319,2,"l=40, c=18, g=c, z=l, n=z, u=g. What is n?",40,18
+320,2,"o=90, a=45, q=a, w=q, e=o, u=e. What is w?",45,90
+321,2,"k=87, r=86, n=r, u=k, d=u, f=n. What is d?",87,86
+322,2,"l=8, p=l, w=6, j=w, g=p, a=j. What is a?",6,8
+323,2,"k=47, o=73, d=o, f=d, z=k, v=z. What is f?",73,47
+324,2,"c=14, k=c, s=k, a=34, o=a, p=o. What is p?",34,14
+325,2,"a=37, g=83, r=g, k=r, l=a, c=l. What is k?",83,37
+326,2,"x=48, a=x, m=24, e=m, j=e, y=a. What is y?",48,24
+327,2,"k=71, h=k, f=18, u=f, l=u, x=h. What is l?",18,71
+328,2,"w=64, m=w, d=28, b=m, s=d, u=s. What is u?",28,64
+329,2,"c=18, e=c, t=21, s=t, h=e, u=s. What is u?",21,18
+330,2,"l=66, p=79, a=l, g=p, y=g, b=a. What is y?",79,66
+331,2,"q=2, w=q, k=86, c=k, n=w, o=c. What is n?",2,86
+332,2,"l=11, y=l, g=y, o=61, s=o, v=s. What is v?",61,11
+333,2,"m=8, t=m, v=t, r=11, u=r, e=u. What is e?",11,8
+334,2,"l=44, p=l, v=p, u=68, e=u, j=e. What is v?",44,68
+335,2,"w=75, c=w, e=c, v=85, x=v, o=x. What is o?",85,75
+336,2,"q=15, h=q, s=h, o=30, m=o, i=m. What is s?",15,30
+337,2,"d=33, h=86, g=d, i=h, u=i, q=g. What is u?",86,33
+338,2,"z=10, x=87, q=x, s=q, c=z, n=c. What is s?",87,10
+339,2,"o=73, v=o, r=61, m=v, f=r, g=f. What is m?",73,61
+340,2,"m=90, l=77, x=l, h=m, b=h, a=x. What is b?",90,77
+341,2,"n=94, g=46, s=g, c=n, d=s, t=c. What is t?",94,46
+342,2,"d=93, q=63, h=d, w=q, x=w, l=h. What is l?",93,63
+343,2,"z=33, b=46, t=z, v=b, d=t, h=v. What is d?",33,46
+344,2,"d=20, c=d, z=24, i=c, a=z, p=a. What is p?",24,20
+345,2,"o=20, a=o, r=44, w=r, i=w, v=a. What is i?",44,20
+346,2,"v=21, y=v, f=61, t=f, m=y, u=t. What is u?",61,21
+347,2,"k=80, q=k, j=6, e=j, s=e, g=q. What is g?",80,6
+348,2,"l=75, k=l, s=43, o=s, m=o, a=k. What is m?",43,75
+349,2,"u=50, o=35, e=u, v=e, t=o, b=t. What is b?",35,50
+350,2,"s=72, z=s, y=99, q=z, e=y, b=e. What is q?",72,99
+351,2,"e=98, v=e, l=39, c=v, j=l, h=j. What is h?",39,98
+352,2,"k=42, b=k, r=86, w=r, y=b, m=w. What is m?",86,42
+353,2,"a=58, v=a, e=52, z=e, g=z, o=v. What is g?",52,58
+354,2,"j=85, x=j, z=x, i=44, s=i, r=s. What is z?",85,44
+355,2,"z=89, s=46, l=z, o=l, f=s, j=f. What is j?",46,89
+356,2,"f=81, i=f, y=i, r=35, a=r, z=a. What is y?",81,35
+357,2,"b=65, m=b, o=m, g=83, t=g, j=t. What is o?",65,83
+358,2,"t=74, x=10, b=x, e=b, y=t, c=y. What is e?",10,74
+359,2,"a=28, x=a, i=4, k=x, r=i, u=r. What is u?",4,28
+360,2,"m=54, k=6, f=k, b=f, t=m, v=t. What is v?",54,6
+361,2,"i=84, x=41, k=x, o=i, a=o, s=k. What is a?",84,41
+362,2,"y=47, q=y, a=46, c=q, e=a, g=e. What is g?",46,47
+363,2,"i=40, p=i, b=p, h=83, x=h, t=x. What is t?",83,40
+364,2,"q=72, e=61, z=q, i=z, x=e, a=x. What is i?",72,61
+365,2,"m=16, y=m, a=8, t=a, c=y, e=t. What is c?",16,8
+366,2,"q=32, a=q, f=91, l=a, x=f, z=x. What is z?",91,32
+367,2,"z=14, m=z, g=85, k=g, o=m, a=k. What is o?",14,85
+368,2,"n=4, h=29, x=n, u=x, s=h, m=s. What is m?",29,4
+369,2,"g=36, k=g, h=83, z=h, n=k, l=z. What is l?",83,36
+370,2,"j=1, y=43, i=y, w=j, c=w, e=i. What is e?",43,1
+371,2,"z=24, g=57, l=z, s=g, b=s, x=l. What is b?",57,24
+372,2,"e=95, a=e, j=46, x=j, z=a, q=x. What is z?",95,46
+373,2,"n=5, k=n, u=k, v=75, m=v, y=m. What is u?",5,75
+374,2,"b=56, e=b, q=e, t=90, h=t, s=h. What is q?",56,90
+375,2,"k=68, c=k, d=c, x=55, p=x, e=p. What is d?",68,55
+376,2,"u=68, y=u, v=15, q=y, r=v, e=r. What is e?",15,68
+377,2,"c=34, g=2, h=g, x=h, i=c, f=i. What is x?",2,34
+378,2,"q=2, r=42, l=r, i=l, b=q, n=b. What is n?",2,42
+379,2,"z=41, i=z, w=55, m=i, n=w, x=n. What is x?",55,41
+380,2,"e=78, u=e, y=31, m=y, n=m, a=u. What is n?",31,78
+381,2,"w=72, x=w, m=x, c=89, t=c, b=t. What is b?",89,72
+382,2,"p=44, o=66, u=p, w=u, s=o, a=s. What is a?",66,44
+383,2,"q=87, w=85, c=w, i=q, t=i, m=c. What is m?",85,87
+384,2,"p=74, x=p, q=29, l=x, s=q, z=s. What is l?",74,29
+385,2,"h=85, q=20, f=q, v=h, y=v, l=f. What is l?",20,85
+386,2,"y=14, e=y, i=e, l=49, n=l, d=n. What is d?",49,14
+387,2,"o=58, i=89, m=i, v=o, c=v, j=m. What is c?",58,89
+388,2,"l=31, p=l, q=p, a=85, v=a, e=v. What is e?",85,31
+389,2,"i=34, g=8, y=g, s=y, a=i, r=a. What is r?",34,8
+390,2,"i=82, h=i, z=h, o=64, c=o, q=c. What is z?",82,64
+391,2,"n=49, l=47, b=l, o=b, j=n, t=j. What is t?",49,47
+392,2,"u=75, l=17, t=u, i=t, h=l, m=h. What is i?",75,17
+393,2,"o=54, k=68, c=k, m=o, v=m, y=c. What is y?",68,54
+394,2,"p=51, w=57, n=w, y=n, f=p, c=f. What is y?",57,51
+395,2,"r=43, b=r, x=71, g=x, m=g, j=b. What is m?",71,43
+396,2,"d=28, c=97, s=c, p=d, z=p, a=s. What is a?",97,28
+397,2,"b=53, n=7, s=n, r=b, w=r, e=s. What is w?",53,7
+398,2,"q=50, x=q, c=x, f=41, r=f, i=r. What is i?",41,50
+399,2,"b=49, j=b, x=j, q=32, n=q, v=n. What is v?",32,49
+400,3,"g=85, r=63, u=r, e=g, l=u, b=e, o=l, z=b. What is z?",85,63
+401,3,"s=57, a=29, r=a, k=s, b=k, i=b, c=r, n=c. What is n?",29,57
+402,3,"n=10, g=18, z=g, b=z, u=n, f=b, d=u, x=d. What is f?",18,10
+403,3,"v=92, g=27, x=v, z=x, j=z, r=g, f=r, e=f. What is j?",92,27
+404,3,"b=8, n=b, h=n, i=90, o=i, v=h, y=o, e=y. What is v?",8,90
+405,3,"s=71, k=s, e=28, w=k, j=e, i=j, r=w, y=i. What is r?",71,28
+406,3,"u=20, r=94, c=r, g=c, j=u, h=j, o=g, z=h. What is z?",20,94
+407,3,"d=63, q=45, v=d, g=v, y=q, c=y, j=c, u=g. What is u?",63,45
+408,3,"t=99, g=98, s=t, r=s, c=r, e=g, p=e, i=p. What is c?",99,98
+409,3,"j=58, l=45, b=j, f=b, g=l, e=g, k=f, v=e. What is v?",45,58
+410,3,"o=77, d=o, z=21, c=z, x=c, r=x, w=d, u=w. What is r?",21,77
+411,3,"n=48, z=94, u=n, w=u, s=z, e=w, l=s, c=l. What is e?",48,94
+412,3,"i=20, d=i, u=15, z=d, h=z, p=u, j=p, e=j. What is e?",15,20
+413,3,"b=37, h=26, f=h, s=f, r=s, q=b, i=q, l=i. What is r?",26,37
+414,3,"d=12, a=d, p=97, z=a, s=p, g=s, b=z, h=g. What is b?",12,97
+415,3,"j=32, s=j, d=s, v=77, c=d, y=v, g=y, h=g. What is c?",32,77
+416,3,"b=98, g=b, f=60, j=f, k=j, t=g, w=t, c=k. What is w?",98,60
+417,3,"z=99, h=z, e=h, v=18, q=e, f=v, x=f, l=x. What is q?",99,18
+418,3,"a=26, q=81, k=q, p=a, c=k, b=p, t=c, y=b. What is y?",26,81
+419,3,"v=96, e=60, i=e, j=i, y=v, x=y, b=j, p=x. What is p?",96,60
+420,3,"y=64, s=74, o=s, r=o, x=r, h=y, z=h, g=z. What is g?",64,74
+421,3,"v=1, k=v, m=40, c=m, t=k, n=t, h=c, u=h. What is u?",40,1
+422,3,"e=46, k=e, n=11, r=k, g=r, t=n, j=t, o=j. What is o?",11,46
+423,3,"c=16, o=28, i=c, n=o, r=n, h=r, f=i, w=f. What is w?",16,28
+424,3,"e=64, l=e, y=41, f=l, h=f, t=y, m=t, j=m. What is h?",64,41
+425,3,"s=95, f=71, i=s, l=i, d=f, y=l, h=d, o=h. What is o?",71,95
+426,3,"x=8, u=x, m=u, o=87, i=o, j=i, q=m, l=j. What is l?",87,8
+427,3,"o=62, t=18, j=o, q=j, e=q, z=t, b=z, k=b. What is e?",62,18
+428,3,"m=99, u=70, i=u, f=m, h=i, j=h, x=f, s=x. What is s?",99,70
+429,3,"k=69, w=7, l=w, z=l, i=z, f=k, s=f, p=s. What is i?",7,69
+430,3,"v=50, j=39, z=v, b=z, s=b, x=j, q=x, f=q. What is f?",39,50
+431,3,"m=41, d=m, i=d, g=51, t=g, l=i, k=t, o=k. What is o?",51,41
+432,3,"k=69, b=k, q=97, e=b, i=e, n=q, u=n, f=u. What is f?",97,69
+433,3,"l=58, w=l, j=99, u=j, d=u, i=d, m=w, q=m. What is q?",58,99
+434,3,"h=22, c=h, t=83, n=t, w=n, j=w, r=c, d=r. What is d?",22,83
+435,3,"f=86, m=53, p=m, e=f, k=p, r=e, l=k, q=r. What is l?",53,86
+436,3,"h=74, q=28, a=q, s=a, v=s, x=h, n=x, m=n. What is v?",28,74
+437,3,"u=91, m=u, q=83, x=m, d=q, j=d, e=x, b=j. What is b?",83,91
+438,3,"c=16, d=10, l=d, y=c, v=l, a=y, q=a, s=v. What is s?",10,16
+439,3,"q=69, r=60, b=q, t=r, y=t, u=y, o=b, s=o. What is s?",69,60
+440,3,"q=69, s=q, h=s, g=h, r=92, w=r, j=w, y=j. What is g?",69,92
+441,3,"l=15, c=l, x=c, z=75, q=z, u=x, i=q, n=i. What is n?",75,15
+442,3,"c=56, u=c, r=18, p=u, k=r, v=k, s=p, i=v. What is i?",18,56
+443,3,"f=91, q=96, j=f, a=q, g=j, c=g, o=a, x=o. What is c?",91,96
+444,3,"c=72, a=46, u=a, r=u, l=c, g=l, n=g, i=r. What is n?",72,46
+445,3,"o=47, d=o, w=20, k=d, u=k, l=w, n=l, a=n. What is a?",20,47
+446,3,"s=46, p=27, e=p, i=s, w=i, m=w, d=e, q=d. What is q?",27,46
+447,3,"f=69, n=f, e=n, a=49, x=e, d=a, g=d, s=g. What is x?",69,49
+448,3,"g=60, s=g, r=s, c=r, k=63, v=k, t=v, x=t. What is c?",60,63
+449,3,"s=74, l=59, m=l, e=s, d=m, g=e, x=d, o=g. What is x?",59,74
+450,3,"x=77, w=64, u=w, p=u, z=p, t=x, e=t, d=e. What is z?",64,77
+451,3,"m=13, s=m, u=26, x=s, v=u, h=x, b=v, w=b. What is h?",13,26
+452,3,"h=34, r=6, y=h, u=r, v=y, b=v, s=u, n=s. What is b?",34,6
+453,3,"f=66, e=f, q=e, z=q, t=49, x=t, k=x, d=k. What is z?",66,49
+454,3,"w=70, y=w, c=y, q=85, r=q, t=r, x=t, b=c. What is x?",85,70
+455,3,"u=12, q=79, o=q, g=o, d=g, x=u, n=x, w=n. What is d?",79,12
+456,3,"w=74, c=78, l=c, i=l, j=i, v=w, e=v, p=e. What is j?",78,74
+457,3,"b=59, d=b, v=d, w=v, t=53, g=t, q=g, m=q. What is w?",59,53
+458,3,"z=80, e=z, n=e, w=24, b=n, x=w, a=x, v=a. What is v?",24,80
+459,3,"k=21, m=k, d=m, z=57, j=z, f=d, l=j, a=l. What is a?",57,21
+460,3,"z=31, r=99, a=r, k=a, h=k, l=z, x=l, y=x. What is h?",99,31
+461,3,"k=59, n=k, u=n, l=21, z=u, c=l, r=c, d=r. What is z?",59,21
+462,3,"a=79, u=23, i=a, n=i, g=u, d=n, y=g, j=y. What is j?",23,79
+463,3,"i=19, a=i, g=84, u=g, c=a, w=c, z=u, s=z. What is w?",19,84
+464,3,"y=15, l=y, v=l, x=72, c=x, e=v, r=c, a=r. What is a?",72,15
+465,3,"j=44, m=j, f=42, n=m, w=n, o=f, d=o, u=d. What is w?",44,42
+466,3,"g=10, i=12, t=i, l=g, v=l, k=v, a=t, z=a. What is k?",10,12
+467,3,"p=75, d=p, i=29, b=d, u=i, m=b, c=u, s=c. What is m?",75,29
+468,3,"l=47, z=l, r=z, e=22, y=e, f=r, i=y, u=i. What is f?",47,22
+469,3,"h=34, u=h, m=1, l=m, g=u, w=l, z=g, p=w. What is z?",34,1
+470,3,"p=12, w=52, y=w, o=p, z=o, r=y, x=r, d=z. What is d?",12,52
+471,3,"b=31, d=b, g=d, i=44, c=g, l=i, o=l, p=o. What is c?",31,44
+472,3,"s=31, b=67, t=s, m=t, d=m, n=b, q=n, v=q. What is d?",31,67
+473,3,"e=27, c=e, p=13, i=p, w=c, k=w, o=i, x=o. What is x?",13,27
+474,3,"i=83, f=i, u=61, q=f, v=u, a=q, x=v, w=x. What is a?",83,61
+475,3,"l=77, m=3, u=l, k=m, x=k, f=u, h=f, b=x. What is b?",3,77
+476,3,"e=4, g=e, s=87, y=s, j=g, k=j, c=y, m=c. What is k?",4,87
+477,3,"p=25, v=61, g=v, t=g, l=p, u=t, q=l, z=q. What is z?",25,61
+478,3,"b=99, n=b, f=n, y=21, a=y, s=a, l=s, k=f. What is k?",99,21
+479,3,"e=18, d=67, i=e, h=i, r=h, y=d, n=y, z=n. What is r?",18,67
+480,3,"n=85, o=29, z=o, f=n, c=f, i=z, s=c, w=i. What is s?",85,29
+481,3,"f=49, a=68, e=f, j=a, n=e, x=n, c=j, y=c. What is y?",68,49
+482,3,"c=24, q=49, s=c, i=s, u=i, r=q, g=r, n=g. What is n?",49,24
+483,3,"t=57, p=t, v=2, g=p, k=g, c=v, w=c, b=w. What is b?",2,57
+484,3,"z=18, g=96, r=g, x=r, m=x, h=z, n=h, c=n. What is c?",18,96
+485,3,"y=5, u=66, g=u, l=y, i=g, d=i, e=l, h=e. What is h?",5,66
+486,3,"k=62, s=k, w=89, n=w, r=s, z=n, l=r, f=z. What is l?",62,89
+487,3,"g=9, u=21, h=u, w=h, l=g, j=l, s=w, i=j. What is s?",21,9
+488,3,"c=23, a=c, f=a, z=f, h=34, y=h, x=y, v=x. What is z?",23,34
+489,3,"p=41, k=p, y=k, q=y, c=45, z=c, g=z, e=g. What is e?",45,41
+490,3,"f=7, k=80, w=f, x=w, t=x, b=k, c=b, i=c. What is i?",80,7
+491,3,"e=38, g=e, b=92, t=g, z=b, r=t, n=z, m=n. What is r?",38,92
+492,3,"o=61, c=85, s=c, e=s, g=e, v=o, h=v, z=h. What is g?",85,61
+493,3,"d=69, u=d, o=u, h=o, i=43, q=i, n=q, y=n. What is h?",69,43
+494,3,"u=27, o=u, h=24, q=h, j=q, g=j, t=o, w=t. What is g?",24,27
+495,3,"v=93, o=67, j=v, y=o, m=j, k=y, x=m, w=k. What is w?",67,93
+496,3,"q=26, u=42, y=u, o=y, h=q, e=h, f=e, a=o. What is f?",26,42
+497,3,"c=41, i=c, q=i, h=q, t=58, m=t, n=m, p=n. What is p?",58,41
+498,3,"y=82, x=y, k=x, t=k, b=36, d=b, o=d, c=o. What is t?",82,36
+499,3,"o=67, j=11, v=o, t=v, b=t, c=j, k=c, n=k. What is b?",67,11
+500,3,"q=69, j=21, y=j, v=y, d=q, c=d, k=c, e=v. What is e?",21,69
+501,3,"r=93, y=r, l=95, d=l, c=y, i=c, h=d, o=h. What is o?",95,93
+502,3,"m=44, x=32, p=x, w=m, d=p, q=d, g=w, e=g. What is e?",44,32
+503,3,"v=30, f=1, g=v, x=f, y=x, n=g, k=y, b=n. What is k?",1,30
+504,3,"k=49, i=k, l=i, x=37, j=l, t=x, v=t, m=v. What is j?",49,37
+505,3,"e=42, j=e, i=j, u=84, b=u, q=i, x=b, f=x. What is f?",84,42
+506,3,"k=59, e=k, r=e, v=71, y=r, b=v, l=b, f=l. What is f?",71,59
+507,3,"l=30, h=l, w=48, c=h, d=c, k=w, a=k, t=a. What is d?",30,48
+508,3,"p=41, x=p, w=x, o=61, u=o, s=w, m=u, j=m. What is j?",61,41
+509,3,"o=70, n=o, h=47, g=h, a=n, v=a, u=g, l=u. What is v?",70,47
+510,3,"n=29, c=n, j=96, w=j, f=c, l=w, q=f, d=l. What is q?",29,96
+511,3,"n=70, g=n, x=97, k=g, j=k, q=x, f=q, p=f. What is j?",70,97
+512,3,"a=27, u=a, s=65, r=u, d=r, l=s, b=l, t=b. What is d?",27,65
+513,3,"e=78, a=36, z=e, n=a, u=z, o=u, y=n, i=y. What is o?",78,36
+514,3,"y=30, a=y, k=a, w=k, f=67, h=f, r=h, i=r. What is w?",30,67
+515,3,"s=55, o=66, x=s, t=o, y=x, d=y, g=t, i=g. What is d?",55,66
+516,3,"e=28, k=e, z=82, r=z, v=r, n=v, o=k, f=o. What is n?",82,28
+517,3,"n=58, l=n, j=11, t=l, v=j, z=t, f=v, g=f. What is z?",58,11
+518,3,"y=26, n=67, p=n, o=p, s=o, v=y, i=v, u=i. What is s?",67,26
+519,3,"x=46, l=43, d=x, w=l, m=w, z=d, n=z, c=m. What is c?",43,46
+520,3,"q=21, u=q, m=71, n=m, t=n, w=u, j=t, v=w. What is v?",21,71
+521,3,"z=15, m=18, u=m, y=u, j=y, f=z, r=f, x=r. What is x?",15,18
+522,3,"i=82, y=62, r=y, u=r, k=u, l=i, q=l, a=q. What is a?",82,62
+523,3,"y=43, u=y, a=36, r=u, l=a, m=l, c=m, z=r. What is c?",36,43
+524,3,"w=56, g=8, b=g, x=b, e=x, j=w, h=j, t=h. What is e?",8,56
+525,3,"y=12, e=y, b=81, n=e, g=n, p=b, m=p, x=m. What is g?",12,81
+526,3,"b=60, f=b, d=f, a=21, z=d, k=a, y=k, x=y. What is z?",60,21
+527,3,"l=30, d=l, n=d, k=n, m=62, x=m, i=x, o=i. What is k?",30,62
+528,3,"e=57, b=71, o=b, l=e, q=o, v=q, u=l, x=u. What is x?",57,71
+529,3,"q=89, e=q, b=e, z=50, y=z, r=b, p=y, f=p. What is r?",89,50
+530,3,"n=21, k=n, s=79, p=k, m=s, x=m, z=p, v=x. What is v?",79,21
+531,3,"t=63, k=70, z=t, u=k, r=u, f=z, i=r, s=f. What is i?",70,63
+532,3,"s=76, q=18, y=q, n=s, a=y, c=a, j=n, z=j. What is z?",76,18
+533,3,"u=93, x=64, i=x, l=u, d=l, b=d, c=i, o=c. What is o?",64,93
+534,3,"n=41, s=n, g=83, q=g, y=q, i=s, x=y, o=i. What is x?",83,41
+535,3,"t=34, l=65, u=l, r=t, x=r, e=x, m=u, h=m. What is e?",34,65
+536,3,"z=44, b=z, g=b, o=g, t=78, p=t, c=p, j=c. What is o?",44,78
+537,3,"q=33, i=q, k=i, w=34, f=k, h=w, p=h, u=p. What is f?",33,34
+538,3,"u=61, o=41, m=u, g=o, d=g, r=m, n=d, t=r. What is t?",61,41
+539,3,"r=61, k=r, m=k, z=m, f=18, q=f, v=q, d=v. What is d?",18,61
+540,3,"d=48, r=d, k=49, f=k, v=f, z=v, p=r, s=p. What is s?",48,49
+541,3,"a=37, w=a, g=w, o=g, s=16, r=s, f=r, k=f. What is k?",16,37
+542,3,"w=25, f=w, u=78, g=u, l=f, r=g, v=r, y=l. What is v?",78,25
+543,3,"r=88, c=r, g=c, w=37, q=g, d=w, h=d, u=h. What is q?",88,37
+544,3,"n=45, c=n, i=c, k=i, s=91, a=s, q=a, z=q. What is k?",45,91
+545,3,"i=50, h=87, d=h, s=i, g=d, q=s, y=g, k=q. What is y?",87,50
+546,3,"n=84, w=50, b=w, l=n, z=b, r=z, v=l, a=v. What is a?",84,50
+547,3,"i=76, w=16, r=i, x=w, u=x, d=u, e=r, f=e. What is f?",76,16
+548,3,"r=97, h=1, y=r, a=y, n=h, e=n, v=e, b=a. What is b?",97,1
+549,3,"k=31, p=k, b=p, v=5, h=b, x=v, o=x, q=o. What is h?",31,5
+550,3,"u=66, y=10, k=y, c=k, x=u, n=x, j=n, z=c. What is z?",10,66
+551,3,"d=16, w=d, f=95, q=w, s=f, n=q, b=s, p=b. What is n?",16,95
+552,3,"d=30, g=86, y=g, m=y, q=d, x=q, f=m, w=x. What is w?",30,86
+553,3,"m=69, d=m, g=d, a=12, n=g, w=a, h=w, v=h. What is v?",12,69
+554,3,"v=9, z=v, k=z, h=k, b=20, m=b, n=m, t=n. What is h?",9,20
+555,3,"q=86, p=q, z=p, i=13, g=z, u=i, d=u, m=d. What is m?",13,86
+556,3,"e=75, z=e, c=z, n=93, p=c, y=n, a=y, f=a. What is p?",75,93
+557,3,"b=92, l=36, f=l, h=b, s=h, i=s, v=f, n=v. What is i?",92,36
+558,3,"c=92, h=15, r=c, x=r, n=x, u=h, e=u, i=e. What is n?",92,15
+559,3,"e=76, j=57, b=e, s=j, k=s, l=b, r=k, c=l. What is c?",76,57
+560,3,"l=17, h=65, t=h, q=l, r=q, i=t, y=i, s=r. What is s?",17,65
+561,3,"o=91, l=o, q=l, p=q, d=32, y=d, u=y, w=u. What is w?",32,91
+562,3,"k=40, g=k, w=91, o=g, b=w, i=b, l=o, p=i. What is p?",91,40
+563,3,"z=8, l=z, a=l, u=71, w=a, x=u, v=x, i=v. What is i?",71,8
+564,3,"t=14, h=93, q=t, k=h, v=q, u=k, p=u, j=v. What is j?",14,93
+565,3,"b=20, w=b, e=w, n=41, o=n, k=e, j=o, v=j. What is k?",20,41
+566,3,"f=20, v=25, h=v, w=f, n=w, t=n, k=h, b=k. What is b?",25,20
+567,3,"t=95, w=48, f=w, i=t, a=i, m=a, v=f, x=v. What is m?",95,48
+568,3,"g=13, a=g, x=26, t=x, s=a, v=s, h=t, j=h. What is v?",13,26
+569,3,"s=16, t=31, c=t, x=c, o=x, k=s, q=k, u=q. What is u?",16,31
+570,3,"a=43, m=76, h=a, y=m, n=y, u=n, d=h, k=d. What is k?",43,76
+571,3,"y=30, a=77, b=a, w=y, p=w, m=b, z=m, o=p. What is o?",30,77
+572,3,"c=24, a=48, z=a, u=z, t=u, j=c, o=j, g=o. What is g?",24,48
+573,3,"f=15, d=f, w=64, l=w, x=d, t=x, q=l, y=q. What is y?",64,15
+574,3,"s=92, k=80, i=s, j=i, t=k, c=j, y=t, r=y. What is r?",80,92
+575,3,"v=52, d=v, n=1, a=n, l=a, h=l, k=d, f=k. What is f?",52,1
+576,3,"y=29, l=y, h=49, b=l, a=b, f=h, w=f, o=w. What is o?",49,29
+577,3,"z=34, g=z, c=83, u=c, r=g, w=u, f=r, t=w. What is f?",34,83
+578,3,"v=86, g=v, e=29, r=g, s=r, i=e, j=i, x=j. What is x?",29,86
+579,3,"o=76, u=89, r=o, f=r, b=f, d=u, c=d, w=c. What is b?",76,89
+580,3,"c=26, w=c, a=24, t=a, r=w, x=r, h=t, o=h. What is o?",24,26
+581,3,"d=36, c=86, z=c, b=d, f=b, a=z, t=a, j=f. What is t?",86,36
+582,3,"c=90, r=c, p=r, x=49, j=x, e=p, h=j, y=h. What is y?",49,90
+583,3,"i=29, e=13, j=e, m=j, b=m, x=i, q=x, h=q. What is h?",29,13
+584,3,"l=64, q=45, p=q, m=l, a=p, g=m, t=a, f=g. What is t?",45,64
+585,3,"z=36, l=45, s=l, d=s, g=z, i=d, u=g, h=u. What is h?",36,45
+586,3,"n=81, e=17, a=n, r=e, u=r, s=u, j=a, i=j. What is i?",81,17
+587,3,"d=20, v=66, e=d, x=e, f=x, w=v, n=w, g=n. What is g?",66,20
+588,3,"g=25, x=g, e=69, d=e, f=d, p=x, s=f, w=p. What is s?",69,25
+589,3,"y=81, u=y, r=94, n=r, s=u, g=n, d=s, j=g. What is d?",81,94
+590,3,"u=8, f=u, w=f, j=w, e=74, i=e, r=i, d=r. What is j?",8,74
+591,3,"x=39, c=1, p=x, i=c, f=p, y=i, z=y, v=f. What is z?",1,39
+592,3,"a=27, o=45, p=o, z=p, h=z, d=a, k=d, y=k. What is y?",27,45
+593,3,"t=99, q=t, h=75, o=q, x=o, j=h, n=j, c=n. What is c?",75,99
+594,3,"g=72, v=g, z=66, o=z, b=v, r=b, s=o, h=s. What is r?",72,66
+595,3,"i=39, u=i, f=56, p=u, g=f, y=p, x=g, e=x. What is y?",39,56
+596,3,"m=9, o=m, q=17, x=o, t=q, h=t, k=x, w=h. What is k?",9,17
+597,3,"y=23, j=y, d=91, c=d, a=j, l=a, x=c, u=x. What is u?",91,23
+598,3,"n=62, h=n, x=h, p=42, o=p, g=x, m=o, d=m. What is d?",42,62
+599,3,"i=20, m=78, g=i, t=m, e=g, o=e, z=t, l=z. What is o?",20,78
+600,4,"t=52, r=14, o=t, j=o, a=r, u=j, n=a, c=n, b=c, w=u. What is b?",14,52
+601,4,"v=38, r=v, g=r, e=18, y=g, q=e, h=q, w=y, u=h, c=u. What is c?",18,38
+602,4,"n=64, j=87, c=n, t=j, s=c, g=s, i=g, b=t, d=b, w=d. What is w?",87,64
+603,4,"q=30, j=44, c=q, d=c, v=d, p=v, r=j, i=r, u=i, w=u. What is w?",44,30
+604,4,"h=79, n=h, q=n, i=q, v=27, t=i, z=v, y=z, o=y, w=o. What is t?",79,27
+605,4,"l=85, m=14, o=m, i=l, w=i, f=o, d=f, j=d, t=w, g=t. What is g?",85,14
+606,4,"u=25, g=51, j=u, m=j, l=g, v=l, w=v, r=w, s=m, q=s. What is r?",51,25
+607,4,"w=24, r=w, f=r, l=f, i=l, o=70, p=o, k=p, j=k, z=j. What is i?",24,70
+608,4,"v=11, p=39, r=v, k=p, h=r, d=k, y=h, j=y, q=d, e=q. What is e?",39,11
+609,4,"a=4, d=76, h=d, o=a, u=o, w=h, i=w, m=u, z=m, t=i. What is z?",4,76
+610,4,"a=20, v=a, p=v, r=p, l=52, s=l, b=s, e=r, d=b, y=d. What is y?",52,20
+611,4,"k=5, b=k, q=b, l=q, v=l, t=14, n=t, g=n, j=g, s=j. What is s?",14,5
+612,4,"y=15, q=y, o=q, x=o, v=32, s=v, w=x, k=s, d=k, f=d. What is w?",15,32
+613,4,"u=9, k=10, x=k, f=u, v=f, o=x, t=v, p=o, b=p, y=t. What is b?",10,9
+614,4,"y=8, k=83, b=y, j=k, s=b, n=s, p=j, h=n, w=p, m=w. What is h?",8,83
+615,4,"v=50, l=v, a=2, y=l, m=y, d=a, k=m, b=d, n=b, p=n. What is p?",2,50
+616,4,"n=98, d=99, q=n, a=q, m=d, w=a, v=m, x=w, z=v, p=z. What is p?",99,98
+617,4,"u=31, s=70, t=u, b=t, o=s, k=b, v=k, m=o, d=m, j=d. What is j?",70,31
+618,4,"u=4, a=83, r=u, e=a, b=r, k=e, w=b, j=w, x=k, h=x. What is j?",4,83
+619,4,"e=3, y=e, h=48, o=h, q=o, m=q, f=y, l=m, r=f, j=r. What is l?",48,3
+620,4,"k=59, w=65, z=k, c=z, e=c, j=w, m=e, r=j, b=r, d=b. What is m?",59,65
+621,4,"o=91, a=41, q=o, k=q, e=k, b=a, i=b, v=e, d=i, f=d. What is f?",41,91
+622,4,"d=13, g=d, e=42, j=g, h=e, w=h, v=j, s=v, x=w, a=x. What is a?",42,13
+623,4,"f=59, w=85, m=w, z=f, g=z, u=m, e=u, c=g, a=c, h=e. What is a?",59,85
+624,4,"r=54, x=r, s=38, n=s, e=x, m=e, c=m, w=n, l=w, o=l. What is o?",38,54
+625,4,"m=73, t=m, c=t, d=c, o=d, j=9, g=j, u=g, p=u, z=p. What is z?",9,73
+626,4,"f=49, w=f, m=62, d=m, n=w, h=d, g=n, a=g, q=h, u=q. What is u?",62,49
+627,4,"q=23, v=33, e=q, x=v, s=x, p=s, j=e, y=p, k=j, o=k. What is o?",23,33
+628,4,"c=54, u=c, h=u, j=h, m=j, y=26, a=y, o=a, n=o, g=n. What is g?",26,54
+629,4,"d=74, h=d, z=54, s=z, o=s, n=o, l=n, c=h, j=c, q=j. What is q?",74,54
+630,4,"s=45, p=8, x=p, o=x, q=s, g=q, w=g, f=w, b=o, z=b. What is z?",8,45
+631,4,"g=39, r=96, c=r, w=g, m=w, b=c, y=b, f=y, e=m, q=e. What is f?",96,39
+632,4,"u=24, c=35, p=c, i=u, l=i, k=p, o=l, b=k, m=b, h=o. What is m?",35,24
+633,4,"h=80, j=30, l=j, d=h, x=d, k=x, m=k, v=l, i=v, r=i. What is r?",30,80
+634,4,"j=46, p=74, h=p, s=h, g=j, l=g, r=l, w=s, z=r, y=w. What is y?",74,46
+635,4,"p=1, b=p, z=61, y=b, u=z, v=y, k=v, r=u, t=r, g=t. What is g?",61,1
+636,4,"t=45, f=t, x=f, m=94, k=m, g=x, a=k, j=g, d=a, v=d. What is j?",45,94
+637,4,"d=33, j=d, x=85, i=j, o=x, q=i, y=o, r=y, k=r, n=q. What is n?",33,85
+638,4,"z=15, q=z, a=47, x=a, i=q, e=i, u=x, g=e, j=u, w=j. What is w?",47,15
+639,4,"b=64, p=61, j=p, k=b, l=j, q=l, w=q, n=k, i=n, f=i. What is w?",61,64
+640,4,"h=64, b=h, g=b, z=48, e=z, w=g, q=w, r=e, p=r, l=p. What is q?",64,48
+641,4,"w=68, k=w, l=23, b=k, d=l, c=b, p=d, e=p, i=c, q=e. What is i?",68,23
+642,4,"p=70, a=65, k=p, m=k, z=a, g=m, l=g, t=z, w=t, r=w. What is l?",70,65
+643,4,"l=81, c=l, n=c, d=n, b=d, g=39, r=g, x=r, u=x, k=u. What is k?",39,81
+644,4,"j=25, r=j, a=r, g=a, p=g, f=94, c=f, w=c, l=w, n=l. What is p?",25,94
+645,4,"i=6, q=68, u=i, p=q, o=p, t=o, v=t, a=u, n=a, w=n. What is v?",68,6
+646,4,"i=56, a=1, u=a, e=i, v=u, p=e, x=v, n=p, l=n, s=x. What is s?",1,56
+647,4,"x=15, n=x, f=31, e=f, q=e, m=q, y=m, i=n, s=i, c=s. What is y?",31,15
+648,4,"d=62, c=12, b=d, n=b, k=c, h=k, f=n, t=f, y=h, x=y. What is x?",12,62
+649,4,"k=93, f=16, b=f, d=k, l=b, v=d, o=v, r=l, g=r, t=o. What is g?",16,93
+650,4,"k=67, w=51, h=w, r=h, q=r, n=k, l=q, u=n, y=u, c=y. What is c?",67,51
+651,4,"a=5, k=a, x=k, p=31, o=p, f=o, d=x, m=d, w=f, l=w. What is m?",5,31
+652,4,"x=15, m=x, v=47, h=v, d=m, o=h, i=o, y=d, f=y, p=i. What is p?",47,15
+653,4,"z=65, y=z, s=92, a=s, t=y, n=a, e=t, u=n, d=e, h=u. What is d?",65,92
+654,4,"x=53, w=80, z=x, t=w, q=z, a=t, k=q, c=k, d=a, i=d. What is c?",53,80
+655,4,"i=20, u=i, s=u, j=93, r=j, t=r, x=s, e=t, q=e, o=x. What is q?",93,20
+656,4,"w=55, x=7, p=w, k=x, u=p, e=u, f=k, m=f, l=e, j=m. What is j?",7,55
+657,4,"g=87, w=1, o=w, e=g, q=o, x=q, t=x, f=e, k=f, i=k. What is t?",1,87
+658,4,"j=90, r=j, p=r, k=p, h=96, t=k, z=h, i=z, l=i, b=l. What is t?",90,96
+659,4,"u=40, p=33, r=p, k=r, s=u, n=s, o=k, b=o, g=n, h=g. What is h?",40,33
+660,4,"b=56, w=b, i=84, z=i, m=w, t=z, c=t, h=c, l=m, f=l. What is h?",84,56
+661,4,"p=6, a=22, h=a, e=p, l=h, q=l, w=q, r=e, n=r, o=n. What is w?",22,6
+662,4,"d=85, q=d, z=70, f=z, y=q, e=f, n=y, x=n, j=e, w=j. What is w?",70,85
+663,4,"r=12, k=r, f=48, e=f, u=k, j=e, m=j, h=u, w=h, y=m. What is y?",48,12
+664,4,"f=96, n=19, z=f, i=z, k=i, a=n, b=k, r=a, d=r, w=d. What is w?",19,96
+665,4,"w=92, q=w, d=q, y=d, x=y, o=46, u=o, b=u, k=b, j=k. What is j?",46,92
+666,4,"e=37, g=71, c=e, j=c, u=j, y=u, n=g, b=n, s=b, q=s. What is y?",37,71
+667,4,"v=2, e=v, t=93, z=e, o=z, a=t, h=a, b=h, u=o, s=b. What is u?",2,93
+668,4,"r=88, z=17, p=r, h=z, b=p, v=h, k=v, l=b, n=l, j=k. What is j?",17,88
+669,4,"u=12, p=u, w=10, b=p, d=b, m=w, t=d, l=m, s=l, a=s. What is a?",10,12
+670,4,"q=28, r=94, t=q, z=r, y=t, o=z, l=y, s=o, j=s, p=l. What is j?",94,28
+671,4,"m=54, i=m, j=i, h=68, b=j, v=b, z=h, y=z, k=y, a=k. What is a?",68,54
+672,4,"z=93, o=4, j=o, t=z, k=t, m=j, f=k, b=m, q=f, d=b. What is d?",4,93
+673,4,"l=3, v=76, u=v, m=l, t=m, d=t, j=u, k=d, e=j, f=e. What is k?",3,76
+674,4,"y=72, n=90, a=y, c=a, r=n, u=c, v=u, i=r, k=i, x=k. What is x?",90,72
+675,4,"a=84, b=59, j=a, s=b, u=s, i=j, z=i, l=z, h=u, q=h. What is l?",84,59
+676,4,"r=33, x=86, o=x, y=o, h=y, f=h, i=r, q=i, k=q, p=k. What is f?",86,33
+677,4,"z=1, o=z, k=o, v=88, s=v, f=k, n=f, j=s, u=j, g=u. What is n?",1,88
+678,4,"y=31, z=76, a=y, t=a, l=t, k=l, b=z, n=b, i=n, h=i. What is k?",31,76
+679,4,"x=52, h=21, k=x, n=k, t=n, z=h, d=z, o=d, p=t, s=o. What is s?",21,52
+680,4,"r=61, l=49, e=l, p=r, w=e, n=w, d=p, c=d, y=n, h=c. What is h?",61,49
+681,4,"l=56, h=l, t=h, v=69, o=v, u=t, y=u, m=o, q=m, p=q. What is y?",56,69
+682,4,"u=5, j=75, d=j, p=d, f=p, v=u, a=v, m=a, o=f, c=m. What is o?",75,5
+683,4,"l=96, u=l, i=65, t=u, g=t, r=g, w=i, a=w, h=a, k=h. What is r?",96,65
+684,4,"l=87, a=l, v=a, e=v, y=21, b=e, m=y, q=m, n=q, o=n. What is o?",21,87
+685,4,"k=93, l=k, o=62, a=l, x=o, c=a, w=c, q=x, n=q, d=n. What is w?",93,62
+686,4,"m=68, h=m, d=h, v=d, k=v, t=82, a=t, q=a, n=q, f=n. What is k?",68,82
+687,4,"l=90, f=26, k=f, n=l, e=n, y=k, q=e, m=y, p=q, b=m. What is b?",26,90
+688,4,"b=12, h=13, k=b, n=h, x=k, m=x, s=m, v=n, w=v, c=w. What is s?",12,13
+689,4,"q=35, g=31, h=q, s=h, b=g, n=s, m=n, x=b, e=x, t=e. What is t?",31,35
+690,4,"q=84, o=q, b=o, j=b, g=j, r=1, h=r, p=h, w=p, l=w. What is g?",84,1
+691,4,"r=1, a=62, i=r, f=a, l=i, m=l, g=m, p=f, y=p, z=y. What is z?",62,1
+692,4,"j=61, k=11, t=j, z=k, e=z, p=t, a=e, q=a, w=p, h=w. What is q?",11,61
+693,4,"k=85, g=3, f=k, t=f, r=t, x=g, m=x, v=r, q=m, c=q. What is v?",85,3
+694,4,"w=33, x=w, g=30, y=x, s=g, m=s, i=m, d=y, z=i, n=d. What is z?",30,33
+695,4,"u=31, g=24, v=u, p=g, r=p, f=r, z=v, e=z, q=e, x=f. What is q?",31,24
+696,4,"s=99, d=48, z=d, t=z, c=t, u=c, q=s, a=q, x=a, v=x. What is v?",99,48
+697,4,"y=73, b=y, r=22, j=b, g=j, z=r, w=z, u=g, f=w, v=f. What is v?",22,73
+698,4,"j=64, z=58, x=j, n=z, v=x, p=v, y=n, b=p, w=y, i=w. What is i?",58,64
+699,4,"v=44, p=68, l=v, c=p, y=c, z=l, q=z, f=y, i=q, o=f. What is o?",68,44
+700,4,"t=29, a=t, e=a, y=48, s=e, k=y, z=k, g=s, n=z, p=n. What is p?",48,29
+701,4,"s=83, u=s, c=u, j=c, w=54, l=j, b=w, x=b, e=x, r=e. What is r?",54,83
+702,4,"f=10, w=f, q=61, h=q, y=h, r=w, d=r, p=y, g=d, i=p. What is i?",61,10
+703,4,"c=74, p=c, y=64, v=y, b=v, l=p, i=l, f=b, g=f, e=i. What is e?",74,64
+704,4,"x=33, z=x, y=z, t=82, h=y, j=t, q=h, d=j, u=d, b=u. What is q?",33,82
+705,4,"j=30, u=j, b=u, e=9, k=b, g=e, w=g, r=w, l=r, o=k. What is l?",9,30
+706,4,"w=36, o=20, q=w, f=o, d=f, k=d, m=q, z=k, y=m, r=y. What is z?",20,36
+707,4,"h=67, x=h, d=x, z=d, b=46, k=b, c=k, w=z, s=c, m=s. What is w?",67,46
+708,4,"k=77, y=82, z=y, w=k, b=z, c=w, h=b, d=c, m=d, i=h. What is m?",77,82
+709,4,"x=34, g=23, w=g, e=w, v=x, a=e, t=a, y=v, s=y, c=s. What is t?",23,34
+710,4,"f=29, t=f, g=t, q=23, u=q, b=u, d=b, r=d, y=g, n=y. What is n?",29,23
+711,4,"x=74, o=x, p=60, b=p, y=o, l=y, s=b, h=s, c=h, n=l. What is c?",60,74
+712,4,"q=33, i=q, p=17, o=p, k=i, c=o, j=c, d=j, r=k, t=r. What is t?",33,17
+713,4,"y=39, c=y, s=c, a=s, e=87, r=a, j=e, v=j, l=v, h=l. What is h?",87,39
+714,4,"s=5, d=s, t=d, g=t, q=g, l=33, h=l, c=h, v=c, o=v. What is o?",33,5
+715,4,"a=42, q=a, l=q, o=46, v=o, j=l, b=j, p=v, m=p, z=m. What is b?",42,46
+716,4,"c=50, m=c, a=m, t=58, l=a, y=l, d=t, q=d, b=q, r=b. What is y?",50,58
+717,4,"r=87, c=19, y=r, f=y, g=f, i=c, u=g, o=i, n=o, k=n. What is u?",87,19
+718,4,"t=99, e=14, o=e, b=o, s=t, g=b, k=s, f=k, u=g, x=f. What is x?",99,14
+719,4,"r=40, k=r, i=k, h=92, o=h, s=o, x=s, v=i, n=x, j=v. What is j?",40,92
+720,4,"d=7, c=d, p=42, b=p, i=b, w=c, u=i, z=w, e=z, j=u. What is j?",42,7
+721,4,"p=45, d=87, e=p, s=d, m=e, q=s, r=m, w=q, a=r, o=w. What is o?",87,45
+722,4,"x=2, i=x, j=i, o=33, r=j, h=r, d=o, u=d, f=u, t=f. What is t?",33,2
+723,4,"b=86, n=64, r=n, l=b, q=r, v=l, e=v, o=q, c=o, u=e. What is c?",64,86
+724,4,"d=36, l=d, j=l, q=7, z=q, o=z, h=o, y=h, c=j, r=c. What is r?",36,7
+725,4,"u=93, s=u, r=25, k=r, g=k, a=g, c=s, z=a, p=c, t=p. What is z?",25,93
+726,4,"g=9, r=g, e=44, o=r, t=o, y=e, l=y, z=l, f=t, x=z. What is x?",44,9
+727,4,"l=57, m=l, u=m, k=81, x=k, c=x, s=c, y=u, g=y, f=s. What is f?",81,57
+728,4,"u=14, r=u, w=r, i=w, q=i, b=54, z=b, n=z, e=n, y=e. What is y?",54,14
+729,4,"z=93, g=45, e=g, q=z, r=e, l=r, i=q, u=l, b=i, y=b. What is y?",93,45
+730,4,"p=75, n=p, k=n, r=59, j=k, z=r, h=j, d=z, i=d, v=i. What is v?",59,75
+731,4,"k=19, e=60, l=e, h=k, w=h, s=w, f=l, v=s, t=f, x=t. What is x?",60,19
+732,4,"v=66, p=48, l=p, d=l, u=d, c=u, m=v, w=m, y=w, j=y. What is c?",48,66
+733,4,"e=41, l=80, g=e, o=l, z=g, j=z, f=o, n=f, i=j, a=n. What is a?",80,41
+734,4,"u=20, n=83, s=n, y=s, i=u, j=y, b=i, x=j, c=b, g=c. What is x?",83,20
+735,4,"x=70, e=x, q=91, w=e, z=w, c=z, j=q, g=j, b=g, h=b. What is h?",91,70
+736,4,"y=24, w=37, r=w, b=r, n=b, q=n, x=y, m=x, l=m, t=l. What is q?",37,24
+737,4,"s=67, f=23, h=f, q=s, a=q, d=h, m=a, x=m, r=d, n=r. What is x?",67,23
+738,4,"o=89, d=50, h=o, b=h, u=b, m=d, f=u, c=m, s=c, w=s. What is w?",50,89
+739,4,"l=19, h=44, i=h, p=i, b=p, d=b, q=l, s=q, r=s, t=r. What is t?",19,44
+740,4,"u=17, r=u, t=r, g=t, a=12, h=a, b=g, o=h, d=o, q=d. What is b?",17,12
+741,4,"r=24, z=89, l=r, n=z, o=n, f=o, x=l, q=x, d=q, t=f. What is d?",24,89
+742,4,"l=79, e=66, v=e, f=v, w=f, k=w, x=l, o=x, g=o, p=g. What is p?",79,66
+743,4,"y=45, v=y, a=28, n=a, m=n, h=m, p=h, l=v, t=l, z=t. What is p?",28,45
+744,4,"l=86, b=40, e=l, c=e, q=c, y=q, i=b, w=i, k=w, f=k. What is y?",86,40
+745,4,"u=53, t=u, c=t, j=24, r=c, w=j, f=w, o=r, q=f, s=q. What is o?",53,24
+746,4,"y=91, q=y, m=86, i=q, c=i, x=m, p=x, t=c, w=p, z=w. What is t?",91,86
+747,4,"z=90, v=16, f=v, e=z, x=f, g=e, i=x, a=i, c=g, b=c. What is b?",90,16
+748,4,"x=21, f=22, d=x, p=d, q=p, z=f, c=q, v=z, h=v, w=h. What is c?",21,22
+749,4,"y=31, v=y, k=81, c=k, j=v, l=c, s=l, q=j, x=s, t=q. What is x?",81,31
+750,4,"r=90, c=r, k=76, a=k, p=a, w=c, e=w, q=p, i=e, x=q. What is x?",76,90
+751,4,"q=80, i=72, r=i, p=q, a=r, t=p, j=t, u=a, w=j, d=u. What is d?",72,80
+752,4,"r=22, g=r, a=74, o=g, m=o, c=a, k=m, i=c, h=i, b=h. What is b?",74,22
+753,4,"u=38, w=57, s=u, f=s, i=w, z=i, v=f, a=v, c=z, q=c. What is q?",57,38
+754,4,"n=68, y=n, o=48, e=o, b=e, j=b, i=y, q=i, t=j, u=q. What is t?",48,68
+755,4,"c=11, g=75, h=c, r=h, k=g, q=k, u=r, v=u, z=q, b=z. What is v?",11,75
+756,4,"c=35, r=96, b=r, h=c, d=b, o=d, e=o, p=h, z=p, a=z. What is a?",35,96
+757,4,"d=77, f=d, j=37, v=j, s=f, q=s, y=q, n=v, k=n, u=k. What is u?",37,77
+758,4,"k=82, o=k, e=o, y=15, r=e, j=y, t=j, i=t, f=i, s=r. What is s?",82,15
+759,4,"c=66, h=c, g=h, q=g, a=q, t=43, i=t, p=i, e=p, d=e. What is a?",66,43
+760,4,"j=16, t=6, p=t, h=p, u=h, d=j, z=u, m=d, c=m, y=c. What is z?",6,16
+761,4,"y=81, v=y, h=84, j=v, m=h, w=m, g=w, z=j, p=z, t=g. What is p?",81,84
+762,4,"e=66, o=59, a=o, m=a, g=e, q=m, w=g, s=w, b=s, v=q. What is v?",59,66
+763,4,"o=21, h=o, j=41, v=h, l=j, y=v, q=y, g=l, p=g, z=p. What is z?",41,21
+764,4,"o=18, l=o, m=1, q=m, y=l, x=q, f=x, z=y, s=f, n=z. What is n?",18,1
+765,4,"x=32, h=34, z=h, k=z, v=k, a=v, i=x, w=i, g=w, j=g. What is a?",34,32
+766,4,"c=24, j=c, n=j, u=n, e=u, t=32, s=t, z=s, h=z, f=h. What is e?",24,32
+767,4,"e=80, g=49, f=g, w=e, y=w, b=f, c=b, j=c, u=y, t=u. What is j?",49,80
+768,4,"r=17, m=93, i=m, x=r, e=x, q=e, v=i, g=q, d=v, y=d. What is g?",17,93
+769,4,"a=84, f=a, s=f, p=17, u=p, x=s, q=x, l=u, w=l, o=w. What is o?",17,84
+770,4,"g=17, k=g, j=11, z=j, m=k, o=z, a=m, v=o, h=a, q=v. What is h?",17,11
+771,4,"a=75, s=a, f=s, e=74, r=e, y=r, u=y, t=u, m=f, j=m. What is j?",75,74
+772,4,"c=93, j=c, b=j, k=86, a=b, u=a, r=k, z=r, y=z, n=y. What is u?",93,86
+773,4,"f=11, h=f, n=h, e=n, l=e, r=54, z=r, m=z, x=m, a=x. What is l?",11,54
+774,4,"d=25, w=87, j=d, s=j, h=w, a=h, q=s, k=q, u=a, z=u. What is k?",25,87
+775,4,"c=46, a=33, m=a, d=m, h=d, q=h, z=c, s=z, r=s, w=r. What is w?",46,33
+776,4,"b=51, e=95, s=b, m=s, c=m, n=c, d=e, x=d, q=x, i=q. What is n?",51,95
+777,4,"a=45, l=79, s=a, g=s, f=g, d=l, z=d, j=f, c=z, t=c. What is j?",45,79
+778,4,"a=28, t=33, w=t, n=w, f=n, c=a, z=c, q=z, l=f, m=q. What is m?",28,33
+779,4,"x=73, z=1, f=z, s=x, o=s, u=o, h=u, p=f, l=p, r=l. What is r?",1,73
+780,4,"n=63, w=n, z=w, x=26, r=x, e=r, t=z, q=e, l=q, v=t. What is l?",26,63
+781,4,"l=82, f=31, m=f, b=l, i=b, h=i, w=m, g=h, e=w, n=e. What is n?",31,82
+782,4,"n=47, w=64, q=n, p=q, f=w, k=p, h=f, u=h, x=u, g=k. What is g?",47,64
+783,4,"t=62, c=35, d=c, f=t, b=f, n=b, g=n, w=d, l=w, q=l. What is q?",35,62
+784,4,"k=62, a=98, h=a, c=h, d=k, j=c, g=d, v=j, y=g, b=y. What is v?",98,62
+785,4,"a=39, d=25, j=d, x=a, e=j, c=e, o=x, p=c, g=o, i=g. What is p?",25,39
+786,4,"e=44, a=45, b=a, t=e, x=t, f=x, n=f, i=b, g=i, p=g. What is n?",44,45
+787,4,"t=2, s=72, j=s, o=j, p=o, d=p, l=t, h=l, e=h, c=e. What is c?",2,72
+788,4,"i=8, o=i, t=44, v=t, x=v, r=x, y=o, n=r, h=y, l=h. What is n?",44,8
+789,4,"u=84, k=36, e=u, o=k, c=o, w=c, p=e, t=p, z=w, n=t. What is z?",36,84
+790,4,"i=1, e=61, q=i, z=e, f=q, w=f, a=z, h=a, t=w, r=h. What is r?",61,1
+791,4,"n=8, d=82, m=n, b=m, q=b, h=q, e=d, z=e, k=z, i=k. What is i?",82,8
+792,4,"q=79, v=51, p=q, w=v, a=w, l=a, m=p, f=l, i=m, j=i. What is f?",51,79
+793,4,"i=4, j=9, m=i, u=m, s=u, g=j, c=s, w=g, o=w, k=o. What is c?",4,9
+794,4,"q=91, e=q, z=e, c=z, i=85, s=i, n=c, k=s, w=k, x=w. What is x?",85,91
+795,4,"o=30, u=15, s=o, t=u, z=s, w=z, l=w, a=t, p=a, f=p. What is f?",15,30
+796,4,"t=17, s=47, j=t, b=s, l=b, p=j, y=p, c=y, f=l, m=f. What is c?",17,47
+797,4,"d=94, v=91, n=d, y=v, j=n, p=j, h=y, e=p, l=h, o=l. What is e?",94,91
+798,4,"f=42, t=41, e=f, j=t, a=j, d=a, w=e, u=d, b=w, c=b. What is c?",42,41
+799,4,"l=61, s=29, o=s, p=o, j=p, e=j, h=l, g=h, w=g, n=w. What is n?",61,29
+800,5,"w=1, a=20, k=a, q=k, e=w, j=q, x=e, l=j, v=l, r=x, m=r, f=m. What is f?",1,20
+801,5,"f=87, n=f, z=63, v=n, k=v, c=z, e=c, u=k, j=u, s=e, p=s, r=p. What is r?",63,87
+802,5,"q=97, c=q, n=6, t=n, s=t, b=s, g=c, l=g, m=l, y=m, r=b, j=r. What is j?",6,97
+803,5,"z=77, f=87, v=f, o=z, b=v, n=o, p=n, m=b, u=p, h=u, k=m, e=k. What is h?",77,87
+804,5,"u=47, z=44, h=u, v=h, m=v, p=m, o=z, w=p, y=o, l=y, n=l, e=n. What is w?",47,44
+805,5,"q=91, z=46, m=z, p=m, t=q, o=t, f=o, h=p, a=f, i=h, d=i, y=a. What is d?",46,91
+806,5,"x=53, s=74, u=x, c=s, r=c, w=r, a=u, z=w, q=a, n=z, v=q, j=v. What is n?",74,53
+807,5,"z=9, j=37, x=z, k=x, g=j, q=k, i=g, f=q, h=f, d=i, b=d, w=b. What is w?",37,9
+808,5,"x=53, d=x, c=92, e=d, i=c, z=i, y=z, f=y, g=f, b=e, k=b, v=k. What is v?",53,92
+809,5,"k=25, m=93, n=k, s=m, v=s, r=v, z=n, l=r, x=l, g=z, c=g, f=c. What is x?",93,25
+810,5,"u=59, r=93, j=r, z=u, k=j, v=z, i=k, m=i, h=v, p=h, o=m, w=p. What is w?",59,93
+811,5,"z=10, x=z, p=x, j=71, b=j, h=b, i=p, v=h, y=i, w=y, l=v, o=l. What is w?",10,71
+812,5,"o=25, w=o, d=w, v=d, i=v, z=i, q=58, b=q, r=b, a=r, h=a, m=h. What is z?",25,58
+813,5,"h=59, a=h, c=41, d=a, e=d, k=c, f=k, v=f, u=v, x=e, m=u, i=x. What is m?",41,59
+814,5,"o=93, c=71, u=c, f=o, e=u, d=f, p=e, q=d, r=p, k=q, t=k, j=r. What is t?",93,71
+815,5,"y=96, l=y, h=l, i=14, c=h, n=c, g=i, z=n, q=g, e=q, f=e, j=f. What is j?",14,96
+816,5,"c=49, l=72, v=c, n=l, e=v, t=e, b=t, d=n, j=b, k=d, u=k, y=u. What is j?",49,72
+817,5,"g=72, u=g, j=78, r=j, a=u, d=r, k=d, f=a, m=k, n=m, s=f, o=s. What is n?",78,72
+818,5,"i=93, n=i, k=39, f=k, u=f, c=u, p=n, j=c, t=j, q=p, o=q, a=o. What is t?",39,93
+819,5,"u=98, c=6, l=u, o=c, f=l, m=f, a=m, q=o, d=q, t=d, w=a, j=t. What is w?",98,6
+820,5,"q=13, l=q, c=43, n=l, w=n, e=w, y=e, f=c, o=f, v=o, p=v, i=p. What is y?",13,43
+821,5,"f=76, p=f, y=7, u=y, v=p, h=v, k=h, g=k, q=u, r=q, m=r, t=m. What is t?",7,76
+822,5,"p=45, g=67, b=p, n=b, u=g, c=n, e=u, m=c, k=m, w=e, i=w, f=i. What is k?",45,67
+823,5,"t=54, j=t, y=48, i=y, d=j, a=d, n=i, f=n, k=a, r=f, b=k, q=r. What is q?",48,54
+824,5,"w=20, s=w, o=s, d=o, t=98, n=t, q=d, k=n, y=k, x=y, g=x, z=q. What is z?",20,98
+825,5,"x=7, q=x, s=2, w=q, v=w, i=s, n=i, z=v, e=n, f=e, g=f, r=z. What is g?",2,7
+826,5,"g=43, m=99, z=g, l=m, v=l, y=z, w=y, u=w, e=u, p=v, c=p, s=c. What is s?",99,43
+827,5,"o=11, d=o, k=29, w=d, s=w, c=s, a=c, j=k, g=j, e=g, v=e, r=v. What is a?",11,29
+828,5,"s=65, f=92, n=f, j=s, g=j, i=g, t=n, o=i, m=o, y=t, l=y, h=l. What is m?",65,92
+829,5,"m=71, f=70, p=m, e=f, r=p, c=e, b=r, l=b, i=c, h=i, w=h, d=l. What is d?",71,70
+830,5,"f=95, m=f, k=82, z=m, o=z, s=k, q=o, b=q, w=s, y=w, h=y, j=h. What is j?",82,95
+831,5,"u=57, c=u, k=c, q=92, x=q, m=x, f=k, i=f, r=i, w=m, p=w, n=p. What is n?",92,57
+832,5,"m=14, s=m, w=s, o=w, b=o, z=20, v=b, r=z, q=r, y=q, a=y, j=a. What is j?",20,14
+833,5,"v=63, u=v, c=u, h=45, w=h, a=c, j=w, s=j, n=a, l=s, p=l, d=n. What is d?",63,45
+834,5,"m=86, d=m, c=54, b=d, e=b, s=e, p=s, g=c, l=g, h=l, j=h, n=j. What is n?",54,86
+835,5,"l=88, f=85, v=f, q=v, y=q, z=l, r=y, u=r, h=z, t=h, o=t, k=o. What is k?",88,85
+836,5,"g=83, s=82, m=s, r=g, e=m, y=e, c=r, w=c, x=y, n=x, h=w, v=h. What is v?",83,82
+837,5,"q=77, j=q, a=45, n=a, b=j, l=b, g=l, w=g, v=n, x=v, y=x, t=y. What is t?",45,77
+838,5,"n=60, a=n, t=62, z=t, l=z, d=a, j=l, e=d, s=e, h=s, y=j, m=y. What is m?",62,60
+839,5,"b=38, s=b, w=30, n=w, c=n, q=s, h=q, u=h, v=c, d=v, j=u, g=d. What is j?",38,30
+840,5,"u=52, f=u, c=23, x=f, o=x, a=o, r=c, z=r, l=z, k=l, p=k, t=a. What is p?",23,52
+841,5,"q=13, b=90, k=b, j=q, f=k, x=j, u=x, m=f, r=m, d=u, z=d, l=r. What is z?",13,90
+842,5,"i=7, d=i, w=16, y=w, s=d, u=y, o=s, c=u, h=o, e=c, g=h, x=e. What is g?",7,16
+843,5,"r=50, n=r, q=n, o=63, l=o, v=q, p=v, m=l, c=p, b=m, e=b, j=e. What is j?",63,50
+844,5,"h=86, x=4, k=h, v=k, i=x, q=i, j=v, f=j, t=f, n=q, l=n, p=l. What is p?",4,86
+845,5,"t=54, k=65, n=t, i=n, f=k, h=i, r=f, e=h, o=r, m=e, u=o, d=u. What is d?",65,54
+846,5,"n=58, u=42, v=u, g=v, k=n, x=k, r=x, m=r, s=m, e=g, y=e, f=y. What is s?",58,42
+847,5,"w=28, x=99, t=w, v=t, z=v, o=x, s=z, f=s, q=o, n=q, k=n, g=k. What is g?",99,28
+848,5,"s=68, v=s, r=v, q=r, h=97, t=h, d=q, z=d, i=t, j=i, x=j, w=x. What is z?",68,97
+849,5,"n=55, m=78, c=n, f=c, h=f, u=h, l=u, y=m, j=y, v=j, x=v, s=x. What is l?",55,78
+850,5,"t=30, m=t, q=14, v=q, p=v, d=m, u=d, g=p, k=u, h=g, w=h, z=k. What is w?",14,30
+851,5,"x=28, w=x, y=19, m=y, i=m, s=i, p=s, h=p, a=w, n=a, t=n, g=t. What is g?",28,19
+852,5,"v=84, r=52, h=r, e=h, y=v, g=y, c=e, n=c, i=n, b=g, s=b, w=s. What is i?",52,84
+853,5,"f=4, b=73, g=b, e=g, v=f, z=v, k=e, u=k, r=z, n=r, o=n, x=u. What is o?",4,73
+854,5,"l=56, h=l, e=43, y=h, a=e, w=a, f=y, r=f, n=w, o=r, q=n, z=q. What is o?",56,43
+855,5,"v=82, y=34, j=y, r=v, s=r, d=s, i=j, g=d, p=g, h=i, q=h, a=q. What is a?",34,82
+856,5,"w=10, m=46, d=w, i=m, c=d, z=c, v=z, o=i, h=o, r=v, n=h, u=n. What is r?",10,46
+857,5,"k=71, n=k, w=34, d=n, r=w, y=d, m=y, z=m, p=r, s=p, u=s, j=u. What is j?",34,71
+858,5,"w=79, z=25, a=w, h=z, s=a, q=h, n=s, y=q, t=n, r=t, v=y, l=v. What is r?",79,25
+859,5,"g=46, b=g, l=b, r=l, w=r, j=w, t=51, y=t, v=y, m=v, z=m, f=z. What is f?",51,46
+860,5,"j=95, a=j, d=1, c=d, g=a, o=g, q=c, k=q, y=o, b=k, r=b, l=y. What is l?",95,1
+861,5,"c=18, q=99, l=q, s=l, h=s, d=h, e=d, a=c, b=a, t=b, v=t, o=v. What is o?",18,99
+862,5,"i=1, u=69, y=u, f=i, c=y, n=c, j=n, v=j, l=f, z=l, s=z, w=s. What is w?",1,69
+863,5,"y=28, v=y, j=v, x=j, f=48, d=x, k=d, z=f, i=z, g=i, m=g, t=m. What is k?",28,48
+864,5,"p=61, k=p, g=48, t=k, a=t, r=a, u=g, o=u, z=r, f=o, b=f, v=b. What is z?",61,48
+865,5,"g=44, i=g, y=i, k=54, w=y, z=k, e=w, j=e, a=z, m=a, d=m, q=d. What is q?",54,44
+866,5,"b=48, f=b, k=f, l=9, j=k, i=j, h=l, q=h, d=q, c=d, r=c, e=i. What is r?",9,48
+867,5,"z=3, s=z, c=80, d=s, j=c, h=d, o=h, b=j, e=o, x=b, r=x, n=r. What is n?",80,3
+868,5,"z=32, n=z, b=90, v=b, o=v, j=n, d=o, s=j, i=d, m=i, k=s, p=k. What is m?",90,32
+869,5,"d=28, h=d, m=79, r=m, i=h, c=r, f=c, b=f, w=b, l=i, s=l, n=s. What is n?",28,79
+870,5,"g=64, r=85, q=r, x=q, k=g, p=x, l=p, c=k, h=l, u=c, i=u, o=i. What is o?",64,85
+871,5,"n=32, f=n, r=8, z=f, s=r, e=z, i=e, p=i, c=s, d=c, g=d, m=g. What is p?",32,8
+872,5,"o=43, e=11, i=o, b=e, k=i, q=b, z=k, m=z, s=q, l=s, w=l, f=m. What is w?",11,43
+873,5,"y=22, j=y, g=6, m=g, r=m, w=r, h=w, t=j, c=h, p=t, k=p, a=k. What is c?",6,22
+874,5,"s=89, w=s, n=w, t=n, c=19, f=c, g=t, k=f, j=k, i=j, h=i, l=g. What is l?",89,19
+875,5,"q=89, n=22, r=q, p=r, z=p, d=n, i=d, v=z, j=i, l=j, w=v, o=l. What is w?",89,22
+876,5,"l=24, h=l, y=67, z=h, e=z, x=e, f=y, j=x, t=f, n=t, c=n, o=c. What is j?",24,67
+877,5,"o=5, i=o, f=i, q=11, z=f, l=z, h=q, m=h, u=m, d=l, v=u, r=v. What is r?",11,5
+878,5,"c=95, k=c, u=k, y=35, s=y, h=u, m=h, g=m, x=s, w=x, d=w, z=d. What is z?",35,95
+879,5,"j=68, e=j, w=88, q=w, t=e, y=t, c=y, o=q, u=c, x=o, s=x, v=s. What is v?",88,68
+880,5,"n=85, a=n, m=a, p=49, y=p, e=m, b=e, q=b, i=y, d=i, k=d, x=k. What is q?",85,49
+881,5,"g=77, o=g, k=54, t=o, d=k, p=t, u=d, h=p, n=u, e=n, m=h, y=e. What is y?",54,77
+882,5,"v=29, z=87, n=z, o=v, i=o, k=n, m=i, w=m, y=k, u=y, t=w, d=u. What is t?",29,87
+883,5,"c=57, o=c, g=o, w=g, e=w, j=e, z=53, t=z, m=t, k=m, x=k, y=x. What is y?",53,57
+884,5,"a=86, p=a, x=p, t=68, n=t, m=n, j=x, f=j, b=f, s=m, o=s, d=o. What is d?",68,86
+885,5,"b=69, i=b, m=i, n=m, z=n, o=17, a=z, k=o, h=k, x=h, c=x, y=c. What is y?",17,69
+886,5,"z=39, m=66, c=z, d=c, v=d, j=m, r=v, b=j, q=b, f=r, y=q, w=y. What is f?",39,66
+887,5,"u=57, l=80, j=l, z=j, m=u, i=z, g=i, y=g, r=m, b=r, f=b, w=f. What is y?",80,57
+888,5,"l=57, k=l, y=k, c=56, s=y, d=c, a=s, p=d, e=a, o=p, t=o, x=t. What is e?",57,56
+889,5,"m=94, j=48, z=j, o=z, y=m, t=o, v=t, x=v, r=y, a=r, c=a, n=c. What is x?",48,94
+890,5,"h=75, c=h, j=c, x=55, t=x, s=j, q=t, w=s, k=q, i=w, r=k, d=r. What is i?",75,55
+891,5,"n=96, l=n, y=67, q=l, j=q, d=y, t=j, a=t, s=d, z=s, o=z, r=o. What is r?",67,96
+892,5,"z=27, x=z, m=x, h=93, o=h, b=m, u=o, a=u, q=b, d=a, c=d, j=q. What is c?",93,27
+893,5,"i=9, b=60, y=b, l=i, f=l, c=y, u=f, d=c, t=u, n=t, s=d, w=s. What is w?",60,9
+894,5,"b=18, x=b, y=x, u=47, i=u, k=i, e=y, c=k, o=e, h=o, q=c, v=q. What is h?",18,47
+895,5,"t=28, h=48, w=h, y=t, g=y, u=g, n=w, z=n, e=z, x=e, f=u, k=f. What is x?",48,28
+896,5,"e=89, g=e, v=83, s=g, z=s, f=v, a=f, l=a, q=l, o=q, x=z, p=x. What is p?",89,83
+897,5,"k=31, e=84, g=e, w=k, s=w, x=g, i=s, l=i, o=x, t=o, d=t, q=l. What is d?",84,31
+898,5,"a=90, h=36, k=a, n=h, e=k, l=e, v=n, f=v, y=f, w=l, z=w, i=y. What is i?",36,90
+899,5,"q=49, z=76, j=q, d=j, k=d, l=k, g=z, c=g, s=l, a=c, m=a, n=m. What is s?",49,76
+900,5,"l=14, i=l, u=i, v=45, f=v, d=u, o=f, h=o, g=d, e=g, c=h, s=c. What is e?",14,45
+901,5,"e=86, b=34, o=b, i=o, g=e, d=g, p=d, r=i, t=r, m=t, v=p, w=v. What is m?",34,86
+902,5,"t=71, a=t, b=50, w=a, d=b, u=d, y=w, j=y, z=j, x=u, c=x, l=c. What is z?",71,50
+903,5,"u=53, n=76, g=u, l=n, y=l, o=g, x=o, t=y, q=t, i=x, d=i, c=q. What is d?",53,76
+904,5,"t=37, f=t, g=f, q=98, x=q, o=g, e=x, r=o, s=e, n=r, z=s, a=z. What is a?",98,37
+905,5,"d=39, w=d, q=8, k=q, b=w, i=k, l=i, u=b, x=l, r=u, f=x, g=r. What is g?",39,8
+906,5,"c=89, h=c, a=26, v=h, i=v, y=a, k=i, r=k, w=y, b=w, o=b, g=o. What is r?",89,26
+907,5,"x=78, j=64, b=j, u=x, f=b, e=f, s=u, r=e, l=s, t=l, i=r, k=t. What is i?",64,78
+908,5,"x=83, w=x, n=5, k=w, j=k, o=j, m=n, t=m, a=o, g=t, p=g, b=p. What is a?",83,5
+909,5,"r=20, g=62, o=r, u=g, b=o, c=u, e=c, f=b, z=f, s=e, w=s, q=z. What is w?",62,20
+910,5,"c=34, w=77, h=c, p=h, a=p, f=w, g=f, l=a, s=g, t=s, z=t, j=l. What is z?",77,34
+911,5,"u=11, s=72, r=s, f=r, k=f, h=k, z=h, d=u, y=d, v=y, c=v, j=c. What is j?",11,72
+912,5,"g=75, s=g, a=s, z=a, o=z, i=46, h=i, c=o, w=h, x=w, p=x, q=p. What is c?",75,46
+913,5,"e=80, j=e, w=29, d=j, h=d, u=h, z=u, g=w, q=g, c=q, k=c, b=k. What is b?",29,80
+914,5,"r=65, t=r, s=t, l=s, b=l, v=37, o=b, d=v, w=d, n=w, f=n, e=f. What is e?",37,65
+915,5,"o=23, m=29, r=m, e=o, z=e, j=r, t=j, x=t, f=z, i=x, h=f, d=h. What is d?",23,29
+916,5,"p=22, b=p, j=b, i=j, l=12, g=i, h=l, t=g, x=h, d=x, q=d, m=q. What is t?",22,12
+917,5,"w=16, h=w, e=80, a=e, i=a, x=i, y=h, f=x, m=f, t=y, k=t, d=k. What is m?",80,16
+918,5,"l=74, u=34, j=l, h=j, e=u, k=e, t=k, g=h, w=g, i=w, y=t, p=y. What is i?",74,34
+919,5,"d=49, g=d, u=22, w=u, z=w, t=g, x=z, r=x, o=t, n=o, q=r, e=n. What is q?",22,49
+920,5,"m=33, e=18, y=m, u=y, a=e, v=a, q=v, w=q, z=u, l=w, n=z, c=n. What is c?",33,18
+921,5,"h=50, v=59, i=v, n=h, g=n, j=i, y=j, q=y, s=q, e=g, f=e, z=f. What is z?",50,59
+922,5,"l=69, k=l, p=88, t=p, a=t, b=a, j=k, e=j, o=e, m=o, v=b, s=v. What is s?",88,69
+923,5,"v=13, z=49, i=z, e=v, o=i, s=e, a=s, x=o, c=x, p=c, b=a, j=b. What is p?",49,13
+924,5,"z=24, q=z, v=q, j=v, g=j, f=g, m=89, l=m, h=l, r=h, x=r, d=x. What is f?",24,89
+925,5,"n=22, x=45, b=n, p=x, h=b, o=h, i=p, v=o, z=i, q=z, e=v, d=q. What is e?",22,45
+926,5,"y=21, t=y, n=24, s=n, k=s, x=t, j=x, m=j, r=m, q=k, b=q, f=b. What is r?",21,24
+927,5,"i=89, o=i, k=o, g=k, q=21, p=q, w=p, t=g, a=t, y=w, v=y, s=v. What is s?",21,89
+928,5,"v=54, h=12, b=h, u=v, o=b, z=o, f=z, w=f, y=u, x=y, i=x, g=i. What is w?",12,54
+929,5,"h=70, v=62, m=v, l=h, i=m, f=i, t=f, p=l, o=p, w=o, y=w, x=t. What is x?",62,70
+930,5,"w=87, q=71, t=q, x=t, i=x, z=w, l=i, m=z, v=l, y=m, p=y, o=p. What is o?",87,71
+931,5,"h=35, c=h, d=57, m=c, r=m, y=d, w=r, g=w, e=y, s=e, i=s, l=i. What is l?",57,35
+932,5,"v=92, j=63, a=v, d=j, o=a, s=o, z=d, g=z, y=g, q=y, e=s, i=e. What is i?",92,63
+933,5,"j=76, h=j, b=h, r=b, w=r, d=55, c=w, y=d, k=y, a=k, i=a, u=i. What is u?",55,76
+934,5,"h=96, k=23, v=h, d=v, g=d, w=k, x=g, j=w, u=j, r=x, a=u, e=a. What is r?",96,23
+935,5,"o=77, k=72, s=o, p=s, t=p, l=t, f=l, j=k, b=j, c=b, z=c, a=z. What is f?",77,72
+936,5,"c=19, r=c, j=62, x=r, g=j, h=x, f=g, y=h, b=y, s=f, z=s, n=z. What is b?",19,62
+937,5,"w=43, p=88, l=w, m=p, r=m, c=l, j=r, s=j, o=c, a=s, e=o, x=e. What is a?",88,43
+938,5,"q=40, w=22, a=w, g=q, s=a, d=g, z=d, y=z, k=y, n=s, v=n, x=v. What is k?",40,22
+939,5,"k=33, n=k, p=n, d=75, e=d, g=p, s=g, c=s, z=e, x=z, h=x, l=h. What is l?",75,33
+940,5,"n=64, g=n, h=g, z=24, m=h, q=m, i=q, v=z, y=v, c=y, o=c, a=o. What is a?",24,64
+941,5,"o=2, l=o, u=28, s=u, a=s, h=l, t=h, z=a, e=t, q=z, p=e, n=q. What is p?",2,28
+942,5,"e=52, t=e, i=89, c=i, a=c, z=t, h=z, p=a, g=h, l=p, r=g, k=l. What is r?",52,89
+943,5,"a=64, u=a, o=60, n=o, b=u, c=b, s=c, d=n, h=s, q=d, j=q, e=j. What is h?",64,60
+944,5,"l=88, h=45, v=l, p=v, k=h, s=k, o=s, y=p, n=y, f=n, x=o, z=x. What is z?",45,88
+945,5,"r=20, v=r, i=v, d=65, a=d, z=a, n=z, w=i, y=w, s=y, u=n, e=u. What is e?",65,20
+946,5,"i=51, e=49, x=i, u=x, c=e, z=u, g=c, r=z, f=r, q=g, v=q, k=v. What is k?",49,51
+947,5,"x=23, m=x, h=m, j=86, r=h, b=j, o=b, f=r, t=o, z=f, g=t, s=g. What is s?",86,23
+948,5,"f=94, g=f, i=49, q=g, r=q, n=r, z=i, x=n, e=z, o=e, c=o, h=c. What is x?",94,49
+949,5,"g=45, p=g, w=74, d=w, s=d, r=p, h=s, l=r, y=h, j=y, b=l, q=b. What is q?",45,74
+950,5,"v=33, i=v, q=90, n=q, a=i, b=a, g=b, j=g, h=n, z=h, u=z, p=u. What is p?",90,33
+951,5,"w=7, z=w, g=z, d=56, q=g, k=q, t=d, y=t, e=y, c=k, l=e, m=l. What is m?",56,7
+952,5,"v=48, o=v, x=74, d=x, k=o, r=d, n=r, j=k, h=n, g=j, u=g, z=h. What is z?",74,48
+953,5,"d=62, v=d, o=v, u=15, c=o, a=u, r=a, h=r, b=h, s=b, y=c, i=y. What is i?",62,15
+954,5,"q=39, o=99, f=o, t=f, c=t, n=c, r=n, h=q, g=h, z=g, y=z, b=y. What is r?",99,39
+955,5,"a=45, b=a, t=b, e=82, g=e, j=g, z=t, v=j, l=v, m=z, c=l, s=m. What is c?",82,45
+956,5,"i=24, p=i, x=p, h=x, r=h, u=r, t=68, o=t, l=o, a=l, g=a, e=g. What is u?",24,68
+957,5,"j=98, q=j, e=94, u=q, s=u, w=e, i=s, a=i, m=w, r=m, y=r, h=y. What is h?",94,98
+958,5,"s=77, z=35, a=z, y=s, g=a, o=y, i=o, k=g, d=i, e=d, h=k, p=h. What is p?",35,77
+959,5,"s=16, c=59, x=s, z=x, t=c, n=t, q=z, w=q, l=w, y=n, g=y, o=g. What is o?",59,16
+960,5,"l=85, i=2, j=i, u=j, r=l, g=u, w=g, t=r, q=t, d=w, m=q, k=m. What is d?",2,85
+961,5,"o=30, d=63, c=d, n=c, p=o, k=n, h=k, w=p, t=h, i=w, r=i, q=r. What is q?",30,63
+962,5,"a=97, j=a, f=57, x=f, l=x, g=l, v=j, d=g, q=d, y=v, z=y, e=z. What is q?",57,97
+963,5,"a=21, l=65, j=a, k=l, i=k, v=i, b=j, h=v, d=h, y=b, t=y, u=t. What is d?",65,21
+964,5,"l=15, m=l, e=12, g=e, q=m, d=q, c=d, h=c, s=g, z=s, k=z, r=k. What is r?",12,15
+965,5,"o=35, u=o, g=u, s=g, v=95, k=s, j=k, i=v, a=i, c=a, x=c, p=x. What is j?",35,95
+966,5,"a=66, t=96, o=a, d=t, b=o, g=b, c=g, e=c, h=d, j=h, u=j, f=u. What is e?",66,96
+967,5,"z=57, v=z, t=v, r=54, p=t, j=r, c=p, e=j, i=c, l=e, k=l, q=k. What is q?",54,57
+968,5,"j=40, q=j, b=q, k=68, p=b, w=p, d=w, n=k, r=n, y=r, t=y, h=t. What is d?",40,68
+969,5,"p=34, b=p, a=8, u=b, f=u, d=f, y=d, e=a, h=e, g=h, r=g, k=r. What is k?",8,34
+970,5,"c=55, g=81, e=g, a=c, t=e, h=t, o=h, v=a, b=v, x=b, y=o, q=x. What is q?",55,81
+971,5,"n=7, g=92, c=n, t=c, d=g, w=d, l=w, a=l, j=a, z=t, r=z, s=r. What is j?",92,7
+972,5,"r=21, j=r, p=17, n=p, e=j, h=n, b=e, u=h, z=b, c=z, v=u, d=v. What is d?",17,21
+973,5,"z=23, o=z, i=o, b=i, m=b, p=m, g=96, k=g, u=k, s=u, q=s, y=q. What is p?",23,96
+974,5,"m=57, c=23, u=m, w=u, e=w, p=e, d=c, l=d, y=p, h=l, k=h, x=k. What is x?",23,57
+975,5,"q=39, a=q, z=20, n=a, y=z, w=n, l=w, c=y, u=l, h=c, m=h, t=m. What is t?",20,39
+976,5,"b=63, x=b, j=38, u=j, n=x, g=n, w=g, r=u, o=r, y=o, d=y, m=w. What is d?",38,63
+977,5,"k=56, b=k, f=35, g=b, r=g, u=r, s=u, q=f, e=q, z=e, p=z, t=p. What is s?",56,35
+978,5,"o=45, g=o, r=7, f=g, m=f, p=m, j=r, e=j, x=p, z=e, i=z, v=i. What is v?",7,45
+979,5,"j=46, f=j, y=f, q=40, i=q, d=y, n=i, a=n, o=d, u=a, z=u, l=o. What is z?",40,46
+980,5,"j=79, b=97, i=j, a=b, n=i, p=n, d=a, s=p, r=s, c=d, g=c, u=g. What is r?",79,97
+981,5,"y=8, z=y, j=9, q=z, o=j, x=o, k=x, w=q, r=k, b=w, t=b, u=r. What is t?",8,9
+982,5,"f=96, w=f, t=w, g=t, h=g, c=h, v=14, d=v, b=d, e=b, u=e, l=u. What is c?",96,14
+983,5,"p=47, e=p, c=e, k=19, g=k, b=c, n=b, w=n, f=g, d=f, u=d, t=u. What is w?",47,19
+984,5,"z=95, v=z, m=91, t=m, c=t, x=v, y=x, j=c, k=j, o=k, n=y, s=n. What is s?",95,91
+985,5,"e=87, z=e, w=z, y=8, a=w, f=y, v=a, b=v, c=f, j=c, q=j, u=q. What is b?",87,8
+986,5,"m=90, u=m, o=u, g=o, s=75, d=s, q=g, n=d, a=n, y=a, w=q, z=y. What is z?",75,90
+987,5,"g=14, j=61, u=g, t=j, m=u, o=m, c=t, f=o, l=c, v=f, k=l, i=k. What is v?",14,61
+988,5,"n=74, b=n, f=b, g=49, s=f, x=s, r=x, u=g, t=u, v=t, o=v, k=o. What is k?",49,74
+989,5,"w=47, j=17, i=w, f=i, l=j, s=l, q=s, m=q, z=m, h=f, v=h, x=v. What is x?",47,17
+990,5,"v=3, s=86, m=v, n=s, q=n, l=q, b=l, g=m, j=g, t=b, c=j, e=c. What is e?",3,86
+991,5,"d=48, v=d, f=38, p=f, h=v, j=p, q=h, s=j, e=s, z=e, b=q, i=b. What is i?",48,38
+992,5,"u=4, s=u, h=51, a=s, q=a, v=h, g=q, b=v, m=g, y=b, t=y, i=t. What is i?",51,4
+993,5,"w=75, z=w, j=22, b=j, f=z, e=b, p=e, d=p, q=f, y=d, x=q, v=x. What is y?",22,75
+994,5,"u=4, a=86, h=u, g=a, d=h, x=g, p=d, q=p, f=q, c=x, k=c, n=k. What is f?",4,86
+995,5,"g=18, c=g, k=89, m=k, h=m, n=c, y=n, a=y, j=h, b=j, i=b, e=a. What is i?",89,18
+996,5,"i=53, b=i, s=b, j=75, l=j, g=s, k=l, r=g, n=r, v=k, f=v, w=f. What is n?",53,75
+997,5,"o=73, n=84, w=n, k=w, u=o, m=k, p=u, x=p, g=x, z=m, t=z, i=g. What is t?",84,73
+998,5,"k=31, t=33, s=k, u=s, r=u, g=t, z=g, w=r, y=w, f=z, h=f, v=h. What is v?",33,31
+999,5,"j=59, b=18, l=j, m=b, h=m, g=l, n=g, c=n, e=h, p=c, t=e, u=t. What is p?",59,18
