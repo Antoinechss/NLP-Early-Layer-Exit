@@ -22,6 +22,7 @@ def level_name(lvl):
 # ---------------- data ----------------
 analysis = pd.read_csv(RESULTS)
 problems = pd.read_csv(PROBLEMS)
+problems["level"] = 6 - problems["level"]  
 full = analysis.merge(problems[["id", LEVEL_COL]], left_on="pb_id", right_on="id")
 full["rel_depth"] = full["layer"] / full.groupby("model")["layer"].transform("max")
 
