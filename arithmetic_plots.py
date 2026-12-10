@@ -78,6 +78,8 @@ print(summary.pivot(index="model", columns="num_steps", values="count").to_strin
 
 # ============ Plot 3: confidence-threshold early exit trade-off ============
 THRESHOLDS = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+XMIN = 85                                                                    # zoom: x-axis starts here (%)
+
 cand = full[(full["layer"] > 0)].copy()                                     # layer 0 = embeddings, not an exit point
 cand["is_number"] = cand["top1"].astype(str).str.strip().str.isdigit()      # only exit on a numeric prediction
 last = full.loc[full.groupby(["model", "pb_id"])["layer"].idxmax()].set_index(["model", "pb_id"])
@@ -100,9 +102,23 @@ for m, color in zip(MODELS, MODEL_COLORS):
     ax.plot(d["depth"] * 100, d["acc"] * 100, color=color, marker="o", markersize=5, label=SHORT[m])
     ax.scatter([100], [full_depth[m] * 100], color=color, marker="*", s=90, zorder=3,
                edgecolor="white", linewidth=1)
+
+# --- zoom on the dense region; points left of XMIN are clipped and noted below the plot ---
+ax.set_xlim(XMIN, 100.8)
+notes = []
+for m in MODELS:
+    off = curve[(curve["model"] == m) & (curve["depth"] * 100 < XMIN)]
+    if len(off):
+        low = off.sort_values("depth").iloc[0]
+        notes.append(f"{SHORT[m]}: {len(off)} threshold(s) off-axis, lowest at "
+                     f"{low['depth']*100:.0f}% depth / {low['acc']*100:.0f}% acc")
+if notes:
+    ax.text(0, -0.32, "\n".join(["\u2190 " + n for n in notes]), transform=ax.transAxes,
+            fontsize=7, color=INK2, va="top")
+
 ax.set_xlabel("Average depth used (% of layers)")
 ax.set_ylabel("Accuracy (%)")
 ax.set_title("Each dot = one threshold; star = full depth", color=INK2, fontsize=8)
 ax.legend(fontsize=8, loc="best")
 fig.tight_layout()
-fig.savefig("plot3_tradeoff.png", dpi=200)
+fig.savefig("plot3_tradeoff.png", dpi=200, bbox_inches="tight")
