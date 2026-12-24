@@ -52,7 +52,7 @@ def main(test: bool, families: list[str]):
             continue
 
         tok = AutoTokenizer.from_pretrained(m)
-        model = AutoModelForCausalLM.from_pretrained(m, torch_dtype=torch.bfloat16, device_map="cuda").eval()
+        model = AutoModelForCausalLM.from_pretrained(m, dtype=torch.bfloat16, device_map="cuda", use_kernels=False).eval()
         print(f"\n{m}: loaded, {model.config.num_hidden_layers} layers", flush=True)
 
         for family in todo:
