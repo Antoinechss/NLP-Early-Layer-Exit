@@ -19,7 +19,13 @@ from src.few_shot import FEW_SHOT_ARITHMETIC, FEW_SHOT_CHAIN, FEW_SHOT_COMPARAIS
 from src.logit_lens import logit_lens_rows
 
 HEAVY_MODELS = [
-    "meta-llama/Meta-Llama-3-8B",
+    # light models (rerun for consistency)
+    "meta-llama/Llama-3.2-1B",
+    "meta-llama/Llama-3.2-3B",
+    "allenai/OLMo-2-0425-1B",
+    "facebook/layerskip-llama3.2-1B",
+    # heavy models
+    # "meta-llama/Meta-Llama-3-8B",     # access pending
     "facebook/layerskip-llama3-8B",
     "allenai/OLMo-2-1124-13B",
     "allenai/OLMo-2-0325-32B",
@@ -30,7 +36,7 @@ PROBLEMS = Path("data/problem_sets")
 FAMILIES = {
     #  family:        (problems file,                    few-shot,              text column,    distractor column)
     "arithmetic":    (PROBLEMS / "arithmetic_problems.csv",  FEW_SHOT_ARITHMETIC,  "instructions", None),
-    "chaining":      (PROBLEMS / "chaining_problems.csv",    FEW_SHOT_CHAIN,       "question",     "distractor_value"),
+    "chaining":      (PROBLEMS / "chain_problems.csv",       FEW_SHOT_CHAIN,       "question",     "distractor_value"),
     "comparaison":   (PROBLEMS / "comparaison_problems.csv", FEW_SHOT_COMPARAISON, "question",     "wrong"),
     "equation":      (PROBLEMS / "equation_problems.csv",    FEW_SHOT_EQUATION,    "question",     None),
 }
