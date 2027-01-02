@@ -15,9 +15,11 @@ Four synthetic families, 5 difficulty levels each, 200 problems per level (arith
 | Comparison | `Which is larger, 65 or 98 ?` | distance between the two numbers; the smaller number serves as distractor |
 | Equations | `4x + 7 = 51. What is x?` | equation structure, from `x + a = b` to `ax + b = cx + d` |
 
+Comparison levels are reversed in the CSV (1 = hardest) and flipped in the notebook.
+
 ## Models
 
-Llama-3.2 (1B, 3B), LayerSkip-Llama (3.2-1B, 3-8B) and OLMo-2 (1B, 13B, 32B). LayerSkip models are trained with layer dropout and an early-exit loss, and serve as a reference for models designed to exit early.
+Llama-3.2 (1B, 3B), LayerSkip-Llama (3.2-1B, 3-8B) and OLMo-2 (1B, 13B, 32B). LayerSkip models are trained with layer dropout and an early-exit loss, and serve as a reference for models designed to exit early. OLMo-2-1B was run but is not in the report.
 
 ## Repository
 
@@ -25,13 +27,13 @@ Llama-3.2 (1B, 3B), LayerSkip-Llama (3.2-1B, 3-8B) and OLMo-2 (1B, 13B, 32B). La
 src/generators.py        problem generators for the four families
 src/few_shot.py          few-shot prompts
 src/logit_lens.py        per-layer decoding of the last position (top-1, probability and rank of the answer and distractor)
-early_exit.ipynb         problem set generation and initial runs on the small models
-run_heavy.py             logit-lens runs of all models on all families
+early_exit.ipynb         first exploratory version: problem set generation and initial runs on the small models
+run_heavy.py             final results: logit-lens runs of all models on all families
 plots_all_results.ipynb  analysis and figures
-data/problem_sets/       generated problems
+data/problem_sets/       reference datasets (generated problems)
 data/results/heavy/      one CSV per (family, model), one row per problem and layer
 plots/final/             figures used in the report
-archive/                 earlier per-family analyses
+requirements.txt         Python packages
 ```
 
 ## Reproduction
@@ -44,4 +46,4 @@ python run_heavy.py                             # all families; finished (family
 python run_heavy.py --families arithmetic       # a single family
 ```
 
-The figures are then produced by running `plots_all_results.ipynb` from top to bottom; set `ROOT` in its first cell to the repository path.
+The figures are then produced by running `plots_all_results.ipynb` from top to bottom; run the notebook from the repo root.

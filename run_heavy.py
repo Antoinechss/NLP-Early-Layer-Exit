@@ -25,7 +25,6 @@ HEAVY_MODELS = [
     "allenai/OLMo-2-0425-1B",
     "facebook/layerskip-llama3.2-1B",
     # heavy models
-    # "meta-llama/Meta-Llama-3-8B",     # access pending
     "facebook/layerskip-llama3-8B",
     "allenai/OLMo-2-1124-13B",
     "allenai/OLMo-2-0325-32B",
